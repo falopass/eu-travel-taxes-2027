@@ -1,0 +1,2217 @@
+{
+  "schema_version": "1.0",
+  "last_verified_at": "2026-12-08",
+  "field_semantics": {
+    "liquid_limit_ml": "Per-container limit in millilitres. At mixed-scanner airports this holds the safe airport-wide fallback rather than the best-case lane.",
+    "clear_bag_required": "Whether travellers should pack a clear 1-litre bag under the airport-wide rule or fallback; it does not necessarily have to come out of the carry-on.",
+    "leave_liquids_in_bag": "Whether liquids can stay inside hand luggage under the published airport-wide rule or safe fallback.",
+    "electronics_in_bag": "Whether laptops and large electronics can stay inside hand luggage under the published rule or safe fallback.",
+    "terminal_caveats": "Terminal, lane, transfer, or destination notes that should be shown alongside the base limit."
+  },
+  "usage_warning": "Do not automatically raise a 100 ml fallback to 2 L just because an airport operates some CT lanes. Security staff can always apply stricter on-the-day instructions.",
+  "airports": [
+    {
+      "iata": "LHR",
+      "name": "Heathrow Airport",
+      "city": "London",
+      "country": "United Kingdom",
+      "liquid_limit_ml": 2000,
+      "clear_bag_required": false,
+      "leave_liquids_in_bag": true,
+      "electronics_in_bag": true,
+      "terminal_caveats": "Published rule across Terminals 2, 3, 4, and 5: containers up to 2 L with no transparent bag; liquids and electronics stay inside cabin luggage.",
+      "official_source": [
+        "https://www.heathrow.com/at-the-airport/security-and-baggage/hand-baggage-and-liquids"
+      ],
+      "last_verified_at": "2026-12-02",
+      "verification_status": "official_verified"
+    },
+    {
+      "iata": "LGW",
+      "name": "London Gatwick Airport",
+      "city": "London",
+      "country": "United Kingdom",
+      "liquid_limit_ml": 2000,
+      "clear_bag_required": false,
+      "leave_liquids_in_bag": true,
+      "electronics_in_bag": true,
+      "terminal_caveats": "No transparent bag needed and no need to remove liquids or electronics. Metal or double-walled insulated bottles must be emptied before security.",
+      "official_source": [
+        "https://www.gatwickairport.com/passenger-guides/security.html"
+      ],
+      "last_verified_at": "2026-12-02",
+      "verification_status": "official_verified"
+    },
+    {
+      "iata": "MAN",
+      "name": "Manchester Airport",
+      "city": "Manchester",
+      "country": "United Kingdom",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": false,
+      "leave_liquids_in_bag": true,
+      "electronics_in_bag": true,
+      "terminal_caveats": "Terminal 1 is closed; departures run from Terminals 2 and 3. Liquids and electronics stay inside hand luggage without a clear bag, while individual containers remain capped at 100 ml.",
+      "official_source": [
+        "https://www.manchesterairport.co.uk/help/security"
+      ],
+      "last_verified_at": "2026-12-02",
+      "verification_status": "official_verified"
+    },
+    {
+      "iata": "STN",
+      "name": "London Stansted Airport",
+      "city": "London",
+      "country": "United Kingdom",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": false,
+      "leave_liquids_in_bag": true,
+      "electronics_in_bag": true,
+      "terminal_caveats": "Liquids up to 100 ml and large electronics stay inside your cabin bag; no transparent plastic bag is required.",
+      "official_source": [
+        "https://www.stanstedairport.com/help/security"
+      ],
+      "last_verified_at": "2026-12-02",
+      "verification_status": "official_verified"
+    },
+    {
+      "iata": "LTN",
+      "name": "London Luton Airport",
+      "city": "Luton",
+      "country": "United Kingdom",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": false,
+      "leave_liquids_in_bag": true,
+      "electronics_in_bag": true,
+      "terminal_caveats": "Liquids up to 100 ml and large electronics stay inside your cabin bag; no transparent plastic bag is required.",
+      "official_source": [
+        "https://www.london-luton.co.uk/inside-lla/security"
+      ],
+      "last_verified_at": "2026-12-02",
+      "verification_status": "official_verified"
+    },
+    {
+      "iata": "EDI",
+      "name": "Edinburgh Airport",
+      "city": "Edinburgh",
+      "country": "United Kingdom",
+      "liquid_limit_ml": 2000,
+      "clear_bag_required": false,
+      "leave_liquids_in_bag": true,
+      "electronics_in_bag": true,
+      "terminal_caveats": "Containers up to 2 L; no transparent bag needed and liquids and electronics stay inside cabin luggage.",
+      "official_source": [
+        "https://www.edinburghairport.com/prepare/airport-security/liquids-food-items-electricals"
+      ],
+      "last_verified_at": "2026-12-02",
+      "verification_status": "official_verified"
+    },
+    {
+      "iata": "BHX",
+      "name": "Birmingham Airport",
+      "city": "Birmingham",
+      "country": "United Kingdom",
+      "liquid_limit_ml": 2000,
+      "clear_bag_required": false,
+      "leave_liquids_in_bag": true,
+      "electronics_in_bag": true,
+      "terminal_caveats": "Containers up to 2 L; liquids and electronics stay packed and no transparent bag is required.",
+      "official_source": [
+        "https://www.birminghamairport.co.uk/at-the-airport/security-and-customs/security-advice/"
+      ],
+      "last_verified_at": "2026-12-02",
+      "verification_status": "official_verified"
+    },
+    {
+      "iata": "BRS",
+      "name": "Bristol Airport",
+      "city": "Bristol",
+      "country": "United Kingdom",
+      "liquid_limit_ml": 2000,
+      "clear_bag_required": false,
+      "leave_liquids_in_bag": true,
+      "electronics_in_bag": true,
+      "terminal_caveats": "Containers up to 2 L; liquids and electronics stay packed and no transparent bag is required.",
+      "official_source": [
+        "https://www.bristolairport.co.uk/at-the-airport/security"
+      ],
+      "last_verified_at": "2026-12-02",
+      "verification_status": "official_verified"
+    },
+    {
+      "iata": "DUB",
+      "name": "Dublin Airport",
+      "city": "Dublin",
+      "country": "Ireland",
+      "liquid_limit_ml": 2000,
+      "clear_bag_required": false,
+      "leave_liquids_in_bag": true,
+      "electronics_in_bag": true,
+      "terminal_caveats": "Terminals 1 and 2: containers up to 2 L with no limit on container count, no transparent bag, and liquids and electronics left inside hand luggage.",
+      "official_source": [
+        "https://www.dublinairport.com/at-the-airport/security"
+      ],
+      "last_verified_at": "2026-12-02",
+      "verification_status": "official_verified"
+    },
+    {
+      "iata": "ORK",
+      "name": "Cork Airport",
+      "city": "Cork",
+      "country": "Ireland",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Containers up to 100 ml inside one 1-litre transparent bag presented separately; remove laptops and tablets into trays.",
+      "official_source": [
+        "https://www.corkairport.com/at-the-airport/airport-security/airport-security-faqs"
+      ],
+      "last_verified_at": "2026-12-02",
+      "verification_status": "official_verified"
+    },
+    {
+      "iata": "AMS",
+      "name": "Amsterdam Airport Schiphol",
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": true,
+      "electronics_in_bag": true,
+      "terminal_caveats": "Containers up to 100 ml inside one resealable 1-litre clear bag (one per person recommended). CT scanners let both the liquids bag and electronics stay inside cabin luggage.",
+      "official_source": [
+        "https://www.schiphol.nl/en/prepare-for-your-flight-at-schiphol/liquids-in-hand-baggage/",
+        "https://www.schiphol.nl/en/prepare-for-your-flight-at-schiphol/prepare-for-security"
+      ],
+      "last_verified_at": "2026-12-02",
+      "verification_status": "official_verified"
+    },
+    {
+      "iata": "CDG",
+      "name": "Paris Charles de Gaulle Airport",
+      "city": "Paris",
+      "country": "France",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Containers up to 100 ml inside one 1-litre transparent bag presented separately; remove electronics per checkpoint instructions.",
+      "official_source": [
+        "https://www.parisaeroport.fr/en/passengers/flight-preparation/security-borders-controls"
+      ],
+      "last_verified_at": "2026-12-02",
+      "verification_status": "official_verified"
+    },
+    {
+      "iata": "ORY",
+      "name": "Paris Orly Airport",
+      "city": "Paris",
+      "country": "France",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Containers up to 100 ml inside one 1-litre transparent bag presented separately; remove electronics per checkpoint instructions.",
+      "official_source": [
+        "https://www.parisaeroport.fr/en/passengers/flight-preparation/security-borders-controls"
+      ],
+      "last_verified_at": "2026-12-02",
+      "verification_status": "official_verified"
+    },
+    {
+      "iata": "FRA",
+      "name": "Frankfurt Airport",
+      "city": "Frankfurt",
+      "country": "Germany",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Safe airport-wide fallback. Most Terminal 1 checkpoints and all of Terminal 3 use CT scanners accepting up to 2 L without a clear bag and with liquids and electronics inside. Gates C1, C2, C4, and C6, selected special checkpoints, and transfer lanes remain 100 ml with a bag; do not count on getting a CT lane.",
+      "official_source": [
+        "https://www.frankfurt-airport.com/en/travel-planning/check-in-luggage-and-controls/security-check.html"
+      ],
+      "last_verified_at": "2026-12-02",
+      "verification_status": "official_verified_conservative",
+      "two_litre_scope": "Most of T1 and all of T3; not applicable to the conventional checkpoints indicated."
+    },
+    {
+      "iata": "MUC",
+      "name": "Munich Airport",
+      "city": "Munich",
+      "country": "Germany",
+      "liquid_limit_ml": 2000,
+      "clear_bag_required": false,
+      "leave_liquids_in_bag": true,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Munich’s current main page states all checkpoints accept containers up to 2 L (and up to 2 L combined across containers) kept inside bags, while an older FAQ still describes conventional 100 ml lanes; this discrepancy is retained. Electronics use the conservative take-out fallback because the current FAQ does not confirm they can stay packed on every lane.",
+      "official_source": [
+        "https://www.munich-airport.com/check-in-your-luggage-261034"
+      ],
+      "last_verified_at": "2026-12-02",
+      "verification_status": "official_verified_with_internal_discrepancy",
+      "total_liquid_limit_ml": 2000
+    },
+    {
+      "iata": "BER",
+      "name": "Berlin Brandenburg Airport",
+      "city": "Berlin",
+      "country": "Germany",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Safe fallback. Terminal 1 areas 1 and 5 plus Terminal 2 run CT scanners accepting up to 2 L with electronics inside; Terminal 1 areas 2 and 4 remain conventional 100 ml lanes. BER recommends packing 100 ml because travellers cannot predict their assigned lane.",
+      "official_source": [
+        "https://ber.berlin-airport.de/en/flying/reise-vorbereiten/controls/security-control.html"
+      ],
+      "last_verified_at": "2026-12-02",
+      "verification_status": "official_verified_conservative",
+      "two_litre_scope": "T1 areas 1 and 5 and T2; not guaranteed before the lane is assigned."
+    },
+    {
+      "iata": "MAD",
+      "name": "Madrid-Barajas Airport",
+      "city": "Madrid",
+      "country": "Spain",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Common Aena rule: containers up to 100 ml in one 1-litre transparent bag presented separately; remove electronics.",
+      "official_source": [
+        "https://www.aena.es/en/passengers/baggage-controls/hand-luggage.html",
+        "https://www.aena.es/en/passengers/baggage-controls/security-control.html"
+      ],
+      "last_verified_at": "2026-12-02",
+      "verification_status": "official_operator_verified"
+    },
+    {
+      "iata": "BCN",
+      "name": "Barcelona-El Prat Airport",
+      "city": "Barcelona",
+      "country": "Spain",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Common Aena rule: containers up to 100 ml in one 1-litre transparent bag presented separately; remove electronics.",
+      "official_source": [
+        "https://www.aena.es/en/passengers/baggage-controls/hand-luggage.html",
+        "https://www.aena.es/en/passengers/baggage-controls/security-control.html"
+      ],
+      "last_verified_at": "2026-12-02",
+      "verification_status": "official_operator_verified"
+    },
+    {
+      "iata": "FCO",
+      "name": "Rome Fiumicino Airport",
+      "city": "Rome",
+      "country": "Italy",
+      "liquid_limit_ml": 2000,
+      "clear_bag_required": false,
+      "leave_liquids_in_bag": true,
+      "electronics_in_bag": true,
+      "terminal_caveats": "General rule: up to 2 L with liquids and electronics kept inside. Exception: direct flights to the US and Israel checking in at Terminal 1 keep 100 ml, a transparent bag, and electronics out.",
+      "official_source": [
+        "https://www.adr.it/en/web/aeroporti-di-roma-en/pax-fco-checks"
+      ],
+      "last_verified_at": "2026-12-02",
+      "verification_status": "official_verified"
+    },
+    {
+      "iata": "MXP",
+      "name": "Milan Malpensa Airport",
+      "city": "Milan",
+      "country": "Italy",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Safe fallback. Terminal 1 accepts up to 2 L without unpacking liquids or electronics; Terminal 2 keeps 100 ml in a separate bag with electronics out. A single airport-wide safe value therefore keeps 100 ml and electronics out.",
+      "official_source": [
+        "https://www.milanomalpensa-airport.com/en/assistance/baggage-rules"
+      ],
+      "last_verified_at": "2026-12-02",
+      "verification_status": "official_verified_conservative",
+      "two_litre_scope": "Terminal 1 only."
+    },
+    {
+      "iata": "LIN",
+      "name": "Milan Linate Airport",
+      "city": "Milan",
+      "country": "Italy",
+      "liquid_limit_ml": 2000,
+      "clear_bag_required": false,
+      "leave_liquids_in_bag": true,
+      "electronics_in_bag": true,
+      "terminal_caveats": "Containers up to 2 L without separating liquids; electronics stay inside cabin luggage.",
+      "official_source": [
+        "https://www.milanolinate-airport.com/en/assistance/baggage-rules"
+      ],
+      "last_verified_at": "2026-12-02",
+      "verification_status": "official_verified"
+    },
+    {
+      "iata": "VCE",
+      "name": "Venice Marco Polo Airport",
+      "city": "Venice",
+      "country": "Italy",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": false,
+      "leave_liquids_in_bag": true,
+      "electronics_in_bag": true,
+      "terminal_caveats": "Maximum 100 ml per container and 1 L combined per passenger. Upgraded scanners let liquids and electronics stay inside; the current airport page does not explicitly require a transparent bag.",
+      "official_source": [
+        "https://www.veneziaairport.it/en_gb/at-the-airport/security-checks"
+      ],
+      "last_verified_at": "2026-12-02",
+      "verification_status": "official_verified",
+      "total_liquid_limit_ml": 1000
+    },
+    {
+      "iata": "ZRH",
+      "name": "Zurich Airport",
+      "city": "Zurich",
+      "country": "Switzerland",
+      "liquid_limit_ml": 2000,
+      "clear_bag_required": false,
+      "leave_liquids_in_bag": true,
+      "electronics_in_bag": true,
+      "terminal_caveats": "Local departures: containers up to 2 L with liquids and electronics left inside. Transfers: 100 ml and a 1-litre bag continue to apply beyond 2026. Pack 100 ml if connecting through ZRH.",
+      "official_source": [
+        "https://www.flughafen-zuerich.ch/en/passengers/fly/all-about-the-flight/what-is-allowed-in-your-baggage"
+      ],
+      "last_verified_at": "2026-12-02",
+      "verification_status": "official_verified_local_departures",
+      "transfer_liquid_limit_ml": 100,
+      "transfer_clear_bag_required": true
+    },
+    {
+      "iata": "VIE",
+      "name": "Vienna International Airport",
+      "city": "Vienna",
+      "country": "Austria",
+      "liquid_limit_ml": 2000,
+      "clear_bag_required": false,
+      "leave_liquids_in_bag": true,
+      "electronics_in_bag": true,
+      "terminal_caveats": "Containers up to 2 L; liquids and electric or electronic devices stay inside cabin bags. Empty thermos flasks before security.",
+      "official_source": [
+        "https://viennaairport.com/en/passengers/airport/security_control"
+      ],
+      "last_verified_at": "2026-12-02",
+      "verification_status": "official_verified"
+    },
+    {
+      "iata": "LIS",
+      "name": "Lisbon Humberto Delgado Airport",
+      "city": "Lisbon",
+      "country": "Portugal",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Containers up to 100 ml in one 1-litre transparent bag presented separately; standard electronics-out screening.",
+      "official_source": [
+        "https://www.ana.pt/en/lis/passenger-guide/baggage/travelling-with-liquids"
+      ],
+      "last_verified_at": "2026-12-02",
+      "verification_status": "official_verified"
+    },
+    {
+      "iata": "CPH",
+      "name": "Copenhagen Airport",
+      "city": "Copenhagen",
+      "country": "Denmark",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": true,
+      "terminal_caveats": "Containers up to 100 ml in one 1-litre clear bag presented separately; electronics stay inside cabin luggage.",
+      "official_source": [
+        "https://www.cph.dk/en/practical/security-checkpoint"
+      ],
+      "last_verified_at": "2026-12-02",
+      "verification_status": "official_verified"
+    },
+    {
+      "iata": "ARN",
+      "name": "Stockholm Arlanda Airport",
+      "city": "Stockholm",
+      "country": "Sweden",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Safe fallback across all checkpoints. At Terminal 5 checkpoint 5F containers stay capped at 100 ml, though an unlimited number may be carried without a plastic bag and with liquids and electronics inside. Terminal 2 and other checkpoints require taking out a 1-litre bag and electronics.",
+      "official_source": [
+        "https://www.swedavia.com/arlanda/security-control",
+        "https://www.swedavia.com/arlanda/baggage"
+      ],
+      "last_verified_at": "2026-12-02",
+      "verification_status": "official_verified_conservative"
+    },
+    {
+      "iata": "OSL",
+      "name": "Oslo Gardermoen Airport",
+      "city": "Oslo",
+      "country": "Norway",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Containers up to 100 ml in one 1-litre clear bag presented separately; remove laptops, cameras, and tablets.",
+      "official_source": [
+        "https://www.avinor.no/en/practical-info/security-check",
+        "https://www.avinor.no/en/practical-info/baggage-rules"
+      ],
+      "last_verified_at": "2026-12-02",
+      "verification_status": "official_verified"
+    },
+    {
+      "iata": "BRU",
+      "name": "Brussels Airport",
+      "city": "Brussels",
+      "country": "Belgium",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Containers up to 100 ml in one 1-litre clear bag presented separately; remove phones, tablets, and laptops.",
+      "official_source": [
+        "https://www.brusselsairport.be/en/passengers/your-travel-planner/access-security-control"
+      ],
+      "last_verified_at": "2026-12-02",
+      "verification_status": "official_verified"
+    },
+    {
+      "iata": "PRG",
+      "name": "Václav Havel Airport Prague",
+      "city": "Prague",
+      "country": "Czechia",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Safe fallback. Terminal 1: 100 ml in a clear bag. Terminal 2: 100 ml containers in a clear bag plus one additional container up to 2 L per passenger. CT lanes allow keeping liquids and electronics packed, but cannot be guaranteed.",
+      "official_source": [
+        "https://www.prg.aero/en/security-check",
+        "https://www.prg.aero/en/may-i-take-beverage-when-boarding-plane"
+      ],
+      "last_verified_at": "2026-12-02",
+      "verification_status": "official_verified_conservative",
+      "two_litre_scope": "One additional container per person in T2; the rest remain limited to 100 ml."
+    },
+    {
+      "iata": "GLA",
+      "name": "Glasgow Airport",
+      "city": "Glasgow",
+      "country": "United Kingdom",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": false,
+      "leave_liquids_in_bag": true,
+      "electronics_in_bag": true,
+      "terminal_caveats": "Single main terminal: liquids up to 100 ml and large electronics stay in hand luggage with no clear bag required and no limit on the number of 100 ml containers; containers capable of holding over 100 ml are not permitted. Plastic or metal flasks must be empty.",
+      "official_source": [
+        "https://www.glasgowairport.com/at-the-airport/airport-security/hand-baggage",
+        "https://www.glasgowairport.com/at-the-airport/airport-security/security-faqs"
+      ],
+      "last_verified_at": "2026-12-02",
+      "verification_status": "official_verified"
+    },
+    {
+      "iata": "PMI",
+      "name": "Palma de Mallorca Airport",
+      "city": "Palma de Mallorca",
+      "country": "Spain",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Common Aena 100 ml rule applies across Palma de Mallorca Airport. Selected lanes already use 3D CT scanners where 100 ml liquids and electronics can stay inside cabin luggage, but because lane assignment cannot be guaranteed, prepare one 1 litre transparent bag and expect to remove electronics.",
+      "official_source": [
+        "https://www.aena.es/en/passengers/baggage-controls/hand-luggage.html",
+        "https://www.aena.es/en/palma-de-mallorca.html"
+      ],
+      "last_verified_at": "2026-12-02",
+      "verification_status": "official_verified"
+    },
+    {
+      "iata": "AGP",
+      "name": "Malaga Airport",
+      "city": "Malaga",
+      "country": "Spain",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Common Aena rule across Terminals 2 and 3 (unified security filter): containers up to 100 ml in one 1 litre transparent resealable bag presented separately; laptops and large electronics out.",
+      "official_source": [
+        "https://www.aena.es/en/passengers/baggage-controls/hand-luggage.html",
+        "https://www.aena.es/en/malaga-costa-del-sol.html"
+      ],
+      "last_verified_at": "2026-12-02",
+      "verification_status": "official_verified"
+    },
+    {
+      "iata": "ALC",
+      "name": "Alicante-Elche Airport",
+      "city": "Alicante",
+      "country": "Spain",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Single passenger terminal under common Aena rules: containers up to 100 ml in one 1 litre transparent resealable bag removed for screening; laptops and large electronics out.",
+      "official_source": [
+        "https://www.aena.es/en/passengers/baggage-controls/hand-luggage.html",
+        "https://www.aena.es/en/alicante-elche-miguel-hernandez.html"
+      ],
+      "last_verified_at": "2026-12-02",
+      "verification_status": "official_verified"
+    },
+    {
+      "iata": "NCE",
+      "name": "Nice Cote d'Azur Airport",
+      "city": "Nice",
+      "country": "France",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Terminals 1 and 2 enforce the standard EU 100 ml limit: liquids, aerosols and gels in containers up to 100 ml inside one closed transparent 1 litre bag presented separately; remove laptops and large electronics.",
+      "official_source": [
+        "https://www.nice.aeroport.fr/en/guide/security-control",
+        "https://www.nice.aeroport.fr/en/guide/luggage"
+      ],
+      "last_verified_at": "2026-12-02",
+      "verification_status": "official_verified"
+    },
+    {
+      "iata": "NAP",
+      "name": "Naples International Airport",
+      "city": "Naples",
+      "country": "Italy",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Conservative 100 ml fallback retained. GESAC issued a 1 December 2026 press release announcing new 3D scanners allowing containers up to 2 L with liquids and electronics in the bag, while the official departure and FAQ pages still published the 100 ml / 1 litre clear-bag rule (noting soft cheeses such as mozzarella count as pastes).",
+      "official_source": [
+        "https://www.aeroportodinapoli.it/en/departure",
+        "https://www.aeroportodinapoli.it/en/press-releases"
+      ],
+      "last_verified_at": "2026-12-02",
+      "verification_status": "official_discrepancy_conservative_fallback",
+      "two_litre_scope": "GESAC press release of 1 Dec 2026 announced 3D scanners for containers up to 2 L and electronics inside cabin bags, while the official departure page still published 100 ml."
+    },
+    {
+      "iata": "BGY",
+      "name": "Milan Bergamo Airport",
+      "city": "Bergamo",
+      "country": "Italy",
+      "liquid_limit_ml": 2000,
+      "clear_bag_required": false,
+      "leave_liquids_in_bag": true,
+      "electronics_in_bag": true,
+      "terminal_caveats": "Single passenger terminal equipped with EDS CB3 CT scanners. SACBO allows liquid containers up to 2 L in hand luggage with no transparent bag required, and both liquids and electronics stay inside cabin bags.",
+      "official_source": [
+        "https://www.milanbergamoairport.it/en/security-checks",
+        "https://www.milanbergamoairport.it/it/controlli-sicurezza/"
+      ],
+      "last_verified_at": "2026-12-02",
+      "verification_status": "official_verified"
+    },
+    {
+      "iata": "HAM",
+      "name": "Hamburg Airport",
+      "city": "Hamburg",
+      "country": "Germany",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Central Plaza security checkpoint serving Terminals 1 and 2: official Hamburg Airport and Federal Police rules keep 100 ml per container in one 1 litre transparent bag; keep laptops and large electronics easy to remove into trays.",
+      "official_source": [
+        "https://www.hamburg-airport.de/en/depart-arrive/baggage/carry-on-baggage-8490",
+        "https://www.hamburg-airport.de/en/depart-arrive/security-check-metanavi/security-check"
+      ],
+      "last_verified_at": "2026-12-02",
+      "verification_status": "official_verified"
+    },
+    {
+      "iata": "DUS",
+      "name": "Dusseldorf Airport",
+      "city": "Dusseldorf",
+      "country": "Germany",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Single terminal with Piers A, B and C connected airside: official DUS guidance caps liquids, gels and pastes at 100 ml per container in one 1 litre transparent bag and requires all electronic devices to be presented separately at security.",
+      "official_source": [
+        "https://www.dus.com/en/inform/baggage/hand-luggage-and-checked-baggage",
+        "https://www.dus.com/en/inform/security-control"
+      ],
+      "last_verified_at": "2026-12-02",
+      "verification_status": "official_verified"
+    },
+    {
+      "iata": "WAW",
+      "name": "Warsaw Chopin Airport",
+      "city": "Warsaw",
+      "country": "Poland",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Conservative 100 ml fallback during security checkpoint modernisation. Warsaw Chopin's baggage page lists up to 2 L in Zones AB, CD and E in its opening summary, while a lower section still specifies 100 ml in a 1 litre transparent bag for Zone CD; pack 100 ml until every checkpoint zone matches.",
+      "official_source": [
+        "https://lotnisko-chopina.pl/en/baggage/baggage-rules",
+        "https://lotnisko-chopina.pl/en/news/security-control-modernisation"
+      ],
+      "last_verified_at": "2026-12-02",
+      "verification_status": "official_discrepancy_conservative_fallback",
+      "two_litre_scope": "Zone AB and summary text list up to 2 L, while a lower section of the official baggage page still lists 100 ml in a 1 L bag for Zone CD during modernisation."
+    },
+    {
+      "iata": "KRK",
+      "name": "Krakow Airport",
+      "city": "Krakow",
+      "country": "Poland",
+      "liquid_limit_ml": 2000,
+      "clear_bag_required": false,
+      "leave_liquids_in_bag": true,
+      "electronics_in_bag": true,
+      "terminal_caveats": "Single terminal with 3D CT security scanners: official Krakow Airport guidance allows liquid containers up to 2 L with no transparent plastic bag required, and both liquids and electronic equipment remain inside hand baggage.",
+      "official_source": [
+        "https://krakowairport.pl/en/passenger/travel/pre-flight-check/security-control",
+        "https://krakowairport.pl/en/passenger/travel/before-travel/your-luggage/carry-on-luggage"
+      ],
+      "last_verified_at": "2026-12-02",
+      "verification_status": "official_verified"
+    },
+    {
+      "iata": "BUD",
+      "name": "Budapest Ferenc Liszt International Airport",
+      "city": "Budapest",
+      "country": "Hungary",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Terminals 2A and 2B apply the 100 ml rule: containers up to 100 ml (or 100 g) packed in one 1 litre resealable clear bag placed separately on the tray; remove laptops and large electronics as instructed at screening.",
+      "official_source": [
+        "https://www.bud.hu/en/flight-and-travel-information/travel/security-screening"
+      ],
+      "last_verified_at": "2026-12-02",
+      "verification_status": "official_verified"
+    },
+    {
+      "iata": "ATH",
+      "name": "Athens International Airport",
+      "city": "Athens",
+      "country": "Greece",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Main Terminal (Intra-Schengen and Extra-Schengen checkpoints) and Satellite Terminal enforce the 100 ml limit in one 1 litre transparent resealable bag removed for screening; place laptops and tablets without cases into trays.",
+      "official_source": [
+        "https://www.aia.gr/en/traveller/procedures/security-airport",
+        "https://www.aia.gr/en/traveller/procedures/baggage-information"
+      ],
+      "last_verified_at": "2026-12-02",
+      "verification_status": "official_verified"
+    },
+    {
+      "iata": "OPO",
+      "name": "Porto Airport",
+      "city": "Porto",
+      "country": "Portugal",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Safe fallback airport-wide. ANA confirms selected security checkpoints at Porto already use new X-ray equipment accepting up to 2 L without a clear bag, but because passengers cannot predict which lane they will pass through, ANA recommends packing 100 ml containers in one 1 litre transparent bag presented separately.",
+      "official_source": [
+        "https://www.portoairport.pt/en/opo/passenger-guide/plan-your-trip/security-screening",
+        "https://www.portoairport.pt/en/opo/passenger-guide/baggage/travelling-with-liquids"
+      ],
+      "last_verified_at": "2026-12-02",
+      "verification_status": "official_verified_conservative",
+      "two_litre_scope": "Selected Porto checkpoints use new equipment accepting up to 2 L without a clear bag, but ANA advises 100 ml because lane assignment cannot be predicted."
+    },
+    {
+      "iata": "FAO",
+      "name": "Faro Airport",
+      "city": "Faro",
+      "country": "Portugal",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Single terminal under standard ANA rules: containers up to 100 ml (or 100 g) in one 1 litre (20 x 20 cm) transparent resealable bag placed separately on the tray; remove laptops and large electronics as instructed.",
+      "official_source": [
+        "https://www.faroairport.pt/en/fao/passenger-guide/plan-your-trip/security-screening",
+        "https://www.faroairport.pt/en/fao/passenger-guide/baggage/travelling-with-liquids"
+      ],
+      "last_verified_at": "2026-12-02",
+      "verification_status": "official_verified"
+    },
+    {
+      "iata": "LPL",
+      "name": "Liverpool John Lennon Airport",
+      "city": "Liverpool",
+      "country": "United Kingdom",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": false,
+      "leave_liquids_in_bag": true,
+      "electronics_in_bag": true,
+      "terminal_caveats": "Ordinary liquids can stay packed without a clear bag. Liquid medicines and baby feeds over 100 ml go into a separate tray for screening.",
+      "official_source": [
+        "https://www.liverpoolairport.com/prepare/security/baggage-information",
+        "https://www.liverpoolairport.com/prepare/security"
+      ],
+      "last_verified_at": "2026-12-03",
+      "verification_status": "official_verified"
+    },
+    {
+      "iata": "NCL",
+      "name": "Newcastle International Airport",
+      "city": "Newcastle",
+      "country": "United Kingdom",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": false,
+      "leave_liquids_in_bag": true,
+      "electronics_in_bag": true,
+      "terminal_caveats": "Newcastle's scanners let passengers leave liquids and laptops inside, but the capacity of each liquid container must still be 100 ml or less.",
+      "official_source": [
+        "https://www.newcastleairport.com/preparing-for-travel/security-faqs"
+      ],
+      "last_verified_at": "2026-12-03",
+      "verification_status": "official_verified"
+    },
+    {
+      "iata": "EMA",
+      "name": "East Midlands Airport",
+      "city": "Derby / Nottingham",
+      "country": "United Kingdom",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": false,
+      "leave_liquids_in_bag": true,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Liquids can stay packed without a clear bag. Refillable travel containers need a printed volume marking; handwritten markings and stickers are not accepted.",
+      "official_source": [
+        "https://www.eastmidlandsairport.com/help/security"
+      ],
+      "last_verified_at": "2026-12-03",
+      "verification_status": "official_verified"
+    },
+    {
+      "iata": "BFS",
+      "name": "Belfast International Airport",
+      "city": "Belfast",
+      "country": "United Kingdom",
+      "liquid_limit_ml": 2000,
+      "clear_bag_required": false,
+      "leave_liquids_in_bag": true,
+      "electronics_in_bag": true,
+      "terminal_caveats": "Next-generation CT security scanners allow liquid containers up to 2 litres inside cabin bags without a clear plastic bag; electronics stay inside luggage. Check your return airport before packing bottles over 100 ml.",
+      "official_source": [
+        "https://www.belfastairport.com/airport-guide/security/hand-luggage"
+      ],
+      "last_verified_at": "2026-12-03",
+      "verification_status": "official_verified"
+    },
+    {
+      "iata": "BHD",
+      "name": "George Best Belfast City Airport",
+      "city": "Belfast",
+      "country": "United Kingdom",
+      "liquid_limit_ml": 2000,
+      "clear_bag_required": false,
+      "leave_liquids_in_bag": true,
+      "electronics_in_bag": true,
+      "terminal_caveats": "Upgraded CT security lanes permit liquid containers up to 2 litres inside carry-on luggage without removing liquids or large electronics; return flights from 100 ml airports still enforce 100 ml.",
+      "official_source": [
+        "https://www.belfastcityairport.com/FAQs"
+      ],
+      "last_verified_at": "2026-12-03",
+      "verification_status": "official_verified"
+    },
+    {
+      "iata": "ABZ",
+      "name": "Aberdeen International Airport",
+      "city": "Aberdeen",
+      "country": "United Kingdom",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": false,
+      "leave_liquids_in_bag": true,
+      "electronics_in_bag": true,
+      "terminal_caveats": "There is no published cap on the number of 100 ml containers. Ordinary liquids and larger electronics can remain inside the cabin bag.",
+      "official_source": [
+        "https://www.aberdeenairport.com/aberdeen-airport-guide/airport-security"
+      ],
+      "last_verified_at": "2026-12-03",
+      "verification_status": "official_verified"
+    },
+    {
+      "iata": "LCY",
+      "name": "London City Airport",
+      "city": "London",
+      "country": "United Kingdom",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": false,
+      "leave_liquids_in_bag": true,
+      "electronics_in_bag": true,
+      "terminal_caveats": "CT scanners let passengers keep liquids and electronics inside cabin bags without a clear bag, while the published per-container limit stays capped at 100 ml (check latest airport guidance before packing larger bottles).",
+      "official_source": [
+        "https://www.londoncityairport.com/at-the-airport/need-to-know/security-baggage"
+      ],
+      "last_verified_at": "2026-12-03",
+      "verification_status": "official_verified"
+    },
+    {
+      "iata": "BOH",
+      "name": "Bournemouth Airport",
+      "city": "Bournemouth",
+      "country": "United Kingdom",
+      "liquid_limit_ml": 2000,
+      "clear_bag_required": false,
+      "leave_liquids_in_bag": true,
+      "electronics_in_bag": true,
+      "terminal_caveats": "Next-generation scanners allow containers up to 2 litres inside hand luggage with no clear bag required; check return airport restrictions before bringing bottles over 100 ml.",
+      "official_source": [
+        "https://www.bournemouthairport.com/passenger-information"
+      ],
+      "last_verified_at": "2026-12-03",
+      "verification_status": "official_verified"
+    },
+    {
+      "iata": "LBA",
+      "name": "Leeds Bradford Airport",
+      "city": "Leeds",
+      "country": "United Kingdom",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": false,
+      "leave_liquids_in_bag": true,
+      "electronics_in_bag": true,
+      "terminal_caveats": "No specified limit on the number of 100 ml containers. Leave ordinary liquids and electronics in hand luggage; remove exempt medicines and baby formula above 100 ml for separate screening.",
+      "official_source": [
+        "https://www.leedsbradfordairport.co.uk/help/security",
+        "https://www.leedsbradfordairport.co.uk/the-latest/security-upgrade-updates"
+      ],
+      "last_verified_at": "2026-12-03",
+      "verification_status": "official_verified"
+    },
+    {
+      "iata": "MLA",
+      "name": "Malta International Airport",
+      "city": "Luqa / Valletta",
+      "country": "Malta",
+      "liquid_limit_ml": 2000,
+      "clear_bag_required": false,
+      "leave_liquids_in_bag": true,
+      "electronics_in_bag": true,
+      "terminal_caveats": "Central security checkpoint permits liquid containers up to 2 litres in carry-on luggage without removal; verify your return airport's limit as 100 ml still applies at many EU/UK hubs.",
+      "official_source": [
+        "https://www.maltairport.com/passenger/security-passport-control/hand-luggage"
+      ],
+      "last_verified_at": "2026-12-03",
+      "verification_status": "official_verified"
+    },
+    {
+      "iata": "CWL",
+      "name": "Cardiff Airport",
+      "city": "Cardiff",
+      "country": "United Kingdom",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": false,
+      "leave_liquids_in_bag": true,
+      "electronics_in_bag": true,
+      "terminal_caveats": "Cardiff's next-generation checkpoint lets liquids up to 100 ml and electronics stay packed. Keep your boarding pass ready before joining the security queue.",
+      "official_source": [
+        "https://cardiff-airport.com/airport-security-cwl"
+      ],
+      "last_verified_at": "2026-12-03",
+      "verification_status": "official_verified"
+    },
+    {
+      "iata": "SEN",
+      "name": "London Southend Airport",
+      "city": "Southend-on-Sea",
+      "country": "United Kingdom",
+      "liquid_limit_ml": 2000,
+      "clear_bag_required": false,
+      "leave_liquids_in_bag": true,
+      "electronics_in_bag": true,
+      "terminal_caveats": "C3 screening accepts containers up to 2 litres. Empty metal containers and flasks; aerosols larger than 500 ml are not permitted under the airport's published guidance.",
+      "official_source": [
+        "https://londonsouthendairport.com/flights/security-preparation/"
+      ],
+      "last_verified_at": "2026-12-03",
+      "verification_status": "official_verified"
+    },
+    {
+      "iata": "PIK",
+      "name": "Glasgow Prestwick Airport",
+      "city": "Prestwick",
+      "country": "United Kingdom",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Prestwick (PIK) publishes a single clear resealable bag no larger than 20 x 20 cm. Do not apply Glasgow Airport (GLA) packing procedures to departures from Prestwick.",
+      "official_source": [
+        "https://www.glasgowprestwick.com/security/"
+      ],
+      "last_verified_at": "2026-12-03",
+      "verification_status": "official_verified"
+    },
+    {
+      "iata": "SOU",
+      "name": "Southampton Airport",
+      "city": "Southampton",
+      "country": "United Kingdom",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": false,
+      "leave_liquids_in_bag": true,
+      "electronics_in_bag": true,
+      "terminal_caveats": "Southampton allows any number of containers of 100 ml or less within your cabin baggage allowance. Larger partially full bottles are not permitted.",
+      "official_source": [
+        "https://www.southamptonairport.com/at-the-airport/security-screening/"
+      ],
+      "last_verified_at": "2026-12-03",
+      "verification_status": "official_verified"
+    },
+    {
+      "iata": "INV",
+      "name": "Inverness Airport",
+      "city": "Inverness",
+      "country": "United Kingdom",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "HIAL asks passengers to remove liquids from cabin baggage and present the 20 x 20 cm plastic bag in a tray for screening.",
+      "official_source": [
+        "https://www.hial.co.uk/inverness-airport/security-search-faqs-expect-airport-1/8"
+      ],
+      "last_verified_at": "2026-12-03",
+      "verification_status": "official_verified"
+    },
+    {
+      "iata": "ACE",
+      "name": "Lanzarote Airport",
+      "city": "Arrecife",
+      "country": "Spain",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Use Aena's standard 100 ml packing rule at Cesar Manrique-Lanzarote, whichever terminal your airline uses. Present the single resealable bag separately.",
+      "official_source": [
+        "https://www.aena.es/en/cesar-manrique-lanzarote.html",
+        "https://www.aena.es/en/passengers/baggage-controls/hand-luggage.html"
+      ],
+      "last_verified_at": "2026-12-03",
+      "verification_status": "official_verified"
+    },
+    {
+      "iata": "VLC",
+      "name": "Valencia Airport",
+      "city": "Valencia",
+      "country": "Spain",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Use Aena's standard 100 ml rule for departures from Valencia-Manises. Put creams and pastes in the same clear 1-litre bag as other liquids.",
+      "official_source": [
+        "https://www.aena.es/en/valencia.html",
+        "https://www.aena.es/en/passengers/baggage-controls/hand-luggage.html"
+      ],
+      "last_verified_at": "2026-12-03",
+      "verification_status": "official_verified"
+    },
+    {
+      "iata": "SVQ",
+      "name": "Seville Airport",
+      "city": "Seville",
+      "country": "Spain",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Use Aena's standard rule at Seville-San Pablo: take the clear 1-litre bag out at screening, including creams, gels and toothpaste.",
+      "official_source": [
+        "https://www.aena.es/en/sevilla.html",
+        "https://www.aena.es/en/passengers/baggage-controls/hand-luggage.html"
+      ],
+      "last_verified_at": "2026-12-03",
+      "verification_status": "official_verified"
+    },
+    {
+      "iata": "IBZ",
+      "name": "Ibiza Airport",
+      "city": "Ibiza",
+      "country": "Spain",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Aena's standard rule covers sunscreen brought from your hotel: ordinary containers must hold at most 100 ml and fit in one resealable 1-litre bag.",
+      "official_source": [
+        "https://www.aena.es/en/ibiza.html",
+        "https://www.aena.es/en/passengers/baggage-controls/hand-luggage.html"
+      ],
+      "last_verified_at": "2026-12-03",
+      "verification_status": "official_verified"
+    },
+    {
+      "iata": "TFS",
+      "name": "Tenerife South Airport",
+      "city": "Granadilla de Abona",
+      "country": "Spain",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Use Aena's standard 100 ml rule for departures from Tenerife South (TFS); check the IATA code on your booking so you do not confuse it with Tenerife North (TFN).",
+      "official_source": [
+        "https://www.aena.es/en/tenerife-sur.html",
+        "https://www.aena.es/en/passengers/baggage-controls/hand-luggage.html"
+      ],
+      "last_verified_at": "2026-12-03",
+      "verification_status": "official_verified"
+    },
+    {
+      "iata": "TFN",
+      "name": "Tenerife North Airport",
+      "city": "San Cristobal de La Laguna",
+      "country": "Spain",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Aena's 100 ml packing guidance also applies to domestic departures from Tenerife Norte-Ciudad de La Laguna. Use the strictest limit if screened again after connecting.",
+      "official_source": [
+        "https://www.aena.es/en/tenerife-norte-ciudad-de-la-laguna.html",
+        "https://www.aena.es/en/passengers/baggage-controls/hand-luggage.html"
+      ],
+      "last_verified_at": "2026-12-03",
+      "verification_status": "official_verified"
+    },
+    {
+      "iata": "PSA",
+      "name": "Pisa Airport",
+      "city": "Pisa",
+      "country": "Italy",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Galileo Galilei Airport publishes a single resealable bag of up to 1 litre (about 18 x 20 cm) for standard liquids, presented separately from cabin baggage.",
+      "official_source": [
+        "https://pisa-airport.it/en/passengers/flights/before-departure/liquids"
+      ],
+      "last_verified_at": "2026-12-03",
+      "verification_status": "official_verified"
+    },
+    {
+      "iata": "SPU",
+      "name": "Split Airport",
+      "city": "Split",
+      "country": "Croatia",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Split Airport asks passengers to present all liquids. Pack up to 100 ml or 100 g per container in a fully closed, resealable clear bag of up to 1 litre.",
+      "official_source": [
+        "https://www.split-airport.hr/security-check/"
+      ],
+      "last_verified_at": "2026-12-03",
+      "verification_status": "official_verified"
+    },
+    {
+      "iata": "DBV",
+      "name": "Dubrovnik Airport",
+      "city": "Dubrovnik",
+      "country": "Croatia",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Dubrovnik's operator explicitly says the 2-litre allowances reported at some EU airports do not apply at Ruder Boskovic Airport. Bring just one clear bag of up to 1 litre.",
+      "official_source": [
+        "https://www.dbv.hr/en/notice-for-passengers-liquid-restrictions/1656"
+      ],
+      "last_verified_at": "2026-12-03",
+      "verification_status": "official_verified"
+    },
+    {
+      "iata": "GVA",
+      "name": "Geneva Airport",
+      "city": "Geneva",
+      "country": "Switzerland",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Geneva publishes a 100 ml or 100 g limit per container in one closed, transparent 1-litre bag. Present the bag and electronics separately. Essential liquid medicines can exceed 100 ml but must also be presented separately.",
+      "official_source": [
+        "https://www.gva.ch/en/passengers/travel-preparation/at-the-airport/security-screening"
+      ],
+      "last_verified_at": "2026-12-03",
+      "verification_status": "official_verified"
+    },
+    {
+      "iata": "SNN",
+      "name": "Shannon Airport",
+      "city": "Shannon",
+      "country": "Ireland",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Pack liquids in containers of 100 ml or less inside one clear resealable 1-litre bag and keep laptops easy to reach. Shannon has trialled 3D screening lanes, yet we hold 100 ml as the safe baseline because uniform 2-litre clearance is not confirmed on every lane or return connection.",
+      "official_source": [
+        "https://www.shannonairport.ie/"
+      ],
+      "last_verified_at": "2026-12-08",
+      "verification_status": "official_conservative_standard_rule"
+    },
+    {
+      "iata": "LUX",
+      "name": "Luxembourg Airport",
+      "city": "Luxembourg City",
+      "country": "Luxembourg",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Findel runs a single passenger terminal where standard EU 100 ml rules govern carry-on liquids. Put gels, sprays, and toiletries in one transparent 1-litre zip bag for the trays and pull laptops and tablets out before the belt.",
+      "official_source": [
+        "https://www.lux-airport.lu/"
+      ],
+      "last_verified_at": "2026-12-08",
+      "verification_status": "official_conservative_standard_rule"
+    },
+    {
+      "iata": "CRL",
+      "name": "Brussels South Charleroi Airport",
+      "city": "Charleroi",
+      "country": "Belgium",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Both Terminal 1 and Terminal 2 at Charleroi hold hand-luggage liquids to 100 ml per bottle inside a single clear 1-litre pouch. Low-cost flights here often attract strict bag checks, so put Belgian beer, sauces, or spreadable chocolate over 100 ml in hold luggage.",
+      "official_source": [
+        "https://www.brussels-charleroi-airport.com/"
+      ],
+      "last_verified_at": "2026-12-08",
+      "verification_status": "official_conservative_standard_rule"
+    },
+    {
+      "iata": "EIN",
+      "name": "Eindhoven Airport",
+      "city": "Eindhoven",
+      "country": "Netherlands",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Eindhoven operates one compact departure hall with conventional 100 ml liquid checks. Keep toiletries and gels in a single 1-litre clear bag ready for screening trays alongside laptops and tablets, and do not count on a 2-litre exemption.",
+      "official_source": [
+        "https://www.eindhovenairport.nl/"
+      ],
+      "last_verified_at": "2026-12-08",
+      "verification_status": "official_conservative_standard_rule"
+    },
+    {
+      "iata": "RTM",
+      "name": "Rotterdam The Hague Airport",
+      "city": "Rotterdam",
+      "country": "Netherlands",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "All flights at Rotterdam The Hague pass through one central security hall under the 100 ml bottle cap. Pack liquid containers in one closed 1-litre transparent bag placed separately in a tray, and take large electronics out of sleeves.",
+      "official_source": [
+        "https://www.rotterdamthehagueairport.nl/"
+      ],
+      "last_verified_at": "2026-12-08",
+      "verification_status": "official_conservative_standard_rule"
+    },
+    {
+      "iata": "NUE",
+      "name": "Nuremberg Airport",
+      "city": "Nuremberg",
+      "country": "Germany",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Nuremberg’s departure gates share a single terminal checkpoint staffed under German Federal Police rules: 100 ml maximum per container in one clear 1-litre bag presented separately, with laptops and tablets removed into trays.",
+      "official_source": [
+        "https://www.airport-nuernberg.de/"
+      ],
+      "last_verified_at": "2026-12-08",
+      "verification_status": "official_conservative_standard_rule"
+    },
+    {
+      "iata": "STR",
+      "name": "Stuttgart Airport",
+      "city": "Stuttgart",
+      "country": "Germany",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Departures across Stuttgart’s four linked terminal halls enforce the 100 ml container limit inside one 1-litre transparent resealable bag. Take both the liquids bag and large electronics out at the belt unless officers direct you onto a newer lane.",
+      "official_source": [
+        "https://www.stuttgart-airport.com/"
+      ],
+      "last_verified_at": "2026-12-08",
+      "verification_status": "official_conservative_standard_rule"
+    },
+    {
+      "iata": "CGN",
+      "name": "Cologne Bonn Airport",
+      "city": "Cologne",
+      "country": "Germany",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Cologne Bonn routes Terminal 1 and Terminal 2 passengers through security under standard German 100 ml rules. Pack toiletries in one clear 1-litre zip bag, pull laptops and tablets out for screening, and check bottled local spirits into hold luggage.",
+      "official_source": [
+        "https://www.koeln-bonn-airport.de/"
+      ],
+      "last_verified_at": "2026-12-08",
+      "verification_status": "official_conservative_standard_rule"
+    },
+    {
+      "iata": "HAJ",
+      "name": "Hannover Airport",
+      "city": "Hanover",
+      "country": "Germany",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Terminals A, B, and C at Hannover Airport keep the 100 ml cap per liquid container inside a single transparent 1-litre bag. Place the bag and any laptops or tablets separately in trays at security.",
+      "official_source": [
+        "https://www.hannover-airport.de/"
+      ],
+      "last_verified_at": "2026-12-08",
+      "verification_status": "official_conservative_standard_rule"
+    },
+    {
+      "iata": "BRE",
+      "name": "Bremen Airport",
+      "city": "Bremen",
+      "country": "Germany",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Bremen funnels departures through its main terminal hall under the 100 ml container limit. Keep liquids, aerosols, and pastes inside one resealable 1-litre clear bag and remove laptops and tablets before scanning.",
+      "official_source": [
+        "https://www.bremen-airport.com/"
+      ],
+      "last_verified_at": "2026-12-08",
+      "verification_status": "official_conservative_standard_rule"
+    },
+    {
+      "iata": "LEJ",
+      "name": "Leipzig/Halle Airport",
+      "city": "Leipzig",
+      "country": "Germany",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Leipzig/Halle applies the 100 ml per-bottle rule across its central departure checkpoint. Pack every liquid, gel, and cream inside one transparent 1-litre bag presented separately alongside laptops and large electronics.",
+      "official_source": [
+        "https://www.mdf-ag.com/"
+      ],
+      "last_verified_at": "2026-12-08",
+      "verification_status": "official_conservative_standard_rule"
+    },
+    {
+      "iata": "DRS",
+      "name": "Dresden Airport",
+      "city": "Dresden",
+      "country": "Germany",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Dresden’s single terminal building uses standard German security screening: containers of 100 ml or less inside one 1-litre clear bag placed in a tray, with laptops and tablets taken out of cabin luggage.",
+      "official_source": [
+        "https://www.dresden-airport.de/"
+      ],
+      "last_verified_at": "2026-12-08",
+      "verification_status": "official_conservative_standard_rule"
+    },
+    {
+      "iata": "LPA",
+      "name": "Gran Canaria Airport",
+      "city": "Las Palmas",
+      "country": "Spain",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Gran Canaria follows Aena’s Spanish airport rules across its main terminal: 100 ml maximum per bottle in one clear 1-litre bag taken out at security, plus laptops out. Pack local mojo sauces, rum, or aloe vera gels over 100 ml in checked bags.",
+      "official_source": [
+        "https://www.aena.es/en/gran-canaria.html",
+        "https://www.aena.es/en/passengers/baggage-controls/hand-luggage.html"
+      ],
+      "last_verified_at": "2026-12-08",
+      "verification_status": "official_conservative_standard_rule"
+    },
+    {
+      "iata": "FUE",
+      "name": "Fuerteventura Airport",
+      "city": "Puerto del Rosario",
+      "country": "Spain",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Fuerteventura’s single terminal applies Aena’s 100 ml cap on every departure lane. Keep sunscreen, toiletries, and aloe gels at 100 ml or smaller inside one transparent 1-litre bag, and remove laptops and tablets into separate trays.",
+      "official_source": [
+        "https://www.aena.es/en/fuerteventura.html",
+        "https://www.aena.es/en/passengers/baggage-controls/hand-luggage.html"
+      ],
+      "last_verified_at": "2026-12-08",
+      "verification_status": "official_conservative_standard_rule"
+    },
+    {
+      "iata": "SPC",
+      "name": "La Palma Airport",
+      "city": "Santa Cruz de la Palma",
+      "country": "Spain",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "At La Palma Airport, Aena screening limits cabin liquids to 100 ml per container inside one clear 1-litre pouch presented separately, with large electronics removed. Bottles of island wine or honey liqueur over 100 ml must go in checked luggage or come from airside shops.",
+      "official_source": [
+        "https://www.aena.es/en/la-palma.html",
+        "https://www.aena.es/en/passengers/baggage-controls/hand-luggage.html"
+      ],
+      "last_verified_at": "2026-12-08",
+      "verification_status": "official_conservative_standard_rule"
+    },
+    {
+      "iata": "XRY",
+      "name": "Jerez Airport",
+      "city": "Jerez de la Frontera",
+      "country": "Spain",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Jerez Airport’s single passenger hall runs standard Aena screening: 100 ml per bottle inside one transparent 1-litre bag removed for inspection, alongside laptops and tablets. Sherry purchased in town over 100 ml cannot clear security in hand luggage.",
+      "official_source": [
+        "https://www.aena.es/en/jerez.html",
+        "https://www.aena.es/en/passengers/baggage-controls/hand-luggage.html"
+      ],
+      "last_verified_at": "2026-12-08",
+      "verification_status": "official_conservative_standard_rule"
+    },
+    {
+      "iata": "BIO",
+      "name": "Bilbao Airport",
+      "city": "Bilbao",
+      "country": "Spain",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Bilbao’s Calatrava terminal enforces Aena’s 100 ml container limit in one resealable 1-litre transparent bag taken out for trays, with laptops removed. Pack txakoli, Rioja bottles, or jarred preserves over 100 ml in hold baggage.",
+      "official_source": [
+        "https://www.aena.es/en/bilbao.html",
+        "https://www.aena.es/en/passengers/baggage-controls/hand-luggage.html"
+      ],
+      "last_verified_at": "2026-12-08",
+      "verification_status": "official_conservative_standard_rule"
+    },
+    {
+      "iata": "OVD",
+      "name": "Asturias Airport",
+      "city": "Oviedo",
+      "country": "Spain",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Asturias Airport keeps Aena’s standard 100 ml per-container rule across its single terminal hall. Put liquids in one transparent 1-litre bag for the tray, take laptops out, and check Asturian cider or soft cheeses over 100 ml into the hold.",
+      "official_source": [
+        "https://www.aena.es/en/asturias.html",
+        "https://www.aena.es/en/passengers/baggage-controls/hand-luggage.html"
+      ],
+      "last_verified_at": "2026-12-08",
+      "verification_status": "official_conservative_standard_rule"
+    },
+    {
+      "iata": "EAS",
+      "name": "San Sebastian Airport",
+      "city": "Hondarribia",
+      "country": "Spain",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Hondarribia’s small single-hall terminal serving San Sebastian enforces Aena’s 100 ml bottle cap inside one clear 1-litre bag placed separately in a tray, with laptops and tablets unpacked.",
+      "official_source": [
+        "https://www.aena.es/en/san-sebastian.html",
+        "https://www.aena.es/en/passengers/baggage-controls/hand-luggage.html"
+      ],
+      "last_verified_at": "2026-12-08",
+      "verification_status": "official_conservative_standard_rule"
+    },
+    {
+      "iata": "MAH",
+      "name": "Menorca Airport",
+      "city": "Mahon",
+      "country": "Spain",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Menorca Airport’s terminal follows Aena’s 100 ml rule across all departure lanes. If you flew out of a UK 2-litre hub with large sunscreen, leave it behind or check a bag home; soft Mahon-style spreads and local gin over 100 ml also stay out of hand luggage.",
+      "official_source": [
+        "https://www.aena.es/en/menorca.html",
+        "https://www.aena.es/en/passengers/baggage-controls/hand-luggage.html"
+      ],
+      "last_verified_at": "2026-12-08",
+      "verification_status": "official_conservative_standard_rule"
+    },
+    {
+      "iata": "LYS",
+      "name": "Lyon-Saint Exupery Airport",
+      "city": "Lyon",
+      "country": "France",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Both Terminal 1 and Terminal 2 at Lyon-Saint Exupery hold liquids to 100 ml per container inside one clear 1-litre zip bag presented separately, with laptops removed. Beaujolais or Rhone bottles bought in town belong in checked bags.",
+      "official_source": [
+        "https://www.lyonaeroports.com/"
+      ],
+      "last_verified_at": "2026-12-08",
+      "verification_status": "official_conservative_standard_rule"
+    },
+    {
+      "iata": "MRS",
+      "name": "Marseille Provence Airport",
+      "city": "Marseille",
+      "country": "France",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Marseille Provence splits flights between Terminal 1 (Halls A and B) and low-cost Terminal 2, all under the French 100 ml limit in one clear 1-litre bag taken out for trays alongside laptops. Local olive oil, pastis, and tapenade jars over 100 ml count as liquids or pastes.",
+      "official_source": [
+        "https://www.marseille.aeroport.fr/"
+      ],
+      "last_verified_at": "2026-12-08",
+      "verification_status": "official_conservative_standard_rule"
+    },
+    {
+      "iata": "BOD",
+      "name": "Bordeaux-Merignac Airport",
+      "city": "Bordeaux",
+      "country": "France",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Across Hall A, Hall B, and low-cost Terminal Billi, Bordeaux-Merignac enforces the 100 ml cap inside a single 1-litre clear pouch taken out with laptops and tablets. Wine bought at chateaux or city shops must go in checked luggage unless bought airside.",
+      "official_source": [
+        "https://www.bordeaux.aeroport.fr/"
+      ],
+      "last_verified_at": "2026-12-08",
+      "verification_status": "official_conservative_standard_rule"
+    },
+    {
+      "iata": "TLS",
+      "name": "Toulouse-Blagnac Airport",
+      "city": "Toulouse",
+      "country": "France",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Toulouse-Blagnac sends departing passengers across Halls A to D through standard French security screening: 100 ml maximum per bottle in one transparent 1-litre bag removed for trays, with laptops and large electronics placed separately.",
+      "official_source": [
+        "https://www.toulouse.aeroport.fr/"
+      ],
+      "last_verified_at": "2026-12-08",
+      "verification_status": "official_conservative_standard_rule"
+    },
+    {
+      "iata": "NTE",
+      "name": "Nantes Atlantique Airport",
+      "city": "Nantes",
+      "country": "France",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Nantes Atlantique operates one L-shaped terminal under standard EU 100 ml screening rules. Present liquids in one clear 1-litre bag separately from your cabin bag and unpack laptops and tablets before the scanner.",
+      "official_source": [
+        "https://www.nantes.aeroport.fr/"
+      ],
+      "last_verified_at": "2026-12-08",
+      "verification_status": "official_conservative_standard_rule"
+    },
+    {
+      "iata": "SXB",
+      "name": "Strasbourg Airport",
+      "city": "Strasbourg",
+      "country": "France",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Strasbourg’s single terminal hall caps cabin liquids at 100 ml per item inside one closed transparent 1-litre pouch placed in a tray, with laptops taken out. Alsatian wine or cremant over 100 ml must travel in hold luggage.",
+      "official_source": [
+        "https://www.strasbourg.aeroport.fr/"
+      ],
+      "last_verified_at": "2026-12-08",
+      "verification_status": "official_conservative_standard_rule"
+    },
+    {
+      "iata": "MPL",
+      "name": "Montpellier Mediterranee Airport",
+      "city": "Montpellier",
+      "country": "France",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Montpellier Mediterranee funnels departures through a single terminal checkpoint enforcing 100 ml per bottle inside one clear 1-litre bag presented separately, plus laptops and tablets unpacked into trays.",
+      "official_source": [
+        "https://www.montpellier.aeroport.fr/"
+      ],
+      "last_verified_at": "2026-12-08",
+      "verification_status": "official_conservative_standard_rule"
+    },
+    {
+      "iata": "CIA",
+      "name": "Rome Ciampino Airport",
+      "city": "Rome",
+      "country": "Italy",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Unlike Rome Fiumicino’s 2-litre CT halls, Rome Ciampino stays on the conservative 100 ml limit in a single clear 1-litre bag taken out for screening alongside laptops. Do not mix up FCO and CIA rules when booking low-cost flights out of Rome.",
+      "official_source": [
+        "https://www.adr.it/"
+      ],
+      "last_verified_at": "2026-12-08",
+      "verification_status": "official_conservative_standard_rule"
+    },
+    {
+      "iata": "BLQ",
+      "name": "Bologna Guglielmo Marconi Airport",
+      "city": "Bologna",
+      "country": "Italy",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Bologna Guglielmo Marconi keeps the conservative 100 ml baseline across its single terminal: 100 ml bottles in one clear 1-litre pouch removed for trays, with laptops out. Traditional balsamic vinegar, pesto, and ragu jars over 100 ml must go in checked luggage; hard Parmigiano passes fine.",
+      "official_source": [
+        "https://www.bologna-airport.it/"
+      ],
+      "last_verified_at": "2026-12-08",
+      "verification_status": "official_conservative_standard_rule"
+    },
+    {
+      "iata": "TRN",
+      "name": "Turin Airport",
+      "city": "Turin",
+      "country": "Italy",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Turin Caselle screens all departures in one terminal building under the 100 ml container cap inside a single 1-litre transparent bag placed separately on the belt, with laptops and tablets removed. Piedmont wine and gianduja spreads over 100 ml belong in hold bags.",
+      "official_source": [
+        "https://www.aeroportoditorino.it/"
+      ],
+      "last_verified_at": "2026-12-08",
+      "verification_status": "official_conservative_standard_rule"
+    },
+    {
+      "iata": "VRN",
+      "name": "Verona Villafranca Airport",
+      "city": "Verona",
+      "country": "Italy",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Verona Villafranca runs a single passenger terminal under standard Italian 100 ml carry-on screening: containers up to 100 ml in one clear 1-litre pouch presented separately, plus laptops out. Pack Valpolicella or Lake Garda olive oil over 100 ml in checked bags.",
+      "official_source": [
+        "https://www.aeroportoverona.it/"
+      ],
+      "last_verified_at": "2026-12-08",
+      "verification_status": "official_conservative_standard_rule"
+    },
+    {
+      "iata": "GOA",
+      "name": "Genoa Cristoforo Colombo Airport",
+      "city": "Genoa",
+      "country": "Italy",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Genoa Cristoforo Colombo caps cabin liquids and pastes at 100 ml per container inside one clear 1-litre bag taken out with laptops at security. Watch Ligurian pesto jars: security treats pesto as a paste, so jars over 100 ml need hold luggage unless bought airside.",
+      "official_source": [
+        "https://www.airport.genova.it/"
+      ],
+      "last_verified_at": "2026-12-08",
+      "verification_status": "official_conservative_standard_rule"
+    },
+    {
+      "iata": "PMO",
+      "name": "Palermo Falcone Borsellino Airport",
+      "city": "Palermo",
+      "country": "Italy",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Palermo Falcone Borsellino holds departures to the 100 ml per-container cap inside one 1-litre transparent bag placed separately in a tray alongside laptops. Sicilian olive oil, pistachio cream, and ricotta-filled pastries can trigger paste checks over 100 ml.",
+      "official_source": [
+        "https://www.aeroportodipalermo.it/"
+      ],
+      "last_verified_at": "2026-12-08",
+      "verification_status": "official_conservative_standard_rule"
+    },
+    {
+      "iata": "CTA",
+      "name": "Catania Fontanarossa Airport",
+      "city": "Catania",
+      "country": "Italy",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Catania Fontanarossa screens Terminal A and Terminal C departures under the conservative 100 ml limit inside one clear 1-litre pouch removed for inspection, with large electronics out. Check Etna wine, honey, and pistachio spreads over 100 ml into the hold.",
+      "official_source": [
+        "https://www.aeroporto.catania.it/"
+      ],
+      "last_verified_at": "2026-12-08",
+      "verification_status": "official_conservative_standard_rule"
+    },
+    {
+      "iata": "BRI",
+      "name": "Bari Karol Wojtyla Airport",
+      "city": "Bari",
+      "country": "Italy",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Bari Karol Wojtyla applies the 100 ml liquid limit across its single terminal hall inside one resealable 1-litre transparent bag removed for trays, with laptops unpacked. Puglian olive oil and fresh burrata or mozzarella packed in liquid will be stopped over 100 ml.",
+      "official_source": [
+        "https://www.aeroportidipuglia.it/"
+      ],
+      "last_verified_at": "2026-12-08",
+      "verification_status": "official_conservative_standard_rule"
+    },
+    {
+      "iata": "CAG",
+      "name": "Cagliari Elmas Airport",
+      "city": "Cagliari",
+      "country": "Italy",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Cagliari Elmas enforces standard Italian 100 ml carry-on limits across its single departure hall: one transparent 1-litre bag placed separately with laptops and tablets removed. Mirto liqueur, olive oil, and honey jars over 100 ml go in checked luggage.",
+      "official_source": [
+        "https://www.sogaer.it/"
+      ],
+      "last_verified_at": "2026-12-08",
+      "verification_status": "official_conservative_standard_rule"
+    },
+    {
+      "iata": "BSL",
+      "name": "EuroAirport Basel Mulhouse Freiburg",
+      "city": "Basel",
+      "country": "Switzerland",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "EuroAirport Basel Mulhouse Freiburg sits on French territory with Swiss and French sectors feeding into the same 100 ml security rules: containers up to 100 ml in one clear 1-litre pouch taken out for trays, plus laptops removed. Unlike Zurich’s local departures, Basel has no verified 2-litre rule.",
+      "official_source": [
+        "https://www.euroairport.com/"
+      ],
+      "last_verified_at": "2026-12-08",
+      "verification_status": "official_conservative_standard_rule"
+    },
+    {
+      "iata": "SZG",
+      "name": "Salzburg Airport",
+      "city": "Salzburg",
+      "country": "Austria",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Salzburg Airport keeps the 100 ml cap across its main terminal and winter charter hall (Terminal 2): pack liquids in one clear 1-litre zip bag presented separately and remove laptops at the belt. Do not assume Vienna’s 2-litre rule applies in Salzburg.",
+      "official_source": [
+        "https://www.salzburg-airport.com/"
+      ],
+      "last_verified_at": "2026-12-08",
+      "verification_status": "official_conservative_standard_rule"
+    },
+    {
+      "iata": "INN",
+      "name": "Innsbruck Airport",
+      "city": "Innsbruck",
+      "country": "Austria",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Innsbruck’s single Tyrolean terminal enforces the 100 ml limit in one clear 1-litre bag removed for screening, with laptops and tablets placed separately. Skiers returning home should pack wax pastes, sunscreens, and schnapps bottles over 100 ml in hold luggage.",
+      "official_source": [
+        "https://www.innsbruck-airport.com/"
+      ],
+      "last_verified_at": "2026-12-08",
+      "verification_status": "official_conservative_standard_rule"
+    },
+    {
+      "iata": "GRZ",
+      "name": "Graz Airport",
+      "city": "Graz",
+      "country": "Austria",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Graz Airport applies the conservative 100 ml per-container rule inside one transparent 1-litre bag taken out for trays alongside laptops. Styrian pumpkin seed oil over 100 ml must be checked into hold luggage unless bought past security.",
+      "official_source": [
+        "https://www.graz-airport.at/en/"
+      ],
+      "last_verified_at": "2026-12-08",
+      "verification_status": "official_conservative_standard_rule"
+    },
+    {
+      "iata": "LNZ",
+      "name": "Linz Airport",
+      "city": "Linz",
+      "country": "Austria",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Linz Airport routes all departures through one small security checkpoint using standard 100 ml screening: one clear 1-litre bag presented separately in a tray, with laptops and large electronics removed.",
+      "official_source": [
+        "https://www.linz-airport.com/"
+      ],
+      "last_verified_at": "2026-12-08",
+      "verification_status": "official_conservative_standard_rule"
+    },
+    {
+      "iata": "HEL",
+      "name": "Helsinki Airport",
+      "city": "Vantaa",
+      "country": "Finland",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Helsinki-Vantaa has modernised its single-terminal security hall, yet we hold 100 ml in one 1-litre clear bag with laptops ready to remove as the conservative baseline because 2-litre clearance is not uniformly guaranteed across every departure and onward transfer.",
+      "official_source": [
+        "https://www.finavia.fi/en/airports/helsinki-airport"
+      ],
+      "last_verified_at": "2026-12-08",
+      "verification_status": "official_conservative_standard_rule"
+    },
+    {
+      "iata": "GOT",
+      "name": "Goteborg Landvetter Airport",
+      "city": "Gothenburg",
+      "country": "Sweden",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Gothenburg Landvetter screens all departures through one central hall under Swedavia’s 100 ml container cap inside one clear 1-litre zip bag taken out with laptops and tablets.",
+      "official_source": [
+        "https://www.swedavia.com/landvetter/"
+      ],
+      "last_verified_at": "2026-12-08",
+      "verification_status": "official_conservative_standard_rule"
+    },
+    {
+      "iata": "BGO",
+      "name": "Bergen Airport Flesland",
+      "city": "Bergen",
+      "country": "Norway",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Bergen Flesland follows Avinor’s standard Norwegian security procedure across domestic and international gates: liquids capped at 100 ml inside one transparent 1-litre bag taken out for screening, with laptops, tablets, and cameras placed in trays.",
+      "official_source": [
+        "https://avinor.no/en/airport/bergen-airport/"
+      ],
+      "last_verified_at": "2026-12-08",
+      "verification_status": "official_conservative_standard_rule"
+    },
+    {
+      "iata": "SVG",
+      "name": "Stavanger Airport Sola",
+      "city": "Stavanger",
+      "country": "Norway",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Stavanger Sola uses Avinor’s standard 100 ml cap inside one clear resealable 1-litre pouch presented separately at central security, with laptops, tablets, and large cameras unpacked into trays.",
+      "official_source": [
+        "https://avinor.no/en/airport/stavanger-airport/"
+      ],
+      "last_verified_at": "2026-12-08",
+      "verification_status": "official_conservative_standard_rule"
+    },
+    {
+      "iata": "BLL",
+      "name": "Billund Airport",
+      "city": "Billund",
+      "country": "Denmark",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Billund’s single passenger terminal enforces the 100 ml per-container rule inside one transparent 1-litre bag presented separately in a tray, with laptops and tablets kept ready to unpack.",
+      "official_source": [
+        "https://www.bll.dk/"
+      ],
+      "last_verified_at": "2026-12-08",
+      "verification_status": "official_conservative_standard_rule"
+    },
+    {
+      "iata": "PDL",
+      "name": "Joao Paulo II Airport",
+      "city": "Ponta Delgada",
+      "country": "Portugal",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Ponta Delgada on Sao Miguel applies ANA’s Portuguese 100 ml rule across its single terminal hall: one clear 1-litre bag (20 x 20 cm) taken out at security alongside laptops. Azorean pineapple liqueur, pepper paste, and honey over 100 ml belong in checked bags.",
+      "official_source": [
+        "https://www.ana.pt/en/pdl/home",
+        "https://www.ana.pt/en/lis/passenger-guide/baggage/travelling-with-liquids"
+      ],
+      "last_verified_at": "2026-12-08",
+      "verification_status": "official_conservative_standard_rule"
+    },
+    {
+      "iata": "FNC",
+      "name": "Madeira Airport",
+      "city": "Funchal",
+      "country": "Portugal",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Madeira Cristiano Ronaldo Airport follows ANA’s standard 100 ml screening: pack toiletries and gels in one clear 1-litre bag removed for trays, with laptops out. Madeira wine and poncha bottles over 100 ml bought in Funchal must go in hold baggage unless bought airside.",
+      "official_source": [
+        "https://www.ana.pt/en/fnc/home",
+        "https://www.ana.pt/en/lis/passenger-guide/baggage/travelling-with-liquids"
+      ],
+      "last_verified_at": "2026-12-08",
+      "verification_status": "official_conservative_standard_rule"
+    },
+    {
+      "iata": "JTR",
+      "name": "Santorini Airport",
+      "city": "Thira",
+      "country": "Greece",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Santorini’s Fraport Greece terminal holds all carry-on liquids to 100 ml per bottle inside one clear 1-litre pouch taken out with laptops and tablets. Local Assyrtiko wine, olive oil, and jarred tomato paste over 100 ml must travel in checked bags.",
+      "official_source": [
+        "https://www.jtr-airport.gr/",
+        "https://www.fraport-greece.com/"
+      ],
+      "last_verified_at": "2026-12-08",
+      "verification_status": "official_conservative_standard_rule"
+    },
+    {
+      "iata": "JMK",
+      "name": "Mykonos Airport",
+      "city": "Mykonos",
+      "country": "Greece",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Mykonos Airport enforces the 100 ml limit in one clear 1-litre bag placed separately in a tray, with laptops removed. Holidaymakers arriving from UK 2-litre hubs should leave oversized sunscreen behind or check a bag before flying home.",
+      "official_source": [
+        "https://www.jmk-airport.gr/",
+        "https://www.fraport-greece.com/"
+      ],
+      "last_verified_at": "2026-12-08",
+      "verification_status": "official_conservative_standard_rule"
+    },
+    {
+      "iata": "RHO",
+      "name": "Rhodes International Airport",
+      "city": "Rhodes",
+      "country": "Greece",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Rhodes Diagoras runs Fraport Greece security screening with the strict 100 ml per-container cap inside one resealable 1-litre transparent bag removed for trays, alongside laptops and tablets. Cretan or Rhodian olive oil and honey over 100 ml go in checked luggage.",
+      "official_source": [
+        "https://www.rho-airport.gr/",
+        "https://www.fraport-greece.com/"
+      ],
+      "last_verified_at": "2026-12-08",
+      "verification_status": "official_conservative_standard_rule"
+    },
+    {
+      "iata": "HER",
+      "name": "Heraklion International Airport",
+      "city": "Heraklion",
+      "country": "Greece",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Heraklion Nikos Kazantzakis caps cabin liquids, gels, and pastes at 100 ml per item inside one clear 1-litre bag taken out with large electronics. Cretan olive oil, thyme honey, and raki over 100 ml bought outside the airport cannot pass cabin security.",
+      "official_source": [
+        "https://www.heraklion-airport.gr/en/"
+      ],
+      "last_verified_at": "2026-12-08",
+      "verification_status": "official_conservative_standard_rule"
+    },
+    {
+      "iata": "CFU",
+      "name": "Corfu International Airport",
+      "city": "Corfu",
+      "country": "Greece",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Corfu Ioannis Kapodistrias enforces Fraport Greece’s 100 ml container cap inside one clear 1-litre bag taken out for trays, with laptops unpacked. Kumquat liqueur and olive oil over 100 ml must go in hold bags unless bought after security.",
+      "official_source": [
+        "https://www.cfu-airport.gr/",
+        "https://www.fraport-greece.com/"
+      ],
+      "last_verified_at": "2026-12-08",
+      "verification_status": "official_conservative_standard_rule"
+    },
+    {
+      "iata": "SKG",
+      "name": "Thessaloniki Airport",
+      "city": "Thessaloniki",
+      "country": "Greece",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Thessaloniki Macedonia splits departures across Terminal 1 and Terminal 2 under the same 100 ml liquid limit in one transparent 1-litre bag removed for inspection, with laptops and tablets taken out of cases.",
+      "official_source": [
+        "https://www.skg-airport.gr/",
+        "https://www.fraport-greece.com/"
+      ],
+      "last_verified_at": "2026-12-08",
+      "verification_status": "official_conservative_standard_rule"
+    },
+    {
+      "iata": "IST",
+      "name": "Istanbul Airport",
+      "city": "Istanbul",
+      "country": "Turkey",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Istanbul Airport’s massive single terminal enforces the 100 ml per-container cap inside one clear 1-litre bag across both departures and international transfer screening, with laptops removed. Expect an initial terminal-entrance X-ray before check-in as well as main airside security.",
+      "official_source": [
+        "https://www.istairport.com/"
+      ],
+      "last_verified_at": "2026-12-08",
+      "verification_status": "official_conservative_standard_rule"
+    },
+    {
+      "iata": "SAW",
+      "name": "Istanbul Sabiha Gokcen Airport",
+      "city": "Istanbul",
+      "country": "Turkey",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Sabiha Gokcen on Istanbul’s Asian side applies the 100 ml liquid rule in one clear 1-litre zip bag presented separately alongside laptops and tablets. Bottles of pomegranate molasses, olive oil, or rosewater over 100 ml go in checked baggage.",
+      "official_source": [
+        "https://www.sabihagokcen.aero/"
+      ],
+      "last_verified_at": "2026-12-08",
+      "verification_status": "official_conservative_standard_rule"
+    },
+    {
+      "iata": "AYT",
+      "name": "Antalya Airport",
+      "city": "Antalya",
+      "country": "Turkey",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Antalya’s domestic and international terminals all enforce the 100 ml container cap inside one transparent 1-litre bag removed for trays, with large electronics unpacked. Returning UK or European holidaymakers need hold luggage for full-size sunscreen or Turkish honey.",
+      "official_source": [
+        "https://www.antalya-airport.aero/"
+      ],
+      "last_verified_at": "2026-12-08",
+      "verification_status": "official_conservative_standard_rule"
+    },
+    {
+      "iata": "DXB",
+      "name": "Dubai International Airport",
+      "city": "Dubai",
+      "country": "United Arab Emirates",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Dubai International enforces the 100 ml per-container cap inside one clear 1-litre zip bag across Terminals 1, 2, and 3, including airside transit security checks between long-haul legs. Pull both your liquids bag and laptops out for screening unless staff direct otherwise.",
+      "official_source": [
+        "https://www.dubaiairports.ae/"
+      ],
+      "last_verified_at": "2026-12-08",
+      "verification_status": "official_conservative_standard_rule"
+    },
+    {
+      "iata": "AUH",
+      "name": "Zayed International Airport",
+      "city": "Abu Dhabi",
+      "country": "United Arab Emirates",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Zayed International Airport (Terminal A) holds carry-on liquids, aerosols, and gels to 100 ml per container inside one clear 1-litre resealable bag, with laptops ready to remove. Transfers to Europe or the US also face strict 100 ml checks unless duty-free stays sealed in an intact STEB.",
+      "official_source": [
+        "https://www.zayedinternationalairport.ae/"
+      ],
+      "last_verified_at": "2026-12-08",
+      "verification_status": "official_conservative_standard_rule"
+    },
+    {
+      "iata": "JFK",
+      "name": "John F. Kennedy International Airport",
+      "city": "New York",
+      "country": "United States",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "All six active terminals at JFK follow the US TSA 3-1-1 rule: containers of 100 ml (3.4 oz) or less inside one quart-size transparent bag, with laptops removed on standard lanes unless TSA PreCheck or a specific CT lane instructs otherwise.",
+      "official_source": [
+        "https://www.tsa.gov/travel/security-screening/liquids-rule",
+        "https://www.jfkairport.com/"
+      ],
+      "last_verified_at": "2026-12-08",
+      "verification_status": "official_conservative_standard_rule"
+    },
+    {
+      "iata": "LAX",
+      "name": "Los Angeles International Airport",
+      "city": "Los Angeles",
+      "country": "United States",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Departures across LAX’s nine terminals enforce the TSA 3-1-1 baseline: 100 ml (3.4 oz) maximum per container inside a single quart-size clear zip bag. Keep laptops ready to unpack on non-PreCheck lanes even where CT machines are installed.",
+      "official_source": [
+        "https://www.tsa.gov/travel/security-screening/liquids-rule",
+        "https://www.flylax.com/"
+      ],
+      "last_verified_at": "2026-12-08",
+      "verification_status": "official_conservative_standard_rule"
+    },
+    {
+      "iata": "ORD",
+      "name": "Chicago O’Hare International Airport",
+      "city": "Chicago",
+      "country": "United States",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Chicago O’Hare (Terminals 1, 2, 3, and International Terminal 5) applies the TSA 3-1-1 liquid cap: 100 ml (3.4 oz) per bottle inside one quart-size transparent bag, with large electronics ready to remove unless officers on a CT or PreCheck lane tell you to leave them packed.",
+      "official_source": [
+        "https://www.tsa.gov/travel/security-screening/liquids-rule",
+        "https://www.flychicago.com/ohare/home/pages/default.aspx"
+      ],
+      "last_verified_at": "2026-12-08",
+      "verification_status": "official_conservative_standard_rule"
+    },
+    {
+      "iata": "ATL",
+      "name": "Hartsfield-Jackson Atlanta International Airport",
+      "city": "Atlanta",
+      "country": "United States",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Hartsfield-Jackson Atlanta screens domestic and international departures under TSA 3-1-1 rules: containers up to 100 ml (3.4 oz) inside one quart-size clear bag. Do not expect 2-litre bottles to clear, and prepare to pull laptops out on standard lanes.",
+      "official_source": [
+        "https://www.tsa.gov/travel/security-screening/liquids-rule",
+        "https://www.atl.com/"
+      ],
+      "last_verified_at": "2026-12-08",
+      "verification_status": "official_conservative_standard_rule"
+    },
+    {
+      "iata": "YYZ",
+      "name": "Toronto Pearson International Airport",
+      "city": "Toronto",
+      "country": "Canada",
+      "liquid_limit_ml": 100,
+      "clear_bag_required": true,
+      "leave_liquids_in_bag": false,
+      "electronics_in_bag": false,
+      "terminal_caveats": "Toronto Pearson (Terminals 1 and 3) applies CATSA’s 100 ml (3.4 oz) container cap inside one clear resealable 1-litre bag. Keep maple syrup tins or bottles over 100 ml in checked luggage, and keep laptops easy to pull out unless routed onto a CT-equipped lane.",
+      "official_source": [
+        "https://www.torontopearson.com/",
+        "https://www.catsa-acsta.gc.ca/en/what-can-bring/liquids-non-solid-food-personal-items"
+      ],
+      "last_verified_at": "2026-12-08",
+      "verification_status": "official_conservative_standard_rule"
+    }
+  ]
+}
