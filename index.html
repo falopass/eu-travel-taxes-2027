@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>European Tourist Taxes 2027 &amp; Airport Liquid Rules (Open JSON Dataset)</title>
+  <meta name="description" content="Open machine-readable JSON dataset covering 96 European tourist-tax destinations across 16 countries (including 2027 rate hikes) and 134 airport liquid scanner rules with official sources." />
+  <link rel="canonical" href="https://falopass.github.io/eu-travel-taxes-2027/" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dataset",
+    "name": "European Tourist Taxes (2026-2027) & Airport Liquid Rules Dataset",
+    "description": "Structured open JSON datasets of 96 European destinations across 16 countries (73 enacted, 5 proposed, 18 not in force; 31 dated 2027 updates) and 134 international airport hand-luggage liquid limits (18 at 2,000 ml, 116 at 100 ml) with cited municipal and airport URLs.",
+    "url": "https://falopass.github.io/eu-travel-taxes-2027/",
+    "license": "https://opensource.org/licenses/MIT",
+    "temporalCoverage": "2026-01-01/2027-12-31",
+    "spatialCoverage": "Europe",
+    "distribution": [
+      {
+        "@type": "DataDownload",
+        "encodingFormat": "application/json",
+        "contentUrl": "https://falopass.github.io/eu-travel-taxes-2027/data/europe-tourist-tax-2027.json"
+      },
+      {
+        "@type": "DataDownload",
+        "encodingFormat": "application/json",
+        "contentUrl": "https://falopass.github.io/eu-travel-taxes-2027/data/airport-liquid-rules-2026.json"
+      }
+    ],
+    "isBasedOn": [
+      "https://tripfeecheck.com/",
+      "https://tripfeecheck.com/methodology/"
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#f7f8fa; --card:#ffffff; --ink:#13202c; --muted:#4b5b6b; --border:#dce3ea; --accent:#1d4ed8; --soft:#e8f0fe; --ok:#0f766e; --ok-bg:#e6f6f3; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--ink); line-height:1.55; }
+    main { max-width:980px; margin:0 auto; padding:28px 18px 56px; }
+    header { margin-bottom:22px; }
+    .badge { display:inline-block; background:var(--soft); color:var(--accent); font-weight:700; font-size:12px; padding:4px 10px; border-radius:999px; letter-spacing:.03em; }
+    h1 { margin:10px 0 8px; font-size:clamp(1.6rem,3.5vw,2.2rem); line-height:1.2; }
+    .lead { margin:0; color:var(--muted); max-width:76ch; }
+    .actions { display:flex; flex-wrap:wrap; gap:10px; margin-top:16px; }
+    .btn { display:inline-block; padding:9px 14px; border-radius:8px; text-decoration:none; font-weight:600; font-size:14px; border:1px solid var(--border); background:var(--card); color:var(--ink); }
+    .btn.primary { background:var(--accent); border-color:var(--accent); color:#fff; }
+    .kpis { display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); gap:10px; margin:18px 0; }
+    .kpi { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:12px 14px; }
+    .kpi strong { display:block; font-size:1.45rem; color:var(--accent); line-height:1.15; }
+    .kpi span { font-size:12px; color:var(--muted); }
+    section { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:18px 20px; margin-bottom:18px; }
+    h2 { margin:0 0 12px; font-size:1.15rem; }
+    .controls { display:flex; flex-wrap:wrap; gap:10px; margin-bottom:12px; }
+    input, select { padding:8px 10px; border:1px solid var(--border); border-radius:8px; font-size:14px; background:#fff; color:var(--ink); }
+    input { flex:1; min-width:220px; }
+    .table-wrap { overflow-x:auto; }
+    table { width:100%; border-collapse:collapse; font-size:13.5px; }
+    th, td { text-align:left; padding:8px 9px; border-bottom:1px solid var(--border); vertical-align:top; }
+    th { font-size:11.5px; text-transform:uppercase; letter-spacing:.04em; color:var(--muted); }
+    tr:last-child td { border-bottom:none; }
+    .tag { display:inline-block; font-size:11px; font-weight:700; padding:2px 7px; border-radius:999px; background:var(--ok-bg); color:var(--ok); white-space:nowrap; }
+    .tag.alt { background:var(--soft); color:var(--accent); }
+    footer { font-size:13px; color:var(--muted); margin-top:24px; }
+    a { color:var(--accent); }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <span class="badge">Open Data · MIT License · Verified 2026-12-08</span>
+      <h1>European Tourist Taxes (2026–2027) &amp; Airport Liquid Rules</h1>
+      <p class="lead">
+        Machine-readable open JSON datasets covering <strong>96 European destinations across 16 countries</strong>
+        (including 31 destinations with 2027 statutory updates) and <strong>134 airports</strong> with verified hand-luggage
+        liquid scanner limits, each linked to its primary municipal or airport source.
+      </p>
+      <div class="actions">
+        <a class="btn primary" href="data/europe-tourist-tax-2027.json">Download Tourist Tax JSON (96)</a>
+        <a class="btn primary" href="data/airport-liquid-rules-2026.json">Download Airport Liquids JSON (134)</a>
+        <a class="btn" href="https://tripfeecheck.com/">Interactive Calculator (TripFeeCheck)</a>
+        <a class="btn" href="https://tripfeecheck.com/airport-liquid-rules/">Airport Liquid Checker</a>
+        <a class="btn" href="https://tripfeecheck.com/methodology/">Methodology &amp; Official Sources</a>
+      </div>
+    </header>
+
+    <div class="kpis">
+      <div class="kpi"><strong>96</strong><span>European destinations (16 countries)</span></div>
+      <div class="kpi"><strong>31</strong><span>Entries with 2027 effective dates</span></div>
+      <div class="kpi"><strong>134</strong><span>Airports with liquid scanner rules</span></div>
+      <div class="kpi"><strong>18</strong><span>Airports allowing up to 2,000 ml</span></div>
+    </div>
+
+    <section>
+      <h2>Headline 2027 European Tourist Tax Changes</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>City</th><th>Country</th><th>Effective Date</th><th>Status</th><th>Key Verified Rule</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Amsterdam</strong></td><td>Netherlands</td><td>2027-01-01</td><td><span class="tag">enacted</span></td><td>Overnight rate rises from 12.5% to <strong>16%</strong> (excl. VAT); €15 day-visitor fee separate.</td></tr>
+            <tr><td><strong>Salzburg</strong></td><td>Austria</td><td>2027-01-01</td><td><span class="tag">enacted</span></td><td>Allgemeine Nächtigungsabgabe set at <strong>€3.50/person/night</strong> (Amtsblatt 46/2026).</td></tr>
+            <tr><td><strong>Split</strong></td><td>Croatia</td><td>2027-01-01</td><td><span class="tag">enacted</span></td><td>High-season rate set at <strong>€2.65/night</strong> (1 April – 30 September).</td></tr>
+            <tr><td><strong>Marseille</strong></td><td>France</td><td>2027-01-01</td><td><span class="tag">enacted</span></td><td>Updated 2027 municipal + departmental grid under Deliberation 26/195/AGE.</td></tr>
+            <tr><td><strong>Venice</strong></td><td>Italy</td><td>2027-03-26</td><td><span class="tag">enacted</span></td><td>72 Contributo di Accesso days (€5 early / €10 late); overnight guests pay Imposta di soggiorno (5-night cap).</td></tr>
+            <tr><td><strong>Barcelona</strong></td><td>Spain</td><td>2027-04-01</td><td><span class="tag">enacted</span></td><td>Catalonia regional rate combined with Barcelona municipal surcharge increase from 1 April 2027.</td></tr>
+            <tr><td><strong>Vienna</strong></td><td>Austria</td><td>2027-07-01</td><td><span class="tag">enacted</span></td><td>Ortstaxe rises from 5% (through 30 June 2027) to <strong>8%</strong> from 1 July 2027.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="font-size:13px;color:var(--muted);margin:10px 0 0;">
+        For full stay totals with date boundaries, child exemptions, night caps, and motorway vignettes, use
+        <a href="https://tripfeecheck.com/europe-tourist-tax-2027/">TripFeeCheck European Tourist Tax 2027</a>.
+      </p>
+    </section>
+
+    <section>
+      <h2>Browse All 96 European Destinations (Live JSON Filter)</h2>
+      <div class="controls">
+        <input id="destSearch" type="search" placeholder="Search city or country (e.g. Amsterdam, Spain, Croatia)..." />
+        <select id="destStatus">
+          <option value="all">All statuses (96)</option>
+          <option value="enacted">Enacted (73)</option>
+          <option value="proposed_pending_vote">Proposed / pending vote (5)</option>
+          <option value="not_in_force">Not in force (18)</option>
+        </select>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>City</th><th>Country</th><th>Currency</th><th>Status</th><th>2027 Date</th><th>Sources</th></tr>
+          </thead>
+          <tbody id="destBody">
+            <tr><td colspan="6" style="color:var(--muted)">Loading 96 destinations from data/europe-tourist-tax-2027.json...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>Browse All 134 Airport Liquid Scanner Rules (Live JSON Filter)</h2>
+      <div class="controls">
+        <input id="airSearch" type="search" placeholder="Search IATA, airport, city or country (e.g. LHR, AMS, Italy)..." />
+        <select id="airLimit">
+          <option value="all">All limits (134)</option>
+          <option value="2000">Up to 2,000 ml (18)</option>
+          <option value="100">100 ml limit (116)</option>
+        </select>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>IATA</th><th>Airport</th><th>City / Country</th><th>Liquid Limit</th><th>Clear Bag?</th><th>Source</th></tr>
+          </thead>
+          <tbody id="airBody">
+            <tr><td colspan="6" style="color:var(--muted)">Loading 134 airports from data/airport-liquid-rules-2026.json...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <footer>
+      Published under the MIT License for open travel-data and developer reuse. Every figure remains in its original local currency with primary official URLs included inside the JSON files.
+      Interactive tools &amp; full methodology maintained at <a href="https://tripfeecheck.com/">tripfeecheck.com</a> ·
+      <a href="https://github.com/falopass/eu-travel-taxes-2027">GitHub Repository</a>.
+    </footer>
+  </main>
+  <script>
+    const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    let allDests = [];
+    let allAirports = [];
+
+    function drawDests() {
+      const q = document.getElementById('destSearch').value.trim().toLowerCase();
+      const st = document.getElementById('destStatus').value;
+      const rows = allDests.filter((d) => {
+        if (st !== 'all' && d.status !== st) return false;
+        if (!q) return true;
+        return (d.city + ' ' + d.country + ' ' + (d.notes || '')).toLowerCase().includes(q);
+      });
+      document.getElementById('destBody').innerHTML = rows.slice(0, 96).map((d) => {
+        const src = (d.sources && d.sources[0]) ? '<a href="' + esc(d.sources[0]) + '" target="_blank" rel="noopener">Official</a> (' + d.sources.length + ')' : '—';
+        return '<tr><td><strong>' + esc(d.city) + '</strong></td><td>' + esc(d.country) + '</td><td>' + esc(d.currency) + '</td><td><span class="tag' + (d.status === 'enacted' ? '' : ' alt') + '">' + esc(d.status) + '</span></td><td>' + esc(d.effective_date_2027 || '—') + '</td><td>' + src + '</td></tr>';
+      }).join('') || '<tr><td colspan="6">No matching destinations.</td></tr>';
+    }
+
+    function drawAirports() {
+      const q = document.getElementById('airSearch').value.trim().toLowerCase();
+      const lim = document.getElementById('airLimit').value;
+      const rows = allAirports.filter((a) => {
+        if (lim !== 'all' && String(a.liquid_limit_ml) !== lim) return false;
+        if (!q) return true;
+        return (a.iata + ' ' + a.name + ' ' + a.city + ' ' + a.country).toLowerCase().includes(q);
+      });
+      document.getElementById('airBody').innerHTML = rows.slice(0, 134).map((a) => {
+        const src = (a.official_source && a.official_source[0]) ? '<a href="' + esc(a.official_source[0]) + '" target="_blank" rel="noopener">Official</a>' : '—';
+        const is2L = Number(a.liquid_limit_ml) >= 2000;
+        return '<tr><td><strong>' + esc(a.iata) + '</strong></td><td>' + esc(a.name) + '</td><td>' + esc(a.city + ', ' + a.country) + '</td><td><span class="tag' + (is2L ? '' : ' alt') + '">' + esc(a.liquid_limit_ml) + ' ml</span></td><td>' + (a.clear_bag_required ? 'Yes' : 'No') + '</td><td>' + src + '</td></tr>';
+      }).join('') || '<tr><td colspan="6">No matching airports.</td></tr>';
+    }
+
+    fetch('data/europe-tourist-tax-2027.json').then((r) => r.json()).then((j) => { allDests = j.destinations || []; drawDests(); });
+    fetch('data/airport-liquid-rules-2026.json').then((r) => r.json()).then((j) => { allAirports = j.airports || []; drawAirports(); });
+    document.getElementById('destSearch').addEventListener('input', drawDests);
+    document.getElementById('destStatus').addEventListener('change', drawDests);
+    document.getElementById('airSearch').addEventListener('input', drawAirports);
+    document.getElementById('airLimit').addEventListener('change', drawAirports);
+  </script>
+</body>
+</html>

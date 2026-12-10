@@ -1,0 +1,3654 @@
+{
+  "schema_version": "1.0",
+  "last_verified_at": "2026-12-08",
+  "status_definitions": {
+    "enacted": "Rate currently in force or officially published for the listed dates.",
+    "proposed_pending_vote": "Proposal, approved plan, or announced rollout without verified final local regulations; excluded from confirmed charges.",
+    "not_in_force": "No enforceable local tourist tax is in force."
+  },
+  "methodology": "Amounts stay in original local currency with no silent currency conversion. Read effective dates and night caps together with city notes and accommodation categories.",
+  "destinations": [
+    {
+      "country": "Netherlands",
+      "city": "Amsterdam",
+      "status": "enacted",
+      "currency": "EUR",
+      "calculation_type": "hybrid",
+      "effective_date_2027": "2027-01-01",
+      "child_exemption": {
+        "exempt": false,
+        "note": "No general child exemption located in the official municipal guidance."
+      },
+      "max_nights": null,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false,
+        "overnight_base": "Accommodation price excluding VAT.",
+        "day_visitor_tax_vat": "Not confirmed for the separate day-visitor tax."
+      },
+      "notes": "The council approved the 16% rate in its budget on 12 November 2026. The municipal rates page still showed 12.5% when checked, and no consolidated final ordinance was located.",
+      "last_verified_at": "2026-12-02",
+      "rate_periods": [
+        {
+          "from": "2024-01-01",
+          "to": "2026-12-31",
+          "overnight_percentage": 12.5
+        },
+        {
+          "from": "2027-01-01",
+          "to": null,
+          "overnight_percentage": 16
+        }
+      ],
+      "day_visitor_tax": {
+        "amount": 15,
+        "unit": "per_person",
+        "applies_to": "Day visitors and cruise passengers.",
+        "confirmed_for_2027": false
+      },
+      "sources": [
+        "https://www.amsterdam.nl/en/municipal-taxes/tourist-tax/",
+        "https://www.amsterdam.nl/bestuur-organisatie/college/besluiten-college-burgemeester/nieuws-23-september-2026/",
+        "https://www.at5.nl/artikelen/240998/verhoging-toeristenbelasting-vanaf-2027-staat-vast"
+      ]
+    },
+    {
+      "country": "Italy",
+      "city": "Venice",
+      "status": "enacted",
+      "currency": "EUR",
+      "calculation_type": "hybrid",
+      "effective_date_2027": "2027-03-26",
+      "child_exemption": {
+        "exempt": true,
+        "note": "Contributo di Accesso: children under 14 exempt. Imposta di soggiorno: under 10 exempt; ages 10 to 15 pay 50%."
+      },
+      "max_nights": 5,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false,
+        "note": "Fixed statutory amounts; no VAT is added on top."
+      },
+      "notes": "Two separate charges apply. Overnight guests are exempt from the Contributo di Accesso (though they must obtain an exemption QR code) and pay the imposta di soggiorno based on their accommodation.",
+      "last_verified_at": "2026-12-02",
+      "access_fee": {
+        "name": "Contributo di Accesso",
+        "dates": {
+          "2027-03": [
+            26,
+            27,
+            28,
+            29
+          ],
+          "2027-04": [
+            2,
+            3,
+            4,
+            9,
+            10,
+            11,
+            16,
+            17,
+            18,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ],
+          "2027-05": [
+            1,
+            2,
+            7,
+            8,
+            9,
+            14,
+            15,
+            16,
+            21,
+            22,
+            23,
+            28,
+            29,
+            30,
+            31
+          ],
+          "2027-06": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            11,
+            12,
+            13,
+            18,
+            19,
+            20,
+            25,
+            26,
+            27
+          ],
+          "2027-07": [
+            2,
+            3,
+            4,
+            9,
+            10,
+            11,
+            16,
+            17,
+            18,
+            23,
+            24,
+            25,
+            30,
+            31
+          ],
+          "2027-08": [
+            1,
+            6,
+            7,
+            8,
+            13,
+            14,
+            15
+          ]
+        },
+        "total_days": 72,
+        "hours": "08:30-16:30",
+        "early_payment": {
+          "amount": 5,
+          "deadline": "Until 24:00 on the 10th day before the visit."
+        },
+        "late_payment": {
+          "amount": 10,
+          "from": "From 00:00 on the 9th day before the visit."
+        }
+      },
+      "overnight_tax": {
+        "name": "Imposta di soggiorno",
+        "unit": "per_person_per_night",
+        "historic_centre_hotels": {
+          "high_season_2027_02_01_to_12_31": {
+            "1_star": 1,
+            "2_star": 2,
+            "3_star": 3.5,
+            "4_star": 4.5,
+            "5_star": 5
+          },
+          "january": {
+            "1_star": 0.7,
+            "2_star": 1.4,
+            "3_star": 2.4,
+            "4_star": 3.1,
+            "5_star": 3.5
+          }
+        },
+        "tourist_rentals": {
+          "high_season_2027_02_01_to_12_31": {
+            "A_1A_8A_9": 5,
+            "A2_A3_A6_A7_A11": 4,
+            "A4_A5": 3
+          },
+          "january": {
+            "A_1A_8A_9": 3.5,
+            "A2_A3_A6_A7_A11": 2.8,
+            "A4_A5": 2.1
+          }
+        },
+        "zone_reductions": {
+          "lido_and_islands": "20% reduction (10% for 5-star hotels).",
+          "mainland": "30%."
+        },
+        "cap_rule": "Maximum 5 consecutive nights."
+      },
+      "sources": [
+        "https://comune.venezia.it/cda",
+        "https://cda.ve.it/en/",
+        "https://live.comune.venezia.it/it/2026/11/contributo-di-accesso-2027-confermata-la-sperimentazione-tariffa-di-5-euro-chi-prenota",
+        "https://www.comune.venezia.it/it/cda-info",
+        "https://www.comune.venezia.it/sites/comune.venezia.it/files/documenti/Tributi/ids/TARIFFE%20IDS%20-%20STRUTTURE%20con%20classificazione%20L.R.%2011_2013_valide%20dal%2001.04.2025.pdf",
+        "https://www.comune.venezia.it/sites/comune.venezia.it/files/documenti/Tributi/ids/FAQ%20IDS%20aggiornamento%2013.03.2025.pdf"
+      ]
+    },
+    {
+      "country": "Spain",
+      "city": "Barcelona",
+      "status": "enacted",
+      "currency": "EUR",
+      "calculation_type": "fixed",
+      "effective_date_2027": "2027-04-01",
+      "child_exemption": {
+        "exempt": true,
+        "under_age": 17,
+        "note": "Guests under 17 are exempt."
+      },
+      "max_nights": 7,
+      "vat_treatment": {
+        "fee_included_in_vat_base": true,
+        "note": "Both the regional general rate and the municipal surcharge sit inside the 10% VAT base."
+      },
+      "notes": "The nightly total combines Catalonia’s regional rate and Barcelona’s municipal surcharge, which rises on 1 April 2027. Advance bookings keep the earlier rate only if both the stay and its taxes are paid before that date.",
+      "last_verified_at": "2026-12-02",
+      "unit": "per_person_per_night",
+      "rate_periods": [
+        {
+          "from": "2026-04-01",
+          "to": "2027-03-31",
+          "surcharge": 5,
+          "rates": {
+            "5_star_grand_luxury": {
+              "general": 7,
+              "total": 12
+            },
+            "4_star_4_star_superior": {
+              "general": 3.4,
+              "total": 8.4
+            },
+            "tourist_dwelling": {
+              "general": 4.5,
+              "total": 9.5
+            },
+            "youth_hostel": {
+              "general": 1,
+              "total": 6
+            },
+            "other": {
+              "general": 2,
+              "total": 7
+            }
+          }
+        },
+        {
+          "from": "2027-04-01",
+          "to": "2028-03-31",
+          "surcharge": 6,
+          "rates": {
+            "5_star_grand_luxury": {
+              "general": 7,
+              "total": 13
+            },
+            "4_star_4_star_superior": {
+              "general": 3.4,
+              "total": 9.4
+            },
+            "tourist_dwelling": {
+              "general": 4.5,
+              "total": 10.5
+            },
+            "youth_hostel": {
+              "general": 1,
+              "total": 7
+            },
+            "other": {
+              "general": 2,
+              "total": 8
+            }
+          }
+        }
+      ],
+      "cruise": {
+        "more_than_12_hours_general": 4,
+        "up_to_12_hours_general": 6,
+        "surcharge": "Active municipal surcharge applies on top."
+      },
+      "sources": [
+        "https://atc.gencat.cat/ca/tributs/ieet/quota-tributaria",
+        "https://atc.gencat.cat/web/.content/atc_tributs/ieet/documents/IEET-info-rates-en.pdf",
+        "https://ajuntament.barcelona.cat/turisme/en/tourism-barcelona/projects/tourist-tax"
+      ]
+    },
+    {
+      "country": "Austria",
+      "city": "Vienna",
+      "status": "enacted",
+      "currency": "EUR",
+      "calculation_type": "percentage",
+      "effective_date_2027": "2027-07-01",
+      "child_exemption": {
+        "exempt": false,
+        "note": "No general tourist child exemption. Conditional exemptions apply to minors on school or vocational trips, youth hostel stays, and students at Viennese institutions."
+      },
+      "max_nights": null,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false,
+        "accommodation_base": "Accommodation payment excluding VAT and breakfast; no VAT is added to Ortstaxe."
+      },
+      "notes": "Uninterrupted stays over 3 months are exempt. Apply 5% through 30 June 2027 and 8% from 1 July 2027.",
+      "last_verified_at": "2026-12-02",
+      "unit": "per_accommodation_payment",
+      "rate_periods": [
+        {
+          "from": "2026-07-01",
+          "to": "2027-06-30",
+          "percentage": 5
+        },
+        {
+          "from": "2027-07-01",
+          "to": null,
+          "percentage": 8
+        }
+      ],
+      "sources": [
+        "https://www.wien.gv.at/en/e-government/local-tax",
+        "https://www.wien.gv.at/amtswege/ortstaxe",
+        "https://www.wien.gv.at/pdf/ma06/ortstaxe-faq.pdf"
+      ]
+    },
+    {
+      "country": "France",
+      "city": "Paris",
+      "status": "enacted",
+      "currency": "EUR",
+      "calculation_type": "hybrid",
+      "effective_date_2027": "2027-01-01",
+      "child_exemption": {
+        "exempt": true,
+        "under_age": 18,
+        "note": "Guests under 18 are exempt."
+      },
+      "max_nights": null,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false,
+        "unclassified_base": "5% of the ex-VAT per-person nightly price, plus mandatory surcharges."
+      },
+      "notes": "The official 2027 grid reproduces 2026 rates, subject to later legislative changes. Listed totals already bundle the municipal share plus 10% departmental, 15% SGP regional, and 200% IDFM surcharges.",
+      "last_verified_at": "2026-12-02",
+      "unit": "per_person_per_night",
+      "rates": {
+        "palace": 15.93,
+        "5_star": 11.7,
+        "4_star": 8.45,
+        "3_star": 5.53,
+        "2_star": 3.25,
+        "1_star_villages_1_to_3_star_chambres_hotes_hostels": 2.6,
+        "campsite_3_to_5_star": 1.95,
+        "campsite_1_to_2_star": 0.65
+      },
+      "unclassified": {
+        "percentage": 5,
+        "max_total": 15.93
+      },
+      "subject_to_future_legislative_change": true,
+      "sources": [
+        "https://taxedesejour.paris.fr/",
+        "https://taxedesejour.paris.fr/includes/download/HCnDUN-Tarifs-2027-Paris.pdf",
+        "https://taxedesejour.paris.fr/includes/download/rv3R1V-Les-tarifs-en-vigueur-a-partir-du-1er-janvier-2026.pdf"
+      ]
+    },
+    {
+      "country": "Italy",
+      "city": "Rome",
+      "status": "enacted",
+      "currency": "EUR",
+      "calculation_type": "fixed",
+      "effective_date_2027": "2023-10-01",
+      "child_exemption": {
+        "exempt": true,
+        "under_age": 10,
+        "note": "Children under 10 are exempt."
+      },
+      "max_nights": 10,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false
+      },
+      "notes": "The cap applies per consecutive stay in the same establishment; open-air campsites cap at 5 nights.",
+      "last_verified_at": "2026-12-02",
+      "unit": "per_person_per_night",
+      "rates": {
+        "hotel_1_star": 4,
+        "hotel_2_star": 5,
+        "hotel_3_star": 6,
+        "hotel_4_star": 7.5,
+        "hotel_5_star": 10,
+        "agriturismi_RTA_holiday_homes_BB_country_house_alloggi_short_rentals": 6,
+        "guest_house_category_1": 7,
+        "guest_house_category_2": 6,
+        "guest_house_category_3": 5,
+        "case_appartamenti_category_1": 6,
+        "case_appartamenti_category_2": 5,
+        "hostel": 3.5,
+        "open_air": 3
+      },
+      "max_nights_by_type": {
+        "standard": 10,
+        "open_air": 5
+      },
+      "sources": [
+        "https://www.comune.roma.it/web-resources/cms/documents/Nuove_tariffe_contributo_di_soggiorno_dal_01.10.2023_logo.pdf",
+        "https://www.comune.roma.it/web-resources/cms/documents/Assemblea_Capitolina_34_2024.pdf",
+        "https://www.comune.roma.it/web/it/scheda-servizi.page?contentId=INF1631281"
+      ]
+    },
+    {
+      "country": "Italy",
+      "city": "Milan",
+      "status": "enacted",
+      "currency": "EUR",
+      "calculation_type": "fixed",
+      "effective_date_2027": "2026-04-01",
+      "child_exemption": {
+        "exempt": true,
+        "under_age": 18,
+        "note": "Guests under 18 are exempt, along with travellers up to age 30 in qualifying youth hostels."
+      },
+      "max_nights": null,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false
+      },
+      "notes": "The 14-night cap covers residences, non-profit case per ferie, holiday apartments, and short-term rentals only. Hotels charge for every night of the stay.",
+      "last_verified_at": "2026-12-02",
+      "unit": "per_person_per_night",
+      "rates": {
+        "hotel_1_star": 3,
+        "hotel_2_star": 4,
+        "hotel_3_star": 7,
+        "hotel_4_star": 10,
+        "hotel_5_star": 12,
+        "RTA_2_star": 4,
+        "RTA_3_star": 7,
+        "RTA_4_star": 10,
+        "open_air_hostels": 3,
+        "case_per_ferie": 7,
+        "foresterie_affittacamere_case_appartamenti_BB_locande_short_rentals": 9.5
+      },
+      "max_nights_by_type": {
+        "listed_non_hotel_categories": 14,
+        "hotels": null
+      },
+      "sources": [
+        "https://www.comune.milano.it/argomenti/tributi/imposta-di-soggiorno-informazioni",
+        "https://www.comune.milano.it/documents/20118/1270694/Regolamento+Imposta+di+Soggiorno+2026.pdf/716f5a1c-0d60-86eb-b478-ed51c56b97c9?download=true&t=1769789808802&version=2.0"
+      ]
+    },
+    {
+      "country": "Italy",
+      "city": "Florence",
+      "status": "enacted",
+      "currency": "EUR",
+      "calculation_type": "fixed",
+      "effective_date_2027": "2025-02-01",
+      "child_exemption": {
+        "exempt": true,
+        "under_age": 12,
+        "note": "Children under 12 are exempt."
+      },
+      "max_nights": 7,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false
+      },
+      "notes": "Capped at 7 consecutive nights. Agriturismo properties follow the €3.50 to €8.00 scale by classification.",
+      "last_verified_at": "2026-12-02",
+      "unit": "per_person_per_night",
+      "rates": {
+        "hotel_RTA_1_star": 3.5,
+        "hotel_RTA_2_star": 4.5,
+        "hotel_RTA_3_star": 6,
+        "hotel_RTA_4_star": 7,
+        "hotel_RTA_5_star": 8,
+        "campsite": 3.5,
+        "hostels_case_per_ferie": 4,
+        "affittacamere_CAV_BB_short_rentals": 6,
+        "residenze_epoca": 7,
+        "residence_2_keys": 4.5,
+        "residence_3_keys": 6,
+        "residence_4_keys": 7
+      },
+      "sources": [
+        "https://servizi.comune.fi.it/servizi/imposta-di-soggiorno-informati",
+        "https://servizi.comune.fi.it/sites/www.comune.fi.it/files/deliberazione_di_giunta_completa-dg_2024_00599_00535-1.pdf",
+        "https://servizi.comune.fi.it/sites/www.comune.fi.it/files/regolamento_su_imposta_di_soggiorno_in_vigore_dal_1_novembre_2026_1.pdf"
+      ]
+    },
+    {
+      "country": "Portugal",
+      "city": "Lisbon",
+      "status": "enacted",
+      "currency": "EUR",
+      "calculation_type": "fixed",
+      "effective_date_2027": "2024-09-01",
+      "child_exemption": {
+        "exempt": true,
+        "under_age": 13,
+        "note": "Applies from age 13 upwards; children under 13 are exempt."
+      },
+      "max_nights": 7,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false
+      },
+      "notes": "The maritime arrival fee for transit cruise passengers is charged separately from this overnight accommodation tax.",
+      "last_verified_at": "2026-12-02",
+      "unit": "per_person_per_night",
+      "rates": {
+        "accommodation": 4
+      },
+      "sources": [
+        "https://informacoeseservicos.lisboa.pt/servicos/detalhe/taxa-municipal-turistica"
+      ]
+    },
+    {
+      "country": "Portugal",
+      "city": "Porto",
+      "status": "enacted",
+      "currency": "EUR",
+      "calculation_type": "fixed",
+      "effective_date_2027": "2024-12-01",
+      "child_exemption": {
+        "exempt": true,
+        "under_age": 13,
+        "note": "Guests aged 13 and older pay; children under 13 are exempt."
+      },
+      "max_nights": 7,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false
+      },
+      "notes": "The municipal rate review opened in September 2026 did not certify a higher 2027 rate at verification; the enacted €3.00 rate remains in place.",
+      "last_verified_at": "2026-12-02",
+      "unit": "per_person_per_night",
+      "rates": {
+        "accommodation": 3
+      },
+      "pending_revision": true,
+      "sources": [
+        "https://www.porto.pt/pt/noticia/municipio-abre-caminho-a-alteracao-da-taxa-turistica-para-adequacao-a-evolucao-da-procura",
+        "https://www.porto.pt/pt/noticia/assembleia-municipal-aprova-aumento-da-taxa-turistica"
+      ]
+    },
+    {
+      "country": "Czechia",
+      "city": "Prague",
+      "status": "enacted",
+      "currency": "CZK",
+      "calculation_type": "fixed",
+      "effective_date_2027": "2020-01-01",
+      "child_exemption": {
+        "exempt": true,
+        "under_age": 18,
+        "note": "Guests under 18 are exempt."
+      },
+      "max_nights": 60,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false
+      },
+      "notes": "CZK 50 per adult for each started day of stay except the arrival day, up to 60 consecutive days/nights.",
+      "last_verified_at": "2026-12-02",
+      "unit": "per_person_per_started_day_excluding_arrival",
+      "rates": {
+        "accommodation": 50
+      },
+      "sources": [
+        "https://www.praha5.cz/potrebuji-zaridit/mistni-poplatky/poplatek-z-pobytu",
+        "https://www.praha7.cz/potrebuji-zaridit/mistni-poplatky/mistni-poplatek-z-pobytu",
+        "https://sdileneubytovani.praha.eu/jnp/en/for_accommodation_providers/local_tourist_fee.html"
+      ]
+    },
+    {
+      "country": "Germany",
+      "city": "Berlin",
+      "status": "enacted",
+      "currency": "EUR",
+      "calculation_type": "percentage",
+      "effective_date_2027": "2024-04-01",
+      "child_exemption": {
+        "exempt": false,
+        "note": "No general child exemption located in the official source."
+      },
+      "max_nights": null,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false,
+        "accommodation_base": "Net overnight lodging charge excluding VAT and ancillary services."
+      },
+      "notes": "Business trips have been taxed since 1 April 2024, and the former over-21-days exemption ended in 2025.",
+      "last_verified_at": "2026-12-02",
+      "unit": "per_accommodation_payment",
+      "rates": {
+        "percentage": 7.5
+      },
+      "sources": [
+        "https://www.berlin.de/sen/finanzen/steuern/downloads/uebernachtungsteuer/uebernachtungsteuergesetz-ab-2026.pdf",
+        "https://service.berlin.de/dienstleistung/326105"
+      ]
+    },
+    {
+      "country": "Germany",
+      "city": "Munich",
+      "status": "not_in_force",
+      "currency": null,
+      "calculation_type": "none",
+      "effective_date_2027": null,
+      "child_exemption": {
+        "exempt": null,
+        "note": "Not applicable: no local tourist tax is in force."
+      },
+      "max_nights": null,
+      "vat_treatment": {
+        "fee_included_in_vat_base": null
+      },
+      "notes": "Do not calculate any local charge. Although the council voted for 5% in 2023, Bavaria prohibits municipal bed taxes and the Bavarian Constitutional Court upheld that ban in November 2025; in February 2026 the city weighed a federal constitutional challenge.",
+      "last_verified_at": "2026-12-02",
+      "amount": 0,
+      "blocked_percentage": 5,
+      "sources": [
+        "https://ru.muenchen.de/2026/39/Uebernachtungssteuer-Stadt-plant-Gang-vor-das-Verfassungsgericht-123142"
+      ]
+    },
+    {
+      "country": "United Kingdom",
+      "city": "Edinburgh",
+      "status": "enacted",
+      "currency": "GBP",
+      "calculation_type": "percentage",
+      "effective_date_2027": "2026-07-24",
+      "child_exemption": {
+        "exempt": false,
+        "note": "No general child exemption located in the official levy scheme."
+      },
+      "max_nights": 5,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false,
+        "accommodation_base": "Accommodation charge before VAT and excluding extras."
+      },
+      "notes": "Applies to stays from 24 July 2026 on the first 5 consecutive nights only. Bookings paid in full or in part before 1 October 2025 remain exempt.",
+      "last_verified_at": "2026-12-02",
+      "unit": "per_accommodation_payment",
+      "rates": {
+        "percentage": 5
+      },
+      "sources": [
+        "https://www.edinburgh.gov.uk/business/visitor-levy-edinburgh",
+        "https://www.edinburgh.gov.uk/business/scheme-edinburgh-visitor-levy/2"
+      ]
+    },
+    {
+      "country": "Greece",
+      "city": "Athens",
+      "status": "enacted",
+      "currency": "EUR",
+      "calculation_type": "fixed",
+      "effective_date_2027": "2025-01-01",
+      "child_exemption": {
+        "exempt": false,
+        "note": "No child exemption: the fee is billed per room or apartment rather than per guest."
+      },
+      "max_nights": null,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false
+      },
+      "notes": "Greece’s Climate Crisis Resilience Fee is charged per room or apartment per day of use rather than per person, with higher rates from April to October and lower rates from November to March.",
+      "last_verified_at": "2026-12-02",
+      "unit": "per_room_or_apartment_per_day",
+      "rates": {
+        "april_to_october": {
+          "hotel_1_to_2_star": 2,
+          "hotel_3_star": 5,
+          "hotel_4_star": 10,
+          "hotel_5_star": 15,
+          "furnished_rooms": 2,
+          "short_term_rental": 8,
+          "single_family_home_over_80sqm": 15,
+          "villa": 15
+        },
+        "november_to_march": {
+          "hotel_1_to_2_star": 0.5,
+          "hotel_3_star": 1.5,
+          "hotel_4_star": 3,
+          "hotel_5_star": 4,
+          "furnished_rooms": 0.5,
+          "short_term_rental": 2,
+          "single_family_home_over_80sqm": 4,
+          "villa": 4
+        }
+      },
+      "sources": [
+        "https://www.aade.gr/sites/default/files/2025-01/%CE%911202_2024_fek.pdf",
+        "https://www.aade.gr/sites/default/files/2026-02/FAQs_en_telos_anthektikotitas_stin_klimatiki_krisi_02_02_2026.pdf"
+      ]
+    },
+    {
+      "country": "Croatia",
+      "city": "Dubrovnik",
+      "status": "enacted",
+      "currency": "EUR",
+      "calculation_type": "fixed",
+      "effective_date_2027": "2027-01-01",
+      "child_exemption": {
+        "exempt": true,
+        "under_age": 12,
+        "reduced_rate": {
+          "from_age": 12,
+          "to_age": 17,
+          "percentage": 50
+        },
+        "note": "Children under 12 are exempt; ages 12 to 17 pay 50%."
+      },
+      "max_nights": null,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false
+      },
+      "notes": "Charged per person per night. High season runs 1 April to 30 September; lower rates apply from 1 October to 31 March.",
+      "last_verified_at": "2026-12-02",
+      "unit": "per_person_per_night",
+      "rates": {
+        "april_to_september": {
+          "accommodation": 2.65,
+          "campsite": 1.95
+        },
+        "october_to_march": {
+          "accommodation": 1.85,
+          "campsite": 1.3
+        }
+      },
+      "sources": [
+        "https://www.dnz.hr/wp-content/uploads/2025/10/Odluka-o-turistickoj-pristojbi-za-2027.pdf",
+        "https://visitdubrovnik.hr/wp-content/uploads/2026/05/Visina-TP-za-2027.pdf",
+        "https://www.gov.hr/hr/turisticka-pristojba/1520"
+      ]
+    },
+    {
+      "country": "Switzerland",
+      "city": "Zurich",
+      "status": "enacted",
+      "currency": "CHF",
+      "calculation_type": "fixed",
+      "effective_date_2027": "2023-05-01",
+      "child_exemption": {
+        "exempt": null,
+        "note": "No general child exemption was confirmed in the official sources checked."
+      },
+      "max_nights": null,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false,
+        "vat_note": "No additional VAT confirmed; fixed City Tax amount."
+      },
+      "notes": "City Tax under an industry agreement with Zürich Tourismus rather than a general municipal tax. Airbnb collects it automatically; do not assume unpublished child exemptions.",
+      "last_verified_at": "2026-12-02",
+      "unit": "per_guest_per_night",
+      "rates": {
+        "accommodation": 3.5
+      },
+      "sources": [
+        "https://www.stadt-zuerich.ch/de/aktuell/medienmitteilungen/2024/11/der-tourismus-bleibt-der-stadt-zuerich-wichtig.html",
+        "https://www.zuerich.com/de/business/ueber-zuerich-tourismus/organisation/nachhaltigkeitsberichte/nachhaltigkeitsbericht-2024/finanzen"
+      ]
+    },
+    {
+      "country": "Switzerland",
+      "city": "Geneva",
+      "status": "enacted",
+      "currency": "CHF",
+      "calculation_type": "fixed",
+      "effective_date_2027": "2026-01-01",
+      "child_exemption": {
+        "exempt": false,
+        "note": "No age exemption: children pay when staying in paid accommodation."
+      },
+      "max_nights": null,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false
+      },
+      "notes": "Standard cantonal rate per person per night across hotels, hostels, and rentals, with a separate lower rate for campsites.",
+      "last_verified_at": "2026-12-02",
+      "unit": "per_person_per_night",
+      "rates": {
+        "accommodation": 4.25,
+        "campsite": 2.5
+      },
+      "sources": [
+        "https://www.ge.ch/taxes-touristiques/taxe-sejour",
+        "https://www.geneve.ch/themes/culture/bibliotheques/interroge/reponses/les-enfants-ils-egalement-assujettis-la-taxe-de-sejour-geneve"
+      ]
+    },
+    {
+      "country": "Belgium",
+      "city": "Brussels",
+      "status": "enacted",
+      "currency": "EUR",
+      "calculation_type": "fixed",
+      "effective_date_2027": "2026-01-01",
+      "child_exemption": {
+        "exempt": false,
+        "note": "No general child exemption; specific relief exists for qualifying school groups of minors."
+      },
+      "max_nights": null,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false
+      },
+      "notes": "Charged per accommodation unit (bedroom or space fitted as one) per night; stays over 90 days are excluded as non-tourist lodging. The general regional page lists €3 for campsites while the 2026 rise announcement cites €4, leaving an unresolved official discrepancy.",
+      "last_verified_at": "2026-12-02",
+      "unit": "per_accommodation_unit_per_night",
+      "rates": {
+        "standard": 5,
+        "home_accommodation": 4,
+        "campsite": 3
+      },
+      "campsite_discrepancy": {
+        "general_page": 3,
+        "increase_announcement": 4,
+        "resolved": false
+      },
+      "long_stay_exclusion_days": 90,
+      "sources": [
+        "https://be.brussels/fr/impots-financement/impots-et-taxes/fiscalite-des-entreprises-et-activites-professionnelles/taxe-regionale-sur-les-etablissements-dhebergement-touristique",
+        "https://be.brussels/fr/impots-financement/taxe-sur-les-etablissements-dhebergement-touristique-augmentation-des-tarifs-au-1er-janvier-2026"
+      ]
+    },
+    {
+      "country": "Norway",
+      "city": "Norway — national framework",
+      "status": "enacted",
+      "currency": "NOK",
+      "calculation_type": "percentage",
+      "effective_date_2027": "2026-07-01",
+      "child_exemption": {
+        "exempt": false,
+        "note": "No general tourist child exemption; the act lists specific statutory exemptions including certain school trips."
+      },
+      "max_nights": 29,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false,
+        "accommodation_base": "Accommodation price excluding VAT."
+      },
+      "notes": "The act does NOT create an automatic nationwide 3% charge. Individual municipalities may adopt up to 3% only after completing a local plan, ministry approval, and a binding local regulation.",
+      "last_verified_at": "2026-12-02",
+      "unit": "per_accommodation_payment",
+      "rates": {
+        "maximum_percentage": 3
+      },
+      "stay_rule": "Stays under 30 consecutive nights with guest presence between 00:00 and 06:00.",
+      "excluded_accommodation": [
+        "camping",
+        "caravans",
+        "recreational_boats"
+      ],
+      "local_implementation_required": true,
+      "sources": [
+        "https://lovdata.no/dokument/NL/lov/2025-06-20-104",
+        "https://www.regjeringen.no/no/aktuelt/fire-nye-grep-skal-gjore-reiselivet-tryggere-bedre-og-mer-barekraftig/id3168134"
+      ]
+    },
+    {
+      "country": "Norway",
+      "city": "Tromsø",
+      "status": "proposed_pending_vote",
+      "currency": "NOK",
+      "calculation_type": "percentage",
+      "effective_date_2027": null,
+      "child_exemption": {
+        "exempt": false,
+        "note": "No general child exemption; statutory exemptions under the national act apply."
+      },
+      "max_nights": 29,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false,
+        "accommodation_base": "Accommodation price excluding VAT."
+      },
+      "notes": "Do not include in confirmed totals. The council voted to introduce the levy on 24 June 2026 and the ministry approved the plan on 28 October 2026 (earliest start 1 January 2027), but no final local regulation was located.",
+      "last_verified_at": "2026-12-02",
+      "do_not_calculate_as_confirmed": true,
+      "target_start_date": "2027-01-01",
+      "rates": {
+        "percentage": 3
+      },
+      "national_plan_approved": true,
+      "local_regulation_final_verified": false,
+      "sources": [
+        "https://www.regjeringen.no/no/aktuelt/ny-side/id3184411",
+        "https://www.tromso.kommune.no/hoeringer",
+        "https://www.tromso.kommune.no/nyheter/2026/06/tromso-har-vedtatt-besoksbidrag-skal-sikre-baerekraftig-vekst-i-reiselivet"
+      ]
+    },
+    {
+      "country": "Norway",
+      "city": "Vågan / Lofoten",
+      "status": "proposed_pending_vote",
+      "currency": "NOK",
+      "calculation_type": "percentage",
+      "effective_date_2027": null,
+      "child_exemption": {
+        "exempt": false,
+        "note": "No general child exemption; statutory exemptions under the national act apply."
+      },
+      "max_nights": 29,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false,
+        "accommodation_base": "Accommodation price excluding VAT."
+      },
+      "notes": "Do not include in confirmed totals. The ministry approved the municipal plan on 28 October 2026 with a 1 January 2027 target, but no final local regulation was located.",
+      "last_verified_at": "2026-12-02",
+      "do_not_calculate_as_confirmed": true,
+      "target_start_date": "2027-01-01",
+      "rates": {
+        "percentage": 3
+      },
+      "national_plan_approved": true,
+      "local_regulation_final_verified": false,
+      "sources": [
+        "https://www.regjeringen.no/no/aktuelt/ny-side3/id3184413",
+        "https://vagan.kommune.no/aktuelt/overnattingsavgift-fra-01-01-2027.45410.aspx"
+      ]
+    },
+    {
+      "country": "Norway",
+      "city": "Stranda / Geiranger",
+      "status": "proposed_pending_vote",
+      "currency": "NOK",
+      "calculation_type": "percentage",
+      "effective_date_2027": null,
+      "child_exemption": {
+        "exempt": false,
+        "note": "No general child exemption; statutory exemptions under the national act apply."
+      },
+      "max_nights": 29,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false,
+        "accommodation_base": "Accommodation price excluding VAT."
+      },
+      "notes": "Do not calculate for 2027. Ministry plan approval is not local implementation; the mayor stated a 2027 start was not current and no local regulation was located.",
+      "last_verified_at": "2026-12-02",
+      "do_not_calculate_as_confirmed": true,
+      "do_not_calculate_for_2027": true,
+      "rates": {
+        "percentage": 3
+      },
+      "national_plan_approved": true,
+      "local_regulation_final_verified": false,
+      "implementation_2027_confirmed": false,
+      "sources": [
+        "https://www.regjeringen.no/no/aktuelt/ny-side3/id3184413",
+        "https://lovdata.no/dokument/NL/lov/2025-06-20-104"
+      ]
+    },
+    {
+      "country": "Spain",
+      "city": "Mallorca",
+      "status": "enacted",
+      "currency": "EUR",
+      "calculation_type": "fixed",
+      "effective_date_2027": "2027-01-01",
+      "child_exemption": {
+        "exempt": true,
+        "under_age": 16,
+        "note": "Children under 16 are exempt under Balearic Law 2/2016."
+      },
+      "max_nights": null,
+      "vat_treatment": {
+        "fee_included_in_vat_base": true,
+        "note": "10% Spanish accommodation VAT applies on top of the ITS amount."
+      },
+      "notes": "Balearic Sustainable Tourism Tax (ITS / Ecotasa) under Law 2/2016. High season runs 1 May to 31 October; low season (1 November to 30 April) carries a 75% statutory reduction. From the 9th consecutive day in the same establishment, a 50% long-stay reduction applies. 10% VAT applies on top.",
+      "last_verified_at": "2026-12-02",
+      "unit": "per_person_per_night",
+      "rates": {
+        "may_to_october": {
+          "hotel_5_star": 4,
+          "hotel_4_star": 3,
+          "hotel_3_star": 2,
+          "hotel_2_star": 2,
+          "hotel_1_star": 2,
+          "holiday_rental": 2,
+          "hostel": 1,
+          "campsite": 1
+        },
+        "november_to_april": {
+          "hotel_5_star": 1,
+          "hotel_4_star": 0.75,
+          "hotel_3_star": 0.5,
+          "hotel_2_star": 0.5,
+          "hotel_1_star": 0.5,
+          "holiday_rental": 0.5,
+          "hostel": 0.25,
+          "campsite": 0.25
+        }
+      },
+      "sources": [
+        "https://www.atib.es/ta/contenido.aspx?Id=11087&lang=es",
+        "https://illessostenibles.travel/en/its-calculator",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2016-4175"
+      ]
+    },
+    {
+      "country": "Malta",
+      "city": "Malta",
+      "status": "enacted",
+      "currency": "EUR",
+      "calculation_type": "fixed",
+      "effective_date_2027": "2026-07-01",
+      "child_exemption": {
+        "exempt": true,
+        "under_age": 18,
+        "note": "Guests under 18 at the start of the visit are exempt."
+      },
+      "max_nights": 15,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false,
+        "note": "Charged separately from the room rate; no VAT added."
+      },
+      "notes": "Malta Environmental Contribution (Eco-Contribution Act Cap. 473). From 1 July 2026 the statutory rate is €1.50 per adult (18+) per night across all licensed accommodation in Malta and Gozo, capped at €22.50 per person per uninterrupted visit (15 nights).",
+      "last_verified_at": "2026-12-02",
+      "unit": "per_person_per_night",
+      "rates": {
+        "accommodation": 1.5
+      },
+      "sources": [
+        "https://mta.com.mt/environmental-contribution",
+        "https://www.mta.com.mt/docs/Eco-Contribution-Accommodation-Guidelines-2026-23112026.pdf"
+      ]
+    },
+    {
+      "country": "Hungary",
+      "city": "Budapest",
+      "status": "enacted",
+      "currency": "HUF",
+      "calculation_type": "percentage",
+      "effective_date_2027": "2027-01-01",
+      "child_exemption": {
+        "exempt": true,
+        "under_age": 18,
+        "note": "Minors under 18 are statutorily exempt under Hungary Act C of 1990 on Local Taxes."
+      },
+      "max_nights": null,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false,
+        "accommodation_base": "Net accommodation price excluding VAT and meals."
+      },
+      "notes": "Budapest tourist tax (IFA) is set by district municipalities under Act C of 1990. Central tourist districts (including Districts I, V, VI, VII, VIII, IX, and XIII) levy 4% of the net accommodation price excluding VAT. Minors under 18 are exempt.",
+      "last_verified_at": "2026-12-02",
+      "unit": "percentage_of_accommodation",
+      "rates": {
+        "percentage": 4
+      },
+      "sources": [
+        "https://www.budapest13.hu/ugy/idegenforgalmi-ado",
+        "https://masodikkerulet.hu/node/42039"
+      ]
+    },
+    {
+      "country": "France",
+      "city": "Nice",
+      "status": "enacted",
+      "currency": "EUR",
+      "calculation_type": "fixed",
+      "effective_date_2027": "2027-01-01",
+      "child_exemption": {
+        "exempt": true,
+        "under_age": 18,
+        "note": "Minors under 18 are exempt under French CGCT Article L.2333-31."
+      },
+      "max_nights": null,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false,
+        "note": "Fixed statutory amounts; no VAT added."
+      },
+      "notes": "Metropole Nice Cote d'Azur confirms 2027 rates remain identical to 2026. Published totals include the metropolitan base plus the 34% LNPCA regional surcharge. Unclassified properties pay 5% of ex-VAT per-person nightly price plus 34% LNPCA, capped at the €6.43 Palace rate.",
+      "last_verified_at": "2026-12-02",
+      "unit": "per_person_per_night",
+      "rates": {
+        "palace": 6.43,
+        "5_star": 4.69,
+        "4_star": 3.48,
+        "3_star": 2.28,
+        "2_star": 1.34,
+        "1_star": 1.07,
+        "campsite_3_to_5_star": 0.8,
+        "campsite_1_to_2_star": 0.27
+      },
+      "unclassified": {
+        "percentage": 5,
+        "max_total": 6.43
+      },
+      "sources": [
+        "https://taxedesejour.ofeaweb.fr/ts/metropole-nca/Accueil/Index",
+        "https://taxedesejour.ofeaweb.fr/"
+      ]
+    },
+    {
+      "country": "France",
+      "city": "Lyon",
+      "status": "enacted",
+      "currency": "EUR",
+      "calculation_type": "fixed",
+      "effective_date_2027": "2026-01-01",
+      "child_exemption": {
+        "exempt": true,
+        "under_age": 18,
+        "note": "Minors under 18 are exempt under French CGCT Article L.2333-31."
+      },
+      "max_nights": null,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false,
+        "note": "Fixed statutory amounts; no VAT added."
+      },
+      "notes": "Metropole de Lyon published rates already include the 10% departmental surcharge. Unclassified properties charge a percentage of the ex-VAT per-person nightly price plus 10%, capped at the €5.39 Palace rate.",
+      "last_verified_at": "2026-12-02",
+      "unit": "per_person_per_night",
+      "rates": {
+        "palace": 5.39,
+        "5_star": 3.96,
+        "4_star": 2.86,
+        "3_star": 1.87,
+        "2_star": 1.1,
+        "1_star": 0.88,
+        "campsite_3_to_5_star": 0.66,
+        "campsite_1_to_2_star": 0.22
+      },
+      "unclassified": {
+        "percentage": 5,
+        "max_total": 5.39
+      },
+      "sources": [
+        "https://taxe-sejour.grandlyon.com/",
+        "https://www.visiterlyon.com/Media/Files/Documentation/taxe-de-sejour-dans-la-metropole-de-lyon"
+      ]
+    },
+    {
+      "country": "France",
+      "city": "Marseille",
+      "status": "enacted",
+      "currency": "EUR",
+      "calculation_type": "fixed",
+      "effective_date_2027": "2027-01-01",
+      "child_exemption": {
+        "exempt": true,
+        "under_age": 18,
+        "note": "Minors under 18 are exempt under French CGCT Article L.2333-31."
+      },
+      "max_nights": null,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false,
+        "note": "Fixed statutory amounts; no VAT added."
+      },
+      "notes": "New Marseille 2027 rates enter force on 1 January 2027 under Deliberation 26/195/AGE of 26 June 2026. Totals include the municipal tariff plus the 10% departmental surcharge and 34% LNPCA surcharge. Unclassified stays pay 5% of ex-VAT per-person price plus surcharges, capped at €7.06.",
+      "last_verified_at": "2026-12-02",
+      "unit": "per_person_per_night",
+      "rates": {
+        "palace": 7.06,
+        "5_star": 5.18,
+        "4_star": 3.74,
+        "3_star": 2.45,
+        "2_star": 1.44,
+        "1_star": 1.15,
+        "campsite_1_to_2_star": 0.29
+      },
+      "unclassified": {
+        "percentage": 5,
+        "max_total": 7.06
+      },
+      "sources": [
+        "https://taxedesejour.ofeaweb.fr/ts/marseille/Accueil/Index",
+        "https://taxedesejour.ofeaweb.fr/Content/configuration/marseille/Tarifs/TS%20TARIFS%202027_DEF.pdf"
+      ]
+    },
+    {
+      "country": "Italy",
+      "city": "Naples",
+      "status": "enacted",
+      "currency": "EUR",
+      "calculation_type": "fixed",
+      "effective_date_2027": "2026-05-01",
+      "child_exemption": {
+        "exempt": true,
+        "under_age": 14,
+        "note": "Children under 14 are exempt under Article 7 of Naples municipal regulation."
+      },
+      "max_nights": 14,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false,
+        "note": "Fixed municipal levy; no VAT added."
+      },
+      "notes": "Comune di Napoli raised rates by €1 across all categories from 1 May 2026 under Deliberation 89 of 12 March 2026 (€6 for 4-5 star hotels and short-term rentals; €5.50 for 3-star hotels and non-hotel lodging), capped at 14 consecutive nights. Existing enacted rates remain in force unless superseded for 2027.",
+      "last_verified_at": "2026-12-02",
+      "unit": "per_person_per_night",
+      "rates": {
+        "hotel_5_star": 6,
+        "hotel_4_star": 6,
+        "hotel_3_star": 5.5,
+        "hotel_2_star": 4.5,
+        "hotel_1_star": 4,
+        "extra_hotel": 5.5,
+        "short_rentals": 6
+      },
+      "sources": [
+        "https://www.comune.napoli.it/articolo_tematico/tributi-locali/imposta-di-soggiorno/",
+        "https://www.comune.napoli.it/articolo_tematico/tributi-locali/imposta-di-soggiorno/imposta-di-soggiorno-2026",
+        "https://static-www.comune.napoli.it/wp-content/uploads/2025/09/Testo_Coordinato_del_Regolamento_sull_Imposta_di_Soggiorno_2019.pdf"
+      ]
+    },
+    {
+      "country": "Croatia",
+      "city": "Split",
+      "status": "enacted",
+      "currency": "EUR",
+      "calculation_type": "fixed",
+      "effective_date_2027": "2027-01-01",
+      "child_exemption": {
+        "exempt": true,
+        "under_age": 12,
+        "reduced_rate": {
+          "from_age": 12,
+          "to_age": 17,
+          "percentage": 50
+        },
+        "note": "Under 12 exempt; ages 12 to 17 pay 50% under the Croatian Tourist Tax Act."
+      },
+      "max_nights": null,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false
+      },
+      "notes": "Split-Dalmatia County Assembly Decision of 18 December 2025 sets Grad Split 2027 rates at €2.65/night in high season (1 April to 30 September) and €1.86/night off-season for standard accommodation (€1.99 / €1.33 for campsites).",
+      "last_verified_at": "2026-12-02",
+      "unit": "per_person_per_night",
+      "rates": {
+        "april_to_september": {
+          "accommodation": 2.65,
+          "campsite": 1.99
+        },
+        "october_to_march": {
+          "accommodation": 1.86,
+          "campsite": 1.33
+        }
+      },
+      "sources": [
+        "https://www.dalmacija.hr/ustroj/upravni-odjeli/upravni-odjel-za-turizam-pomorstvo-i-promet",
+        "https://supetar.hr/wp-content/uploads/2026/01/Odluka-o-visini-turistic%CC%8Cke-pristojbe-za-2027.-godinu-za-opc%CC%81ine-i-gradove-na-podruc%CC%8Cju-Splitsko-dalmatinske-z%CC%8Cupanije.pdf"
+      ]
+    },
+    {
+      "country": "Austria",
+      "city": "Salzburg",
+      "status": "enacted",
+      "currency": "EUR",
+      "calculation_type": "fixed",
+      "effective_date_2027": "2027-01-01",
+      "child_exemption": {
+        "exempt": true,
+        "under_age": 15,
+        "note": "Guests under 15 are exempt from both the general overnight tax and the Guest Mobility Ticket levy."
+      },
+      "max_nights": null,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false,
+        "note": "Statutory per-person nightly charges; no VAT added."
+      },
+      "notes": "City of Salzburg Verordnung (Amtsblatt 46/2026) sets the Allgemeine Nächtigungsabgabe at €3.50/person/night from 1 January 2027. Combined with Salzburg state's mandatory Guest Mobility Ticket levy (€0.50 through 30 April 2027, rising to €1.10 from 1 May 2027), guests aged 15+ pay €4.00/night (Jan-Apr 2027) and €4.60/night (from May 2027).",
+      "last_verified_at": "2026-12-02",
+      "unit": "per_person_per_night",
+      "rate_periods": [
+        {
+          "from": "2026-01-01",
+          "to": "2026-12-31",
+          "surcharge": 0.5,
+          "rates": {
+            "accommodation": {
+              "general": 1.75,
+              "total": 2.25
+            }
+          }
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-04-30",
+          "surcharge": 0.5,
+          "rates": {
+            "accommodation": {
+              "general": 3.5,
+              "total": 4
+            }
+          }
+        },
+        {
+          "from": "2027-05-01",
+          "to": null,
+          "surcharge": 1.1,
+          "rates": {
+            "accommodation": {
+              "general": 3.5,
+              "total": 4.6
+            }
+          }
+        }
+      ],
+      "sources": [
+        "https://www.stadt-salzburg.at/fileadmin/landingpages/kundmachungen_rechtsgrundlage/kundmachungen_2026/046._naechtigungsabgabe.pdf",
+        "https://www.stadt-salzburg.at/naechtigungsabgabeerklaerung",
+        "https://www.salzburg.info/de/reiseinfos/anreise-verkehr/guest_mobility_ticket",
+        "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrSbg&Gesetzesnummer=20001237"
+      ]
+    },
+    {
+      "country": "Belgium",
+      "city": "Bruges",
+      "status": "enacted",
+      "currency": "EUR",
+      "calculation_type": "fixed",
+      "effective_date_2027": "2026-01-01",
+      "child_exemption": {
+        "exempt": true,
+        "under_age": 18,
+        "note": "Guests under 18 are exempt under the City of Bruges lodging tax ordinance."
+      },
+      "max_nights": null,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false,
+        "note": "Fixed municipal charge; no VAT added."
+      },
+      "notes": "Stad Brugge Belastingreglement (council decision of 26 November 2025) sets the tourist lodging tax at €3.75 per person (18+) per night for hotels, B&Bs, and holiday homes in 2026 and 2027 (€1.50 for campsites/terrain-based stays), rising to €5.00 (€2.00 campsites) from 1 January 2028.",
+      "last_verified_at": "2026-12-02",
+      "unit": "per_person_per_night",
+      "rates": {
+        "accommodation": 3.75,
+        "campsite": 1.5
+      },
+      "sources": [
+        "https://www.brugge.be/sites/default/files/2025-12/Belastingreglement%20op%20het%20verstrekken%20van%20logies%20GR%2026%20november%202025.pdf"
+      ]
+    },
+    {
+      "country": "Spain",
+      "city": "Menorca",
+      "status": "enacted",
+      "currency": "EUR",
+      "calculation_type": "fixed",
+      "effective_date_2027": "2027-01-01",
+      "child_exemption": {
+        "exempt": true,
+        "under_age": 16,
+        "note": "Children under 16 are exempt under Balearic Law 2/2016."
+      },
+      "max_nights": null,
+      "vat_treatment": {
+        "fee_included_in_vat_base": true,
+        "note": "10% Spanish accommodation VAT applies on top of the ITS amount."
+      },
+      "notes": "Menorca collects the Balearic Impost sobre el Turisme Sostenible (ITS / Ecotasa) under Law 2/2016: €1–€4 per guest aged 16+ from May through October, dropping 75% between November and April. Stays past eight nights in the same Maó, Ciutadella, or resort hotel get 50% off from night nine, and 10% Spanish VAT sits on top.",
+      "last_verified_at": "2026-12-08",
+      "unit": "per_person_per_night",
+      "rates": {
+        "may_to_october": {
+          "hotel_5_star": 4,
+          "hotel_4_star": 3,
+          "hotel_3_star": 2,
+          "hotel_2_star": 2,
+          "hotel_1_star": 2,
+          "holiday_rental": 2,
+          "hostel": 1,
+          "campsite": 1
+        },
+        "november_to_april": {
+          "hotel_5_star": 1,
+          "hotel_4_star": 0.75,
+          "hotel_3_star": 0.5,
+          "hotel_2_star": 0.5,
+          "hotel_1_star": 0.5,
+          "holiday_rental": 0.5,
+          "hostel": 0.25,
+          "campsite": 0.25
+        }
+      },
+      "sources": [
+        "https://www.atib.es/ta/contenido.aspx?Id=11087&lang=es",
+        "https://illessostenibles.travel/en/its-calculator",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2016-4175"
+      ]
+    },
+    {
+      "country": "Spain",
+      "city": "Ibiza",
+      "status": "enacted",
+      "currency": "EUR",
+      "calculation_type": "fixed",
+      "effective_date_2027": "2027-01-01",
+      "child_exemption": {
+        "exempt": true,
+        "under_age": 16,
+        "note": "Children under 16 are exempt under Balearic Law 2/2016."
+      },
+      "max_nights": null,
+      "vat_treatment": {
+        "fee_included_in_vat_base": true,
+        "note": "10% Spanish accommodation VAT applies on top of the ITS amount."
+      },
+      "notes": "Hotels, rural agroturismos, and licensed villas across Eivissa, Sant Antoni, and Santa Eulària bill the Balearic ITS (Ecotasa): €1–€4 per adult (16+) from 1 May to 31 October, cut by 75% in winter. Long stays at the same property pay half price from the 9th consecutive night, plus 10% Spanish VAT.",
+      "last_verified_at": "2026-12-08",
+      "unit": "per_person_per_night",
+      "rates": {
+        "may_to_october": {
+          "hotel_5_star": 4,
+          "hotel_4_star": 3,
+          "hotel_3_star": 2,
+          "hotel_2_star": 2,
+          "hotel_1_star": 2,
+          "holiday_rental": 2,
+          "hostel": 1,
+          "campsite": 1
+        },
+        "november_to_april": {
+          "hotel_5_star": 1,
+          "hotel_4_star": 0.75,
+          "hotel_3_star": 0.5,
+          "hotel_2_star": 0.5,
+          "hotel_1_star": 0.5,
+          "holiday_rental": 0.5,
+          "hostel": 0.25,
+          "campsite": 0.25
+        }
+      },
+      "sources": [
+        "https://www.atib.es/ta/contenido.aspx?Id=11087&lang=es",
+        "https://illessostenibles.travel/en/its-calculator",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2016-4175"
+      ]
+    },
+    {
+      "country": "Spain",
+      "city": "Formentera",
+      "status": "enacted",
+      "currency": "EUR",
+      "calculation_type": "fixed",
+      "effective_date_2027": "2027-01-01",
+      "child_exemption": {
+        "exempt": true,
+        "under_age": 16,
+        "note": "Children under 16 are exempt under Balearic Law 2/2016."
+      },
+      "max_nights": null,
+      "vat_treatment": {
+        "fee_included_in_vat_base": true,
+        "note": "10% Spanish accommodation VAT applies on top of the ITS amount."
+      },
+      "notes": "Formentera follows the Balearic ITS (Ecotasa) schedule with no separate island surcharge: €4 at 5-star properties, €3 at 4-star hotels, €2 at 1–3 star stays and licensed holiday rentals, and €1 at hostels/campsites in high season (May–Oct), cut 75% in winter and halved from night nine, before 10% VAT.",
+      "last_verified_at": "2026-12-08",
+      "unit": "per_person_per_night",
+      "rates": {
+        "may_to_october": {
+          "hotel_5_star": 4,
+          "hotel_4_star": 3,
+          "hotel_3_star": 2,
+          "hotel_2_star": 2,
+          "hotel_1_star": 2,
+          "holiday_rental": 2,
+          "hostel": 1,
+          "campsite": 1
+        },
+        "november_to_april": {
+          "hotel_5_star": 1,
+          "hotel_4_star": 0.75,
+          "hotel_3_star": 0.5,
+          "hotel_2_star": 0.5,
+          "hotel_1_star": 0.5,
+          "holiday_rental": 0.5,
+          "hostel": 0.25,
+          "campsite": 0.25
+        }
+      },
+      "sources": [
+        "https://www.atib.es/ta/contenido.aspx?Id=11087&lang=es",
+        "https://illessostenibles.travel/en/its-calculator",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2016-4175"
+      ]
+    },
+    {
+      "country": "Spain",
+      "city": "Palma de Mallorca",
+      "status": "enacted",
+      "currency": "EUR",
+      "calculation_type": "fixed",
+      "effective_date_2027": "2027-01-01",
+      "child_exemption": {
+        "exempt": true,
+        "under_age": 16,
+        "note": "Children under 16 are exempt under Balearic Law 2/2016."
+      },
+      "max_nights": null,
+      "vat_treatment": {
+        "fee_included_in_vat_base": true,
+        "note": "10% Spanish accommodation VAT applies on top of the ITS amount."
+      },
+      "notes": "Staying in Palma de Mallorca carries the same Balearic ITS (Ecotasa) tariff as the rest of Mallorca, with no extra municipal city surcharge on top. Expect €1–€4 per guest aged 16+ from May to October (€0.25–€1 in winter), 50% off from the 9th night in one property, plus 10% VAT.",
+      "last_verified_at": "2026-12-08",
+      "unit": "per_person_per_night",
+      "rates": {
+        "may_to_october": {
+          "hotel_5_star": 4,
+          "hotel_4_star": 3,
+          "hotel_3_star": 2,
+          "hotel_2_star": 2,
+          "hotel_1_star": 2,
+          "holiday_rental": 2,
+          "hostel": 1,
+          "campsite": 1
+        },
+        "november_to_april": {
+          "hotel_5_star": 1,
+          "hotel_4_star": 0.75,
+          "hotel_3_star": 0.5,
+          "hotel_2_star": 0.5,
+          "hotel_1_star": 0.5,
+          "holiday_rental": 0.5,
+          "hostel": 0.25,
+          "campsite": 0.25
+        }
+      },
+      "sources": [
+        "https://www.atib.es/ta/contenido.aspx?Id=11087&lang=es",
+        "https://illessostenibles.travel/en/its-calculator",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2016-4175"
+      ]
+    },
+    {
+      "country": "Spain",
+      "city": "Sitges",
+      "status": "enacted",
+      "currency": "EUR",
+      "calculation_type": "fixed",
+      "effective_date_2027": "2027-04-01",
+      "child_exemption": {
+        "exempt": true,
+        "under_age": 17,
+        "note": "Guests under 17 are exempt under the Catalan IEET."
+      },
+      "max_nights": 7,
+      "vat_treatment": {
+        "fee_included_in_vat_base": true,
+        "note": "10% Spanish accommodation VAT applies on top of the Catalan IEET."
+      },
+      "notes": "Sitges bills Catalonia’s regional IEET (taxa turística) without a separate Barcelona-style municipal surcharge verified at our last check. Base rates step up on 1 April 2027 (e.g. 4-star hotels €1.80 → €2.40; holiday apartments €1.75 → €2.50), capped at 7 nights for guests aged 17+, with 10% VAT added.",
+      "last_verified_at": "2026-12-08",
+      "unit": "per_person_per_night",
+      "rate_periods": [
+        {
+          "from": "2026-04-01",
+          "to": "2027-03-31",
+          "rates": {
+            "hotel_5_star": 4.5,
+            "hotel_4_star": 1.8,
+            "tourist_dwelling": 1.75,
+            "youth_hostel": 0.8,
+            "other": 0.9
+          }
+        },
+        {
+          "from": "2027-04-01",
+          "to": "2028-03-31",
+          "rates": {
+            "hotel_5_star": 6,
+            "hotel_4_star": 2.4,
+            "tourist_dwelling": 2.5,
+            "youth_hostel": 1,
+            "other": 1.2
+          }
+        }
+      ],
+      "sources": [
+        "https://atc.gencat.cat/es/tributs/ieet/quota-tributaria/",
+        "https://atc.gencat.cat/web/.content/atc_tributs/ieet/documents/IEET-info-rates-en.pdf"
+      ]
+    },
+    {
+      "country": "Spain",
+      "city": "Lloret de Mar",
+      "status": "enacted",
+      "currency": "EUR",
+      "calculation_type": "fixed",
+      "effective_date_2027": "2027-04-01",
+      "child_exemption": {
+        "exempt": true,
+        "under_age": 17,
+        "note": "Guests under 17 are exempt under the Catalan IEET."
+      },
+      "max_nights": 7,
+      "vat_treatment": {
+        "fee_included_in_vat_base": true,
+        "note": "10% Spanish accommodation VAT applies on top of the Catalan IEET."
+      },
+      "notes": "Costa Brava resorts in Lloret de Mar apply the rest-of-Catalonia IEET tariff under Law 2/2026 rather than Barcelona’s city rate. Charges cover up to 7 consecutive nights for visitors aged 17 and older, rise on 1 April 2027 across all star bands, and carry 10% Spanish accommodation VAT on top.",
+      "last_verified_at": "2026-12-08",
+      "unit": "per_person_per_night",
+      "rate_periods": [
+        {
+          "from": "2026-04-01",
+          "to": "2027-03-31",
+          "rates": {
+            "hotel_5_star": 4.5,
+            "hotel_4_star": 1.8,
+            "tourist_dwelling": 1.75,
+            "youth_hostel": 0.8,
+            "other": 0.9
+          }
+        },
+        {
+          "from": "2027-04-01",
+          "to": "2028-03-31",
+          "rates": {
+            "hotel_5_star": 6,
+            "hotel_4_star": 2.4,
+            "tourist_dwelling": 2.5,
+            "youth_hostel": 1,
+            "other": 1.2
+          }
+        }
+      ],
+      "sources": [
+        "https://atc.gencat.cat/es/tributs/ieet/quota-tributaria/",
+        "https://atc.gencat.cat/web/.content/atc_tributs/ieet/documents/IEET-info-rates-en.pdf"
+      ]
+    },
+    {
+      "country": "Spain",
+      "city": "Tarragona",
+      "status": "enacted",
+      "currency": "EUR",
+      "calculation_type": "fixed",
+      "effective_date_2027": "2027-04-01",
+      "child_exemption": {
+        "exempt": true,
+        "under_age": 17,
+        "note": "Guests under 17 are exempt under the Catalan IEET."
+      },
+      "max_nights": 7,
+      "vat_treatment": {
+        "fee_included_in_vat_base": true,
+        "note": "10% Spanish accommodation VAT applies on top of the Catalan IEET."
+      },
+      "notes": "Tarragona applies the general rest-of-Catalonia IEET schedule: €0.80–€4.50 per guest per night until 31 March 2027, rising to €1.00–€6.00 from 1 April 2027 (plus 10% VAT). Under-17s pay nothing, and billing stops after 7 consecutive nights in the same establishment.",
+      "last_verified_at": "2026-12-08",
+      "unit": "per_person_per_night",
+      "rate_periods": [
+        {
+          "from": "2026-04-01",
+          "to": "2027-03-31",
+          "rates": {
+            "hotel_5_star": 4.5,
+            "hotel_4_star": 1.8,
+            "tourist_dwelling": 1.75,
+            "youth_hostel": 0.8,
+            "other": 0.9
+          }
+        },
+        {
+          "from": "2027-04-01",
+          "to": "2028-03-31",
+          "rates": {
+            "hotel_5_star": 6,
+            "hotel_4_star": 2.4,
+            "tourist_dwelling": 2.5,
+            "youth_hostel": 1,
+            "other": 1.2
+          }
+        }
+      ],
+      "sources": [
+        "https://atc.gencat.cat/es/tributs/ieet/quota-tributaria/",
+        "https://atc.gencat.cat/web/.content/atc_tributs/ieet/documents/IEET-info-rates-en.pdf"
+      ]
+    },
+    {
+      "country": "Spain",
+      "city": "Girona",
+      "status": "enacted",
+      "currency": "EUR",
+      "calculation_type": "fixed",
+      "effective_date_2027": "2027-04-01",
+      "child_exemption": {
+        "exempt": true,
+        "under_age": 17,
+        "note": "Guests under 17 are exempt under the Catalan IEET."
+      },
+      "max_nights": 7,
+      "vat_treatment": {
+        "fee_included_in_vat_base": true,
+        "note": "10% Spanish accommodation VAT applies on top of the Catalan IEET."
+      },
+      "notes": "Hotels and holiday flats in Girona collect Catalonia’s rest-of-region IEET per guest aged 17+ for up to 7 nights. Under Law 2/2026, 4-star hotels move from €1.80 to €2.40 and tourist dwellings from €1.75 to €2.50 on 1 April 2027 before 10% VAT; check local ordinances if Girona later activates an optional municipal surcharge.",
+      "last_verified_at": "2026-12-08",
+      "unit": "per_person_per_night",
+      "rate_periods": [
+        {
+          "from": "2026-04-01",
+          "to": "2027-03-31",
+          "rates": {
+            "hotel_5_star": 4.5,
+            "hotel_4_star": 1.8,
+            "tourist_dwelling": 1.75,
+            "youth_hostel": 0.8,
+            "other": 0.9
+          }
+        },
+        {
+          "from": "2027-04-01",
+          "to": "2028-03-31",
+          "rates": {
+            "hotel_5_star": 6,
+            "hotel_4_star": 2.4,
+            "tourist_dwelling": 2.5,
+            "youth_hostel": 1,
+            "other": 1.2
+          }
+        }
+      ],
+      "sources": [
+        "https://atc.gencat.cat/es/tributs/ieet/quota-tributaria/",
+        "https://atc.gencat.cat/web/.content/atc_tributs/ieet/documents/IEET-info-rates-en.pdf"
+      ]
+    },
+    {
+      "country": "Spain",
+      "city": "Cambrils",
+      "status": "enacted",
+      "currency": "EUR",
+      "calculation_type": "fixed",
+      "effective_date_2027": "2027-04-01",
+      "child_exemption": {
+        "exempt": true,
+        "under_age": 17,
+        "note": "Guests under 17 are exempt under the Catalan IEET."
+      },
+      "max_nights": 7,
+      "vat_treatment": {
+        "fee_included_in_vat_base": true,
+        "note": "10% Spanish accommodation VAT applies on top of the Catalan IEET."
+      },
+      "notes": "Cambrils on the Costa Daurada follows Catalonia’s rest-of-region IEET bands (capped at 7 nights; guests under 17 exempt; 10% VAT added). Rates step up on 1 April 2027 from €0.90 to €1.20 for standard 1–3 star stays and from €1.75 to €2.50 for tourist apartments.",
+      "last_verified_at": "2026-12-08",
+      "unit": "per_person_per_night",
+      "rate_periods": [
+        {
+          "from": "2026-04-01",
+          "to": "2027-03-31",
+          "rates": {
+            "hotel_5_star": 4.5,
+            "hotel_4_star": 1.8,
+            "tourist_dwelling": 1.75,
+            "youth_hostel": 0.8,
+            "other": 0.9
+          }
+        },
+        {
+          "from": "2027-04-01",
+          "to": "2028-03-31",
+          "rates": {
+            "hotel_5_star": 6,
+            "hotel_4_star": 2.4,
+            "tourist_dwelling": 2.5,
+            "youth_hostel": 1,
+            "other": 1.2
+          }
+        }
+      ],
+      "sources": [
+        "https://atc.gencat.cat/es/tributs/ieet/quota-tributaria/",
+        "https://atc.gencat.cat/web/.content/atc_tributs/ieet/documents/IEET-info-rates-en.pdf"
+      ]
+    },
+    {
+      "country": "Spain",
+      "city": "Reus",
+      "status": "enacted",
+      "currency": "EUR",
+      "calculation_type": "fixed",
+      "effective_date_2027": "2027-04-01",
+      "child_exemption": {
+        "exempt": true,
+        "under_age": 17,
+        "note": "Guests under 17 are exempt under the Catalan IEET."
+      },
+      "max_nights": 7,
+      "vat_treatment": {
+        "fee_included_in_vat_base": true,
+        "note": "10% Spanish accommodation VAT applies on top of the Catalan IEET."
+      },
+      "notes": "Overnight stays in Reus pay the regional Catalan IEET without Barcelona’s city surcharge: €0.80–€4.50 through March 2027 and €1.00–€6.00 from 1 April 2027, subject to 10% accommodation VAT, a 7-night cap, and full exemption for under-17s.",
+      "last_verified_at": "2026-12-08",
+      "unit": "per_person_per_night",
+      "rate_periods": [
+        {
+          "from": "2026-04-01",
+          "to": "2027-03-31",
+          "rates": {
+            "hotel_5_star": 4.5,
+            "hotel_4_star": 1.8,
+            "tourist_dwelling": 1.75,
+            "youth_hostel": 0.8,
+            "other": 0.9
+          }
+        },
+        {
+          "from": "2027-04-01",
+          "to": "2028-03-31",
+          "rates": {
+            "hotel_5_star": 6,
+            "hotel_4_star": 2.4,
+            "tourist_dwelling": 2.5,
+            "youth_hostel": 1,
+            "other": 1.2
+          }
+        }
+      ],
+      "sources": [
+        "https://atc.gencat.cat/es/tributs/ieet/quota-tributaria/",
+        "https://atc.gencat.cat/web/.content/atc_tributs/ieet/documents/IEET-info-rates-en.pdf"
+      ]
+    },
+    {
+      "country": "Spain",
+      "city": "Roses",
+      "status": "enacted",
+      "currency": "EUR",
+      "calculation_type": "fixed",
+      "effective_date_2027": "2027-04-01",
+      "child_exemption": {
+        "exempt": true,
+        "under_age": 17,
+        "note": "Guests under 17 are exempt under the Catalan IEET."
+      },
+      "max_nights": 7,
+      "vat_treatment": {
+        "fee_included_in_vat_base": true,
+        "note": "10% Spanish accommodation VAT applies on top of the Catalan IEET."
+      },
+      "notes": "Roses on the northern Costa Brava uses Catalonia’s rest-of-region IEET tariff rather than a local surcharge. Expect a 7-night ceiling, exemption for guests aged 16 and under, 10% Spanish VAT on top, and higher regional bands taking effect on 1 April 2027.",
+      "last_verified_at": "2026-12-08",
+      "unit": "per_person_per_night",
+      "rate_periods": [
+        {
+          "from": "2026-04-01",
+          "to": "2027-03-31",
+          "rates": {
+            "hotel_5_star": 4.5,
+            "hotel_4_star": 1.8,
+            "tourist_dwelling": 1.75,
+            "youth_hostel": 0.8,
+            "other": 0.9
+          }
+        },
+        {
+          "from": "2027-04-01",
+          "to": "2028-03-31",
+          "rates": {
+            "hotel_5_star": 6,
+            "hotel_4_star": 2.4,
+            "tourist_dwelling": 2.5,
+            "youth_hostel": 1,
+            "other": 1.2
+          }
+        }
+      ],
+      "sources": [
+        "https://atc.gencat.cat/es/tributs/ieet/quota-tributaria/",
+        "https://atc.gencat.cat/web/.content/atc_tributs/ieet/documents/IEET-info-rates-en.pdf"
+      ]
+    },
+    {
+      "country": "Spain",
+      "city": "Tossa de Mar",
+      "status": "enacted",
+      "currency": "EUR",
+      "calculation_type": "fixed",
+      "effective_date_2027": "2027-04-01",
+      "child_exemption": {
+        "exempt": true,
+        "under_age": 17,
+        "note": "Guests under 17 are exempt under the Catalan IEET."
+      },
+      "max_nights": 7,
+      "vat_treatment": {
+        "fee_included_in_vat_base": true,
+        "note": "10% Spanish accommodation VAT applies on top of the Catalan IEET."
+      },
+      "notes": "Tossa de Mar hotels, guesthouses, and campsites collect the rest-of-Catalonia IEET per chargeable adult (17+), capped at 7 consecutive nights. From 1 April 2027, 4-star stays step from €1.80 to €2.40 and holiday rentals from €1.75 to €2.50 before 10% VAT.",
+      "last_verified_at": "2026-12-08",
+      "unit": "per_person_per_night",
+      "rate_periods": [
+        {
+          "from": "2026-04-01",
+          "to": "2027-03-31",
+          "rates": {
+            "hotel_5_star": 4.5,
+            "hotel_4_star": 1.8,
+            "tourist_dwelling": 1.75,
+            "youth_hostel": 0.8,
+            "other": 0.9
+          }
+        },
+        {
+          "from": "2027-04-01",
+          "to": "2028-03-31",
+          "rates": {
+            "hotel_5_star": 6,
+            "hotel_4_star": 2.4,
+            "tourist_dwelling": 2.5,
+            "youth_hostel": 1,
+            "other": 1.2
+          }
+        }
+      ],
+      "sources": [
+        "https://atc.gencat.cat/es/tributs/ieet/quota-tributaria/",
+        "https://atc.gencat.cat/web/.content/atc_tributs/ieet/documents/IEET-info-rates-en.pdf"
+      ]
+    },
+    {
+      "country": "Spain",
+      "city": "Calella",
+      "status": "enacted",
+      "currency": "EUR",
+      "calculation_type": "fixed",
+      "effective_date_2027": "2027-04-01",
+      "child_exemption": {
+        "exempt": true,
+        "under_age": 17,
+        "note": "Guests under 17 are exempt under the Catalan IEET."
+      },
+      "max_nights": 7,
+      "vat_treatment": {
+        "fee_included_in_vat_base": true,
+        "note": "10% Spanish accommodation VAT applies on top of the Catalan IEET."
+      },
+      "notes": "Calella on the Maresme coast charges Catalonia’s rest-of-region IEET schedule, not Barcelona’s municipal add-on. Stays are taxed up to 7 consecutive nights for guests aged 17+, with 10% VAT applied and the Law 2/2026 phase-two increase starting 1 April 2027.",
+      "last_verified_at": "2026-12-08",
+      "unit": "per_person_per_night",
+      "rate_periods": [
+        {
+          "from": "2026-04-01",
+          "to": "2027-03-31",
+          "rates": {
+            "hotel_5_star": 4.5,
+            "hotel_4_star": 1.8,
+            "tourist_dwelling": 1.75,
+            "youth_hostel": 0.8,
+            "other": 0.9
+          }
+        },
+        {
+          "from": "2027-04-01",
+          "to": "2028-03-31",
+          "rates": {
+            "hotel_5_star": 6,
+            "hotel_4_star": 2.4,
+            "tourist_dwelling": 2.5,
+            "youth_hostel": 1,
+            "other": 1.2
+          }
+        }
+      ],
+      "sources": [
+        "https://atc.gencat.cat/es/tributs/ieet/quota-tributaria/",
+        "https://atc.gencat.cat/web/.content/atc_tributs/ieet/documents/IEET-info-rates-en.pdf"
+      ]
+    },
+    {
+      "country": "Spain",
+      "city": "Blanes",
+      "status": "enacted",
+      "currency": "EUR",
+      "calculation_type": "fixed",
+      "effective_date_2027": "2027-04-01",
+      "child_exemption": {
+        "exempt": true,
+        "under_age": 17,
+        "note": "Guests under 17 are exempt under the Catalan IEET."
+      },
+      "max_nights": 7,
+      "vat_treatment": {
+        "fee_included_in_vat_base": true,
+        "note": "10% Spanish accommodation VAT applies on top of the Catalan IEET."
+      },
+      "notes": "Blanes collects the regional Catalan IEET across hotels, apartments, and campsites (up to 7 nights, under-17s exempt, plus 10% VAT). Standard 1–3 star hotels and campsites sit at €0.90 until 31 March 2027 and €1.20 from 1 April 2027.",
+      "last_verified_at": "2026-12-08",
+      "unit": "per_person_per_night",
+      "rate_periods": [
+        {
+          "from": "2026-04-01",
+          "to": "2027-03-31",
+          "rates": {
+            "hotel_5_star": 4.5,
+            "hotel_4_star": 1.8,
+            "tourist_dwelling": 1.75,
+            "youth_hostel": 0.8,
+            "other": 0.9
+          }
+        },
+        {
+          "from": "2027-04-01",
+          "to": "2028-03-31",
+          "rates": {
+            "hotel_5_star": 6,
+            "hotel_4_star": 2.4,
+            "tourist_dwelling": 2.5,
+            "youth_hostel": 1,
+            "other": 1.2
+          }
+        }
+      ],
+      "sources": [
+        "https://atc.gencat.cat/es/tributs/ieet/quota-tributaria/",
+        "https://atc.gencat.cat/web/.content/atc_tributs/ieet/documents/IEET-info-rates-en.pdf"
+      ]
+    },
+    {
+      "country": "Spain",
+      "city": "Lleida",
+      "status": "enacted",
+      "currency": "EUR",
+      "calculation_type": "fixed",
+      "effective_date_2027": "2027-04-01",
+      "child_exemption": {
+        "exempt": true,
+        "under_age": 17,
+        "note": "Guests under 17 are exempt under the Catalan IEET."
+      },
+      "max_nights": 7,
+      "vat_treatment": {
+        "fee_included_in_vat_base": true,
+        "note": "10% Spanish accommodation VAT applies on top of the Catalan IEET."
+      },
+      "notes": "Inland stays in Lleida follow the rest-of-Catalonia IEET tariff: guests aged 17+ pay per night for up to 7 consecutive nights, with 10% Spanish VAT added and regional rates stepping up on 1 April 2027 (€1.00–€6.00 depending on category).",
+      "last_verified_at": "2026-12-08",
+      "unit": "per_person_per_night",
+      "rate_periods": [
+        {
+          "from": "2026-04-01",
+          "to": "2027-03-31",
+          "rates": {
+            "hotel_5_star": 4.5,
+            "hotel_4_star": 1.8,
+            "tourist_dwelling": 1.75,
+            "youth_hostel": 0.8,
+            "other": 0.9
+          }
+        },
+        {
+          "from": "2027-04-01",
+          "to": "2028-03-31",
+          "rates": {
+            "hotel_5_star": 6,
+            "hotel_4_star": 2.4,
+            "tourist_dwelling": 2.5,
+            "youth_hostel": 1,
+            "other": 1.2
+          }
+        }
+      ],
+      "sources": [
+        "https://atc.gencat.cat/es/tributs/ieet/quota-tributaria/",
+        "https://atc.gencat.cat/web/.content/atc_tributs/ieet/documents/IEET-info-rates-en.pdf"
+      ]
+    },
+    {
+      "country": "Spain",
+      "city": "Figueres",
+      "status": "enacted",
+      "currency": "EUR",
+      "calculation_type": "fixed",
+      "effective_date_2027": "2027-04-01",
+      "child_exemption": {
+        "exempt": true,
+        "under_age": 17,
+        "note": "Guests under 17 are exempt under the Catalan IEET."
+      },
+      "max_nights": 7,
+      "vat_treatment": {
+        "fee_included_in_vat_base": true,
+        "note": "10% Spanish accommodation VAT applies on top of the Catalan IEET."
+      },
+      "notes": "Visitors staying overnight in Figueres pay Catalonia’s rest-of-region IEET per guest aged 17+, capped at 7 nights per hotel or apartment. From 1 April 2027, base rates move to €1.20 for standard 1–3 star hotels, €2.40 for 4-star hotels, and €2.50 for tourist apartments before 10% VAT.",
+      "last_verified_at": "2026-12-08",
+      "unit": "per_person_per_night",
+      "rate_periods": [
+        {
+          "from": "2026-04-01",
+          "to": "2027-03-31",
+          "rates": {
+            "hotel_5_star": 4.5,
+            "hotel_4_star": 1.8,
+            "tourist_dwelling": 1.75,
+            "youth_hostel": 0.8,
+            "other": 0.9
+          }
+        },
+        {
+          "from": "2027-04-01",
+          "to": "2028-03-31",
+          "rates": {
+            "hotel_5_star": 6,
+            "hotel_4_star": 2.4,
+            "tourist_dwelling": 2.5,
+            "youth_hostel": 1,
+            "other": 1.2
+          }
+        }
+      ],
+      "sources": [
+        "https://atc.gencat.cat/es/tributs/ieet/quota-tributaria/",
+        "https://atc.gencat.cat/web/.content/atc_tributs/ieet/documents/IEET-info-rates-en.pdf"
+      ]
+    },
+    {
+      "country": "Greece",
+      "city": "Santorini",
+      "status": "enacted",
+      "currency": "EUR",
+      "calculation_type": "fixed",
+      "effective_date_2027": "2025-01-01",
+      "child_exemption": {
+        "exempt": false,
+        "note": "No child exemption: the fee is billed per room or apartment rather than per guest."
+      },
+      "max_nights": null,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false
+      },
+      "notes": "Santorini collects Greece’s nationwide Climate Crisis Resilience Fee (Τέλος Ανθεκτικότητας στην Κλιματική Κρίση) per room, suite, or villa per day rather than per guest. Peak season (April–October) runs €2–€15 per unit, putting cliffside 5-star hotels and detached villas over 80 m² at €15/day and ordinary rentals at €8/day.",
+      "last_verified_at": "2026-12-08",
+      "unit": "per_room_or_apartment_per_day",
+      "rates": {
+        "april_to_october": {
+          "hotel_1_to_2_star": 2,
+          "hotel_3_star": 5,
+          "hotel_4_star": 10,
+          "hotel_5_star": 15,
+          "furnished_rooms": 2,
+          "short_term_rental": 8,
+          "single_family_home_over_80sqm": 15,
+          "villa": 15
+        },
+        "november_to_march": {
+          "hotel_1_to_2_star": 0.5,
+          "hotel_3_star": 1.5,
+          "hotel_4_star": 3,
+          "hotel_5_star": 4,
+          "furnished_rooms": 0.5,
+          "short_term_rental": 2,
+          "single_family_home_over_80sqm": 4,
+          "villa": 4
+        }
+      },
+      "sources": [
+        "https://www.aade.gr/sites/default/files/2025-01/%CE%911202_2024_fek.pdf",
+        "https://www.aade.gr/sites/default/files/2026-02/FAQs_en_telos_anthektikotitas_stin_klimatiki_krisi_02_02_2026.pdf"
+      ]
+    },
+    {
+      "country": "Greece",
+      "city": "Mykonos",
+      "status": "enacted",
+      "currency": "EUR",
+      "calculation_type": "fixed",
+      "effective_date_2027": "2025-01-01",
+      "child_exemption": {
+        "exempt": false,
+        "note": "No child exemption: the fee is billed per room or apartment rather than per guest."
+      },
+      "max_nights": null,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false
+      },
+      "notes": "Mykonos applies the national Greek Climate Crisis Resilience Fee per room or villa per day rather than per traveller. Expect €15/day from April to October for 5-star hotels and detached homes over 80 m² (€10 for 4-star, €8 for standard apartments), dropping to €2–€4/day from November to March.",
+      "last_verified_at": "2026-12-08",
+      "unit": "per_room_or_apartment_per_day",
+      "rates": {
+        "april_to_october": {
+          "hotel_1_to_2_star": 2,
+          "hotel_3_star": 5,
+          "hotel_4_star": 10,
+          "hotel_5_star": 15,
+          "furnished_rooms": 2,
+          "short_term_rental": 8,
+          "single_family_home_over_80sqm": 15,
+          "villa": 15
+        },
+        "november_to_march": {
+          "hotel_1_to_2_star": 0.5,
+          "hotel_3_star": 1.5,
+          "hotel_4_star": 3,
+          "hotel_5_star": 4,
+          "furnished_rooms": 0.5,
+          "short_term_rental": 2,
+          "single_family_home_over_80sqm": 4,
+          "villa": 4
+        }
+      },
+      "sources": [
+        "https://www.aade.gr/sites/default/files/2025-01/%CE%911202_2024_fek.pdf",
+        "https://www.aade.gr/sites/default/files/2026-02/FAQs_en_telos_anthektikotitas_stin_klimatiki_krisi_02_02_2026.pdf"
+      ]
+    },
+    {
+      "country": "Greece",
+      "city": "Rhodes",
+      "status": "enacted",
+      "currency": "EUR",
+      "calculation_type": "fixed",
+      "effective_date_2027": "2025-01-01",
+      "child_exemption": {
+        "exempt": false,
+        "note": "No child exemption: the fee is billed per room or apartment rather than per guest."
+      },
+      "max_nights": null,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false
+      },
+      "notes": "Hotels and holiday rentals across Rhodes charge Greece’s national Climate Crisis Resilience Fee per room or unit per day, exempt from VAT. Between April and October a 4-star resort room pays €10/day and a 3-star room €5/day; winter stays (Nov–Mar) fall to €3 and €1.50.",
+      "last_verified_at": "2026-12-08",
+      "unit": "per_room_or_apartment_per_day",
+      "rates": {
+        "april_to_october": {
+          "hotel_1_to_2_star": 2,
+          "hotel_3_star": 5,
+          "hotel_4_star": 10,
+          "hotel_5_star": 15,
+          "furnished_rooms": 2,
+          "short_term_rental": 8,
+          "single_family_home_over_80sqm": 15,
+          "villa": 15
+        },
+        "november_to_march": {
+          "hotel_1_to_2_star": 0.5,
+          "hotel_3_star": 1.5,
+          "hotel_4_star": 3,
+          "hotel_5_star": 4,
+          "furnished_rooms": 0.5,
+          "short_term_rental": 2,
+          "single_family_home_over_80sqm": 4,
+          "villa": 4
+        }
+      },
+      "sources": [
+        "https://www.aade.gr/sites/default/files/2025-01/%CE%911202_2024_fek.pdf",
+        "https://www.aade.gr/sites/default/files/2026-02/FAQs_en_telos_anthektikotitas_stin_klimatiki_krisi_02_02_2026.pdf"
+      ]
+    },
+    {
+      "country": "Greece",
+      "city": "Heraklion",
+      "status": "enacted",
+      "currency": "EUR",
+      "calculation_type": "fixed",
+      "effective_date_2027": "2025-01-01",
+      "child_exemption": {
+        "exempt": false,
+        "note": "No child exemption: the fee is billed per room or apartment rather than per guest."
+      },
+      "max_nights": null,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false
+      },
+      "notes": "Heraklion uses Greece’s statutory Climate Crisis Resilience Fee billed per room or apartment per day of use, with a dedicated AADE collection receipt usually settled at reception. High season (Apr–Oct) runs €2–€15/day; winter (Nov–Mar) runs €0.50–€4/day.",
+      "last_verified_at": "2026-12-08",
+      "unit": "per_room_or_apartment_per_day",
+      "rates": {
+        "april_to_october": {
+          "hotel_1_to_2_star": 2,
+          "hotel_3_star": 5,
+          "hotel_4_star": 10,
+          "hotel_5_star": 15,
+          "furnished_rooms": 2,
+          "short_term_rental": 8,
+          "single_family_home_over_80sqm": 15,
+          "villa": 15
+        },
+        "november_to_march": {
+          "hotel_1_to_2_star": 0.5,
+          "hotel_3_star": 1.5,
+          "hotel_4_star": 3,
+          "hotel_5_star": 4,
+          "furnished_rooms": 0.5,
+          "short_term_rental": 2,
+          "single_family_home_over_80sqm": 4,
+          "villa": 4
+        }
+      },
+      "sources": [
+        "https://www.aade.gr/sites/default/files/2025-01/%CE%911202_2024_fek.pdf",
+        "https://www.aade.gr/sites/default/files/2026-02/FAQs_en_telos_anthektikotitas_stin_klimatiki_krisi_02_02_2026.pdf"
+      ]
+    },
+    {
+      "country": "Greece",
+      "city": "Corfu",
+      "status": "enacted",
+      "currency": "EUR",
+      "calculation_type": "fixed",
+      "effective_date_2027": "2025-01-01",
+      "child_exemption": {
+        "exempt": false,
+        "note": "No child exemption: the fee is billed per room or apartment rather than per guest."
+      },
+      "max_nights": null,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false
+      },
+      "notes": "Corfu does not run an island-specific bed tax; every licensed hotel, villa, and apartment bills Greece’s nationwide Climate Crisis Resilience Fee per unit per day (€2–€15 Apr–Oct, €0.50–€4 Nov–Mar), regardless of how many adults or children share the room.",
+      "last_verified_at": "2026-12-08",
+      "unit": "per_room_or_apartment_per_day",
+      "rates": {
+        "april_to_october": {
+          "hotel_1_to_2_star": 2,
+          "hotel_3_star": 5,
+          "hotel_4_star": 10,
+          "hotel_5_star": 15,
+          "furnished_rooms": 2,
+          "short_term_rental": 8,
+          "single_family_home_over_80sqm": 15,
+          "villa": 15
+        },
+        "november_to_march": {
+          "hotel_1_to_2_star": 0.5,
+          "hotel_3_star": 1.5,
+          "hotel_4_star": 3,
+          "hotel_5_star": 4,
+          "furnished_rooms": 0.5,
+          "short_term_rental": 2,
+          "single_family_home_over_80sqm": 4,
+          "villa": 4
+        }
+      },
+      "sources": [
+        "https://www.aade.gr/sites/default/files/2025-01/%CE%911202_2024_fek.pdf",
+        "https://www.aade.gr/sites/default/files/2026-02/FAQs_en_telos_anthektikotitas_stin_klimatiki_krisi_02_02_2026.pdf"
+      ]
+    },
+    {
+      "country": "Greece",
+      "city": "Thessaloniki",
+      "status": "enacted",
+      "currency": "EUR",
+      "calculation_type": "fixed",
+      "effective_date_2027": "2025-01-01",
+      "child_exemption": {
+        "exempt": false,
+        "note": "No child exemption: the fee is billed per room or apartment rather than per guest."
+      },
+      "max_nights": null,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false
+      },
+      "notes": "City hotels and short-term rentals in Thessaloniki charge Greece’s national Climate Crisis Resilience Fee per room or apartment per day of use. Because rates are per unit, a couple and a solo business traveller in the same 4-star room both pay €10/day (Apr–Oct) or €3/day (Nov–Mar).",
+      "last_verified_at": "2026-12-08",
+      "unit": "per_room_or_apartment_per_day",
+      "rates": {
+        "april_to_october": {
+          "hotel_1_to_2_star": 2,
+          "hotel_3_star": 5,
+          "hotel_4_star": 10,
+          "hotel_5_star": 15,
+          "furnished_rooms": 2,
+          "short_term_rental": 8,
+          "single_family_home_over_80sqm": 15,
+          "villa": 15
+        },
+        "november_to_march": {
+          "hotel_1_to_2_star": 0.5,
+          "hotel_3_star": 1.5,
+          "hotel_4_star": 3,
+          "hotel_5_star": 4,
+          "furnished_rooms": 0.5,
+          "short_term_rental": 2,
+          "single_family_home_over_80sqm": 4,
+          "villa": 4
+        }
+      },
+      "sources": [
+        "https://www.aade.gr/sites/default/files/2025-01/%CE%911202_2024_fek.pdf",
+        "https://www.aade.gr/sites/default/files/2026-02/FAQs_en_telos_anthektikotitas_stin_klimatiki_krisi_02_02_2026.pdf"
+      ]
+    },
+    {
+      "country": "Greece",
+      "city": "Chania",
+      "status": "enacted",
+      "currency": "EUR",
+      "calculation_type": "fixed",
+      "effective_date_2027": "2025-01-01",
+      "child_exemption": {
+        "exempt": false,
+        "note": "No child exemption: the fee is billed per room or apartment rather than per guest."
+      },
+      "max_nights": null,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false
+      },
+      "notes": "Chania Old Town boutiques, seaside resorts, and Cretan villas collect Greece’s national Climate Crisis Resilience Fee per accommodation unit per day (€2–€15 from April to October; €0.50–€4 from November to March). VAT does not apply on top.",
+      "last_verified_at": "2026-12-08",
+      "unit": "per_room_or_apartment_per_day",
+      "rates": {
+        "april_to_october": {
+          "hotel_1_to_2_star": 2,
+          "hotel_3_star": 5,
+          "hotel_4_star": 10,
+          "hotel_5_star": 15,
+          "furnished_rooms": 2,
+          "short_term_rental": 8,
+          "single_family_home_over_80sqm": 15,
+          "villa": 15
+        },
+        "november_to_march": {
+          "hotel_1_to_2_star": 0.5,
+          "hotel_3_star": 1.5,
+          "hotel_4_star": 3,
+          "hotel_5_star": 4,
+          "furnished_rooms": 0.5,
+          "short_term_rental": 2,
+          "single_family_home_over_80sqm": 4,
+          "villa": 4
+        }
+      },
+      "sources": [
+        "https://www.aade.gr/sites/default/files/2025-01/%CE%911202_2024_fek.pdf",
+        "https://www.aade.gr/sites/default/files/2026-02/FAQs_en_telos_anthektikotitas_stin_klimatiki_krisi_02_02_2026.pdf"
+      ]
+    },
+    {
+      "country": "Greece",
+      "city": "Zakynthos",
+      "status": "enacted",
+      "currency": "EUR",
+      "calculation_type": "fixed",
+      "effective_date_2027": "2025-01-01",
+      "child_exemption": {
+        "exempt": false,
+        "note": "No child exemption: the fee is billed per room or apartment rather than per guest."
+      },
+      "max_nights": null,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false
+      },
+      "notes": "Accommodation in Zakynthos applies Greece’s nationwide Climate Crisis Resilience Fee per room or unit per day of use: €5/day at 3-star hotels, €8/day for standard short-term apartments, and €15/day for 5-star hotels or villas over 80 m² during April–October.",
+      "last_verified_at": "2026-12-08",
+      "unit": "per_room_or_apartment_per_day",
+      "rates": {
+        "april_to_october": {
+          "hotel_1_to_2_star": 2,
+          "hotel_3_star": 5,
+          "hotel_4_star": 10,
+          "hotel_5_star": 15,
+          "furnished_rooms": 2,
+          "short_term_rental": 8,
+          "single_family_home_over_80sqm": 15,
+          "villa": 15
+        },
+        "november_to_march": {
+          "hotel_1_to_2_star": 0.5,
+          "hotel_3_star": 1.5,
+          "hotel_4_star": 3,
+          "hotel_5_star": 4,
+          "furnished_rooms": 0.5,
+          "short_term_rental": 2,
+          "single_family_home_over_80sqm": 4,
+          "villa": 4
+        }
+      },
+      "sources": [
+        "https://www.aade.gr/sites/default/files/2025-01/%CE%911202_2024_fek.pdf",
+        "https://www.aade.gr/sites/default/files/2026-02/FAQs_en_telos_anthektikotitas_stin_klimatiki_krisi_02_02_2026.pdf"
+      ]
+    },
+    {
+      "country": "Greece",
+      "city": "Kos",
+      "status": "enacted",
+      "currency": "EUR",
+      "calculation_type": "fixed",
+      "effective_date_2027": "2025-01-01",
+      "child_exemption": {
+        "exempt": false,
+        "note": "No child exemption: the fee is billed per room or apartment rather than per guest."
+      },
+      "max_nights": null,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false
+      },
+      "notes": "Resorts and apartments on Kos bill Greece’s Climate Crisis Resilience Fee by room category and season: €2–€15 per room/day from April through October, dropping to €0.50–€4 from November through March, collected directly against an AADE special receipt.",
+      "last_verified_at": "2026-12-08",
+      "unit": "per_room_or_apartment_per_day",
+      "rates": {
+        "april_to_october": {
+          "hotel_1_to_2_star": 2,
+          "hotel_3_star": 5,
+          "hotel_4_star": 10,
+          "hotel_5_star": 15,
+          "furnished_rooms": 2,
+          "short_term_rental": 8,
+          "single_family_home_over_80sqm": 15,
+          "villa": 15
+        },
+        "november_to_march": {
+          "hotel_1_to_2_star": 0.5,
+          "hotel_3_star": 1.5,
+          "hotel_4_star": 3,
+          "hotel_5_star": 4,
+          "furnished_rooms": 0.5,
+          "short_term_rental": 2,
+          "single_family_home_over_80sqm": 4,
+          "villa": 4
+        }
+      },
+      "sources": [
+        "https://www.aade.gr/sites/default/files/2025-01/%CE%911202_2024_fek.pdf",
+        "https://www.aade.gr/sites/default/files/2026-02/FAQs_en_telos_anthektikotitas_stin_klimatiki_krisi_02_02_2026.pdf"
+      ]
+    },
+    {
+      "country": "Greece",
+      "city": "Patras",
+      "status": "enacted",
+      "currency": "EUR",
+      "calculation_type": "fixed",
+      "effective_date_2027": "2025-01-01",
+      "child_exemption": {
+        "exempt": false,
+        "note": "No child exemption: the fee is billed per room or apartment rather than per guest."
+      },
+      "max_nights": null,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false
+      },
+      "notes": "Patras follows Greece’s nationwide Climate Crisis Resilience Fee per room or apartment per day, with no separate municipal surcharge. Expect €2 (1–2★), €5 (3★), €10 (4★), or €15 (5★) per room per day from April to October, and much lower winter rates from November to March.",
+      "last_verified_at": "2026-12-08",
+      "unit": "per_room_or_apartment_per_day",
+      "rates": {
+        "april_to_october": {
+          "hotel_1_to_2_star": 2,
+          "hotel_3_star": 5,
+          "hotel_4_star": 10,
+          "hotel_5_star": 15,
+          "furnished_rooms": 2,
+          "short_term_rental": 8,
+          "single_family_home_over_80sqm": 15,
+          "villa": 15
+        },
+        "november_to_march": {
+          "hotel_1_to_2_star": 0.5,
+          "hotel_3_star": 1.5,
+          "hotel_4_star": 3,
+          "hotel_5_star": 4,
+          "furnished_rooms": 0.5,
+          "short_term_rental": 2,
+          "single_family_home_over_80sqm": 4,
+          "villa": 4
+        }
+      },
+      "sources": [
+        "https://www.aade.gr/sites/default/files/2025-01/%CE%911202_2024_fek.pdf",
+        "https://www.aade.gr/sites/default/files/2026-02/FAQs_en_telos_anthektikotitas_stin_klimatiki_krisi_02_02_2026.pdf"
+      ]
+    },
+    {
+      "country": "Greece",
+      "city": "Nafplio",
+      "status": "enacted",
+      "currency": "EUR",
+      "calculation_type": "fixed",
+      "effective_date_2027": "2025-01-01",
+      "child_exemption": {
+        "exempt": false,
+        "note": "No child exemption: the fee is billed per room or apartment rather than per guest."
+      },
+      "max_nights": null,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false
+      },
+      "notes": "Guesthouses, boutique hotels, and apartments in Nafplio collect Greece’s national Climate Crisis Resilience Fee per room or unit per day (€2–€15 Apr–Oct; €0.50–€4 Nov–Mar). Children do not trigger extra charges because the levy ignores guest headcount.",
+      "last_verified_at": "2026-12-08",
+      "unit": "per_room_or_apartment_per_day",
+      "rates": {
+        "april_to_october": {
+          "hotel_1_to_2_star": 2,
+          "hotel_3_star": 5,
+          "hotel_4_star": 10,
+          "hotel_5_star": 15,
+          "furnished_rooms": 2,
+          "short_term_rental": 8,
+          "single_family_home_over_80sqm": 15,
+          "villa": 15
+        },
+        "november_to_march": {
+          "hotel_1_to_2_star": 0.5,
+          "hotel_3_star": 1.5,
+          "hotel_4_star": 3,
+          "hotel_5_star": 4,
+          "furnished_rooms": 0.5,
+          "short_term_rental": 2,
+          "single_family_home_over_80sqm": 4,
+          "villa": 4
+        }
+      },
+      "sources": [
+        "https://www.aade.gr/sites/default/files/2025-01/%CE%911202_2024_fek.pdf",
+        "https://www.aade.gr/sites/default/files/2026-02/FAQs_en_telos_anthektikotitas_stin_klimatiki_krisi_02_02_2026.pdf"
+      ]
+    },
+    {
+      "country": "Greece",
+      "city": "Rethymno",
+      "status": "enacted",
+      "currency": "EUR",
+      "calculation_type": "fixed",
+      "effective_date_2027": "2025-01-01",
+      "child_exemption": {
+        "exempt": false,
+        "note": "No child exemption: the fee is billed per room or apartment rather than per guest."
+      },
+      "max_nights": null,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false
+      },
+      "notes": "Rethymno applies Greece’s uniform Climate Crisis Resilience Fee per room, studio, or villa per day of use. From April to October, budget €5/day for 3-star hotels, €8/day for standard rentals, €10/day for 4-star hotels, and €15/day for 5-star resorts or detached villas over 80 m².",
+      "last_verified_at": "2026-12-08",
+      "unit": "per_room_or_apartment_per_day",
+      "rates": {
+        "april_to_october": {
+          "hotel_1_to_2_star": 2,
+          "hotel_3_star": 5,
+          "hotel_4_star": 10,
+          "hotel_5_star": 15,
+          "furnished_rooms": 2,
+          "short_term_rental": 8,
+          "single_family_home_over_80sqm": 15,
+          "villa": 15
+        },
+        "november_to_march": {
+          "hotel_1_to_2_star": 0.5,
+          "hotel_3_star": 1.5,
+          "hotel_4_star": 3,
+          "hotel_5_star": 4,
+          "furnished_rooms": 0.5,
+          "short_term_rental": 2,
+          "single_family_home_over_80sqm": 4,
+          "villa": 4
+        }
+      },
+      "sources": [
+        "https://www.aade.gr/sites/default/files/2025-01/%CE%911202_2024_fek.pdf",
+        "https://www.aade.gr/sites/default/files/2026-02/FAQs_en_telos_anthektikotitas_stin_klimatiki_krisi_02_02_2026.pdf"
+      ]
+    },
+    {
+      "country": "Greece",
+      "city": "Paros",
+      "status": "enacted",
+      "currency": "EUR",
+      "calculation_type": "fixed",
+      "effective_date_2027": "2025-01-01",
+      "child_exemption": {
+        "exempt": false,
+        "note": "No child exemption: the fee is billed per room or apartment rather than per guest."
+      },
+      "max_nights": null,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false
+      },
+      "notes": "On Paros, hotels and Cycladic rentals charge Greece’s national Climate Crisis Resilience Fee per room or unit per day (€2–€15 Apr–Oct; €0.50–€4 Nov–Mar), payable outside VAT and usually settled on site with a separate AADE receipt.",
+      "last_verified_at": "2026-12-08",
+      "unit": "per_room_or_apartment_per_day",
+      "rates": {
+        "april_to_october": {
+          "hotel_1_to_2_star": 2,
+          "hotel_3_star": 5,
+          "hotel_4_star": 10,
+          "hotel_5_star": 15,
+          "furnished_rooms": 2,
+          "short_term_rental": 8,
+          "single_family_home_over_80sqm": 15,
+          "villa": 15
+        },
+        "november_to_march": {
+          "hotel_1_to_2_star": 0.5,
+          "hotel_3_star": 1.5,
+          "hotel_4_star": 3,
+          "hotel_5_star": 4,
+          "furnished_rooms": 0.5,
+          "short_term_rental": 2,
+          "single_family_home_over_80sqm": 4,
+          "villa": 4
+        }
+      },
+      "sources": [
+        "https://www.aade.gr/sites/default/files/2025-01/%CE%911202_2024_fek.pdf",
+        "https://www.aade.gr/sites/default/files/2026-02/FAQs_en_telos_anthektikotitas_stin_klimatiki_krisi_02_02_2026.pdf"
+      ]
+    },
+    {
+      "country": "Greece",
+      "city": "Naxos",
+      "status": "enacted",
+      "currency": "EUR",
+      "calculation_type": "fixed",
+      "effective_date_2027": "2025-01-01",
+      "child_exemption": {
+        "exempt": false,
+        "note": "No child exemption: the fee is billed per room or apartment rather than per guest."
+      },
+      "max_nights": null,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false
+      },
+      "notes": "Naxos stays carry Greece’s nationwide Climate Crisis Resilience Fee billed per room or apartment per day rather than per guest: €2/day for simple furnished rooms and 1–2 star hotels up to €15/day for 5-star hotels and detached villas >80 m² in summer.",
+      "last_verified_at": "2026-12-08",
+      "unit": "per_room_or_apartment_per_day",
+      "rates": {
+        "april_to_october": {
+          "hotel_1_to_2_star": 2,
+          "hotel_3_star": 5,
+          "hotel_4_star": 10,
+          "hotel_5_star": 15,
+          "furnished_rooms": 2,
+          "short_term_rental": 8,
+          "single_family_home_over_80sqm": 15,
+          "villa": 15
+        },
+        "november_to_march": {
+          "hotel_1_to_2_star": 0.5,
+          "hotel_3_star": 1.5,
+          "hotel_4_star": 3,
+          "hotel_5_star": 4,
+          "furnished_rooms": 0.5,
+          "short_term_rental": 2,
+          "single_family_home_over_80sqm": 4,
+          "villa": 4
+        }
+      },
+      "sources": [
+        "https://www.aade.gr/sites/default/files/2025-01/%CE%911202_2024_fek.pdf",
+        "https://www.aade.gr/sites/default/files/2026-02/FAQs_en_telos_anthektikotitas_stin_klimatiki_krisi_02_02_2026.pdf"
+      ]
+    },
+    {
+      "country": "Greece",
+      "city": "Skiathos",
+      "status": "enacted",
+      "currency": "EUR",
+      "calculation_type": "fixed",
+      "effective_date_2027": "2025-01-01",
+      "child_exemption": {
+        "exempt": false,
+        "note": "No child exemption: the fee is billed per room or apartment rather than per guest."
+      },
+      "max_nights": null,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false
+      },
+      "notes": "Skiathos applies Greece’s national Climate Crisis Resilience Fee per room or unit per day of use: €2–€15 during April–October and €0.50–€4 from November–March, with no VAT added and no per-person multiplier.",
+      "last_verified_at": "2026-12-08",
+      "unit": "per_room_or_apartment_per_day",
+      "rates": {
+        "april_to_october": {
+          "hotel_1_to_2_star": 2,
+          "hotel_3_star": 5,
+          "hotel_4_star": 10,
+          "hotel_5_star": 15,
+          "furnished_rooms": 2,
+          "short_term_rental": 8,
+          "single_family_home_over_80sqm": 15,
+          "villa": 15
+        },
+        "november_to_march": {
+          "hotel_1_to_2_star": 0.5,
+          "hotel_3_star": 1.5,
+          "hotel_4_star": 3,
+          "hotel_5_star": 4,
+          "furnished_rooms": 0.5,
+          "short_term_rental": 2,
+          "single_family_home_over_80sqm": 4,
+          "villa": 4
+        }
+      },
+      "sources": [
+        "https://www.aade.gr/sites/default/files/2025-01/%CE%911202_2024_fek.pdf",
+        "https://www.aade.gr/sites/default/files/2026-02/FAQs_en_telos_anthektikotitas_stin_klimatiki_krisi_02_02_2026.pdf"
+      ]
+    },
+    {
+      "country": "Malta",
+      "city": "Valletta",
+      "status": "enacted",
+      "currency": "EUR",
+      "calculation_type": "fixed",
+      "effective_date_2027": "2026-07-01",
+      "child_exemption": {
+        "exempt": true,
+        "under_age": 18,
+        "note": "Guests under 18 at the start of the visit are exempt."
+      },
+      "max_nights": 15,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false,
+        "note": "Charged separately from the room rate; no VAT added."
+      },
+      "notes": "Valletta hotels, palazzo boutiques, and apartments collect Malta’s Environmental Contribution (Kontribuzzjoni Ambjentali): €1.50 per adult (18+) per night since 1 July 2026, capped at €22.50 (15 nights) per uninterrupted trip across Malta and Gozo, with no VAT added.",
+      "last_verified_at": "2026-12-08",
+      "unit": "per_person_per_night",
+      "rates": {
+        "accommodation": 1.5
+      },
+      "sources": [
+        "https://mta.com.mt/environmental-contribution",
+        "https://www.mta.com.mt/docs/Eco-Contribution-Accommodation-Guidelines-2026-23112026.pdf"
+      ]
+    },
+    {
+      "country": "Malta",
+      "city": "Sliema",
+      "status": "enacted",
+      "currency": "EUR",
+      "calculation_type": "fixed",
+      "effective_date_2027": "2026-07-01",
+      "child_exemption": {
+        "exempt": true,
+        "under_age": 18,
+        "note": "Guests under 18 at the start of the visit are exempt."
+      },
+      "max_nights": 15,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false,
+        "note": "Charged separately from the room rate; no VAT added."
+      },
+      "notes": "Sliema seafront hotels and holiday flats apply Malta’s uniform €1.50/adult/night Environmental Contribution (under-18s exempt; no VAT). Keep your receipt if moving between Sliema and Gozo on the same trip so your combined charge stops at the €22.50 (15-night) cap.",
+      "last_verified_at": "2026-12-08",
+      "unit": "per_person_per_night",
+      "rates": {
+        "accommodation": 1.5
+      },
+      "sources": [
+        "https://mta.com.mt/environmental-contribution",
+        "https://www.mta.com.mt/docs/Eco-Contribution-Accommodation-Guidelines-2026-23112026.pdf"
+      ]
+    },
+    {
+      "country": "Malta",
+      "city": "St Julian’s",
+      "status": "enacted",
+      "currency": "EUR",
+      "calculation_type": "fixed",
+      "effective_date_2027": "2026-07-01",
+      "child_exemption": {
+        "exempt": true,
+        "under_age": 18,
+        "note": "Guests under 18 at the start of the visit are exempt."
+      },
+      "max_nights": 15,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false,
+        "note": "Charged separately from the room rate; no VAT added."
+      },
+      "notes": "St Julian’s resorts, guesthouses, and short-term rentals charge Malta’s statutory €1.50 per adult (18+) per night Environmental Contribution under Cap. 473, capped at €22.50 for 15 consecutive nights across the Maltese Islands.",
+      "last_verified_at": "2026-12-08",
+      "unit": "per_person_per_night",
+      "rates": {
+        "accommodation": 1.5
+      },
+      "sources": [
+        "https://mta.com.mt/environmental-contribution",
+        "https://www.mta.com.mt/docs/Eco-Contribution-Accommodation-Guidelines-2026-23112026.pdf"
+      ]
+    },
+    {
+      "country": "Malta",
+      "city": "Gozo",
+      "status": "enacted",
+      "currency": "EUR",
+      "calculation_type": "fixed",
+      "effective_date_2027": "2026-07-01",
+      "child_exemption": {
+        "exempt": true,
+        "under_age": 18,
+        "note": "Guests under 18 at the start of the visit are exempt."
+      },
+      "max_nights": 15,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false,
+        "note": "Charged separately from the room rate; no VAT added."
+      },
+      "notes": "Gozo farmhouses, B&Bs, and hotels use the same €1.50/adult/night Environmental Contribution as mainland Malta, sharing a single €22.50 (15-night) cap per uninterrupted visit to the islands. Minors under 18 stay exempt.",
+      "last_verified_at": "2026-12-08",
+      "unit": "per_person_per_night",
+      "rates": {
+        "accommodation": 1.5
+      },
+      "sources": [
+        "https://mta.com.mt/environmental-contribution",
+        "https://www.mta.com.mt/docs/Eco-Contribution-Accommodation-Guidelines-2026-23112026.pdf"
+      ]
+    },
+    {
+      "country": "Malta",
+      "city": "Mellieha",
+      "status": "enacted",
+      "currency": "EUR",
+      "calculation_type": "fixed",
+      "effective_date_2027": "2026-07-01",
+      "child_exemption": {
+        "exempt": true,
+        "under_age": 18,
+        "note": "Guests under 18 at the start of the visit are exempt."
+      },
+      "max_nights": 15,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false,
+        "note": "Charged separately from the room rate; no VAT added."
+      },
+      "notes": "Mellieha beach resorts and self-catering apartments bill Malta’s €1.50 per adult (18+) per night Environmental Contribution separately from VAT, capped at 15 nights (€22.50) per continuous visit across Malta and Gozo.",
+      "last_verified_at": "2026-12-08",
+      "unit": "per_person_per_night",
+      "rates": {
+        "accommodation": 1.5
+      },
+      "sources": [
+        "https://mta.com.mt/environmental-contribution",
+        "https://www.mta.com.mt/docs/Eco-Contribution-Accommodation-Guidelines-2026-23112026.pdf"
+      ]
+    },
+    {
+      "country": "Spain",
+      "city": "Santa Cruz de Tenerife",
+      "status": "not_in_force",
+      "currency": "EUR",
+      "calculation_type": "none",
+      "effective_date_2027": null,
+      "child_exemption": {
+        "exempt": false,
+        "note": "No charge is in force."
+      },
+      "max_nights": null,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false
+      },
+      "notes": "No island-wide or municipal nightly hotel tax is in force in Santa Cruz de Tenerife. Separate access charges apply only to designated Teide National Park trails (PNT 07 and PNT 10) reserved via Tenerife ON, not to hotel bills.",
+      "last_verified_at": "2026-12-08",
+      "unit": "none",
+      "rates": {},
+      "sources": [
+        "https://tenerifemassostenible.tenerife.es/noticias/el-cabildo-implanta-la-ecotasa-del-teide-el-acceso-a-los-senderos-10-y-7-del-teide-se-cobraran-desde-el-19-de-enero-para-no-residentes-de-tenerife",
+        "https://www.tenerifeon.es/"
+      ]
+    },
+    {
+      "country": "Spain",
+      "city": "Las Palmas",
+      "status": "not_in_force",
+      "currency": "EUR",
+      "calculation_type": "none",
+      "effective_date_2027": null,
+      "child_exemption": {
+        "exempt": false,
+        "note": "No charge is in force."
+      },
+      "max_nights": null,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false
+      },
+      "notes": "Las Palmas de Gran Canaria charges no municipal or regional overnight tourist tax on hotels or apartments. (Note that Mogán in southern Gran Canaria adopted a separate local fee now subject to court appeal, which does not apply in Las Palmas.)",
+      "last_verified_at": "2026-12-08",
+      "unit": "none",
+      "rates": {},
+      "sources": [
+        "https://www.laspalmasgc.es/",
+        "https://www.agenciatributaria.es/"
+      ]
+    },
+    {
+      "country": "Spain",
+      "city": "Arrecife",
+      "status": "not_in_force",
+      "currency": "EUR",
+      "calculation_type": "none",
+      "effective_date_2027": null,
+      "child_exemption": {
+        "exempt": false,
+        "note": "No charge is in force."
+      },
+      "max_nights": null,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false
+      },
+      "notes": "Arrecife and Lanzarote have no verified regional or municipal overnight bed tax in force for 2027. Admission fees to island attractions such as Timanfaya or CACT cultural sites are paid per visit, not per hotel night.",
+      "last_verified_at": "2026-12-08",
+      "unit": "none",
+      "rates": {},
+      "sources": [
+        "https://transparencia.cabildodelanzarote.com/servicios-unidad-administrativa-entidad/Ordenacion-Turistica-y-Actividades-Clasificadas",
+        "https://www.agenciatributaria.es/"
+      ]
+    },
+    {
+      "country": "Spain",
+      "city": "Puerto del Rosario",
+      "status": "not_in_force",
+      "currency": "EUR",
+      "calculation_type": "none",
+      "effective_date_2027": null,
+      "child_exemption": {
+        "exempt": false,
+        "note": "No charge is in force."
+      },
+      "max_nights": null,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false
+      },
+      "notes": "Puerto del Rosario and Fuerteventura do not charge a regional or municipal overnight accommodation tax. Your hotel bill carries Canary Islands indirect tax (IGIC) rather than a Balearic-style ecotasa.",
+      "last_verified_at": "2026-12-08",
+      "unit": "none",
+      "rates": {},
+      "sources": [
+        "https://www.cabildofuer.es/",
+        "https://www.agenciatributaria.es/"
+      ]
+    },
+    {
+      "country": "Spain",
+      "city": "Benidorm",
+      "status": "not_in_force",
+      "currency": "EUR",
+      "calculation_type": "none",
+      "effective_date_2027": null,
+      "child_exemption": {
+        "exempt": false,
+        "note": "No charge is in force."
+      },
+      "max_nights": null,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false
+      },
+      "notes": "Benidorm charges €0.00 in tourist tax. The Valencian Community repealed its planned regional accommodation levy (DOGV-r-2023-90302) before it ever took effect, so ignore outdated blog tables citing draft Valencian rates.",
+      "last_verified_at": "2026-12-08",
+      "unit": "none",
+      "rates": {},
+      "sources": [
+        "https://www.boe.es/buscar/doc.php?id=DOGV-r-2023-90302"
+      ]
+    },
+    {
+      "country": "Spain",
+      "city": "Valencia",
+      "status": "not_in_force",
+      "currency": "EUR",
+      "calculation_type": "none",
+      "effective_date_2027": null,
+      "child_exemption": {
+        "exempt": false,
+        "note": "No charge is in force."
+      },
+      "max_nights": null,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false
+      },
+      "notes": "Valencia has no tourist tax in force for 2027. Regional legislation repealed the proposed Valencian overnight levy prior to launch, leaving standard 10% Spanish accommodation VAT as the only tax on hotel stays.",
+      "last_verified_at": "2026-12-08",
+      "unit": "none",
+      "rates": {},
+      "sources": [
+        "https://www.boe.es/buscar/doc.php?id=DOGV-r-2023-90302"
+      ]
+    },
+    {
+      "country": "Spain",
+      "city": "Alicante",
+      "status": "not_in_force",
+      "currency": "EUR",
+      "calculation_type": "none",
+      "effective_date_2027": null,
+      "child_exemption": {
+        "exempt": false,
+        "note": "No charge is in force."
+      },
+      "max_nights": null,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false
+      },
+      "notes": "Hotels and holiday apartments in Alicante levy €0.00 in tourist tax following the repeal of the Valencian Community’s regional tourist-tax law before commencement.",
+      "last_verified_at": "2026-12-08",
+      "unit": "none",
+      "rates": {},
+      "sources": [
+        "https://www.boe.es/buscar/doc.php?id=DOGV-r-2023-90302"
+      ]
+    },
+    {
+      "country": "Spain",
+      "city": "Seville",
+      "status": "not_in_force",
+      "currency": "EUR",
+      "calculation_type": "none",
+      "effective_date_2027": null,
+      "child_exemption": {
+        "exempt": false,
+        "note": "No charge is in force."
+      },
+      "max_nights": null,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false
+      },
+      "notes": "Seville has no municipal or regional tourist tax in force for 2027. Although city officials have pushed Andalusia’s regional government to authorise one, no enabling regional law or local charge has taken effect.",
+      "last_verified_at": "2026-12-08",
+      "unit": "none",
+      "rates": {},
+      "sources": [
+        "https://www.sevilla.org/",
+        "https://www.juntadeandalucia.es/"
+      ]
+    },
+    {
+      "country": "Spain",
+      "city": "Malaga",
+      "status": "not_in_force",
+      "currency": "EUR",
+      "calculation_type": "none",
+      "effective_date_2027": null,
+      "child_exemption": {
+        "exempt": false,
+        "note": "No charge is in force."
+      },
+      "max_nights": null,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false
+      },
+      "notes": "Malaga charges €0.00 in local overnight tourist tax. Andalusia has not enacted a regional hotel levy, so Costa del Sol hotel and apartment bills include Spanish VAT only.",
+      "last_verified_at": "2026-12-08",
+      "unit": "none",
+      "rates": {},
+      "sources": [
+        "https://www.malaga.eu/",
+        "https://www.juntadeandalucia.es/"
+      ]
+    },
+    {
+      "country": "Spain",
+      "city": "Madrid",
+      "status": "not_in_force",
+      "currency": "EUR",
+      "calculation_type": "none",
+      "effective_date_2027": null,
+      "child_exemption": {
+        "exempt": false,
+        "note": "No charge is in force."
+      },
+      "max_nights": null,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false
+      },
+      "notes": "Madrid levies no municipal or regional tourist tax on overnight accommodation in 2027. Standard Spanish accommodation VAT applies, with no per-night city fee at check-in.",
+      "last_verified_at": "2026-12-08",
+      "unit": "none",
+      "rates": {},
+      "sources": [
+        "https://www.madrid.es/",
+        "https://www.agenciatributaria.es/"
+      ]
+    },
+    {
+      "country": "Spain",
+      "city": "Bilbao",
+      "status": "proposed_pending_vote",
+      "currency": "EUR",
+      "calculation_type": "fixed",
+      "effective_date_2027": null,
+      "child_exemption": {
+        "exempt": true,
+        "under_age": 18,
+        "note": "Under-18s are exempt under Bizkaia’s June 2026 Norma Foral 3/2026."
+      },
+      "max_nights": 6,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false
+      },
+      "notes": "Bizkaia passed Norma Foral 3/2026 in June 2026 authorising a municipal impuesto sobre estancias turísticas targeting 1 January 2027 (capped at 6 nights, under-18s exempt, with draft Bilbao rates around €3.50–€6.50 depending on category). Because Bilbao’s final published municipal tariff schedule was not yet verified across all bands, TripFeeCheck keeps it out of confirmed totals.",
+      "last_verified_at": "2026-12-08",
+      "unit": "none",
+      "rates": {},
+      "sources": [
+        "https://www.bilbao.eus/"
+      ],
+      "target_start_date": "2027-01-01",
+      "do_not_calculate_as_confirmed": true
+    },
+    {
+      "country": "Spain",
+      "city": "San Sebastian",
+      "status": "proposed_pending_vote",
+      "currency": "EUR",
+      "calculation_type": "fixed",
+      "effective_date_2027": null,
+      "child_exemption": {
+        "exempt": true,
+        "under_age": 18,
+        "note": "Under-18s are exempt under Gipuzkoa’s June 2026 Norma Foral 3/2026."
+      },
+      "max_nights": 6,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false
+      },
+      "notes": "Gipuzkoa enacted Norma Foral 3/2026 in June 2026 enabling Donostia-San Sebastián’s municipal tourist tax from 1 January 2027 (capped at 6 nights, under-18s exempt, with municipal drafts setting top hotel and holiday-rental tiers up to €6.50/night). Excluded from confirmed calculator totals until every final published municipal band is verified.",
+      "last_verified_at": "2026-12-08",
+      "unit": "none",
+      "rates": {},
+      "sources": [
+        "https://www.donostia.eus/"
+      ],
+      "target_start_date": "2027-01-01",
+      "do_not_calculate_as_confirmed": true
+    },
+    {
+      "country": "Spain",
+      "city": "Santiago de Compostela",
+      "status": "enacted",
+      "currency": "EUR",
+      "calculation_type": "fixed",
+      "effective_date_2027": "2025-10-01",
+      "child_exemption": {
+        "exempt": true,
+        "under_age": 18,
+        "note": "Unemancipated minors under 18 are exempt under Santiago de Compostela Fiscal Ordinance 1.32."
+      },
+      "max_nights": 5,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false,
+        "note": "Municipal surcharge under Galician Law 5/2024 and Ordinance 1.32; confirm with the property whether 10% accommodation VAT is billed on top."
+      },
+      "notes": "Santiago de Compostela’s municipal tourist surcharge (Ordenanza Fiscal nº 1.32) has been in force since 1 October 2025: €1.00 for private albergues, campsites, and rural stays, €1.50 for 1-star hotels and pensiones, €2.00 for 2–4 star hotels and VUT holiday rentals, and €2.50 for 5-star or 4-star superior hotels. Capped at 5 consecutive nights; minors under 18 are exempt.",
+      "last_verified_at": "2026-12-08",
+      "unit": "per_person_per_night",
+      "rates": {
+        "hotel_5_star": 2.5,
+        "hotel_4_star": 2,
+        "hotel_3_star": 2,
+        "hotel_2_star": 2,
+        "holiday_rental": 2,
+        "hotel_1_star_pension": 1.5,
+        "hostel_campsite": 1
+      },
+      "sources": [
+        "https://www.santiagodecompostela.gal/"
+      ]
+    },
+    {
+      "country": "Spain",
+      "city": "Granada",
+      "status": "not_in_force",
+      "currency": "EUR",
+      "calculation_type": "none",
+      "effective_date_2027": null,
+      "child_exemption": {
+        "exempt": false,
+        "note": "No charge is in force."
+      },
+      "max_nights": null,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false
+      },
+      "notes": "Granada does not charge an overnight tourist tax in 2027 because Andalusia has no regional enabling levy in force. Alhambra entry tickets are separate attraction fees, not an accommodation tax.",
+      "last_verified_at": "2026-12-08",
+      "unit": "none",
+      "rates": {},
+      "sources": [
+        "https://www.granada.org/",
+        "https://www.juntadeandalucia.es/"
+      ]
+    },
+    {
+      "country": "Spain",
+      "city": "Cordoba",
+      "status": "not_in_force",
+      "currency": "EUR",
+      "calculation_type": "none",
+      "effective_date_2027": null,
+      "child_exemption": {
+        "exempt": false,
+        "note": "No charge is in force."
+      },
+      "max_nights": null,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false
+      },
+      "notes": "Cordoba charges €0.00 in local tourist tax for 2027; like the rest of Andalusia, hotels and guesthouses collect standard Spanish VAT with no municipal overnight surcharge.",
+      "last_verified_at": "2026-12-08",
+      "unit": "none",
+      "rates": {},
+      "sources": [
+        "https://www.cordoba.es/",
+        "https://www.juntadeandalucia.es/"
+      ]
+    },
+    {
+      "country": "United Kingdom",
+      "city": "Glasgow",
+      "status": "enacted",
+      "currency": "GBP",
+      "calculation_type": "percentage",
+      "effective_date_2027": "2027-01-25",
+      "booking_cutoff_date": "2026-04-01",
+      "child_exemption": {
+        "exempt": false,
+        "note": "Charged as a percentage of the net accommodation booking rather than per guest."
+      },
+      "max_nights": null,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false,
+        "accommodation_base": "Overnight accommodation charge excluding VAT and extras."
+      },
+      "notes": "Glasgow’s 5% Visitor Levy takes effect on 25 January 2027 on overnight accommodation charges before VAT, applying to eligible bookings made on or after 1 April 2026. Unlike Edinburgh’s 5-night ceiling, Glasgow applies the 5% levy with no cap on consecutive nights.",
+      "last_verified_at": "2026-12-08",
+      "unit": "per_accommodation_payment",
+      "sources": [
+        "https://www.glasgow.gov.uk/",
+        "https://www.gov.scot/policies/taxes/local-visitor-levy/"
+      ],
+      "rate_periods": [
+        {
+          "from": "2026-01-01",
+          "to": "2027-01-24",
+          "percentage": 0
+        },
+        {
+          "from": "2027-01-25",
+          "to": "2027-12-31",
+          "percentage": 5
+        }
+      ]
+    },
+    {
+      "country": "United Kingdom",
+      "city": "Belfast",
+      "status": "not_in_force",
+      "currency": "GBP",
+      "calculation_type": "none",
+      "effective_date_2027": null,
+      "child_exemption": {
+        "exempt": false,
+        "note": "No charge is in force."
+      },
+      "max_nights": null,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false
+      },
+      "notes": "Belfast has no overnight visitor levy in force for 2027. Northern Ireland has not enacted a municipal hotel tax, so room bills include UK VAT only.",
+      "last_verified_at": "2026-12-08",
+      "unit": "none",
+      "rates": {},
+      "sources": [
+        "https://www.belfastcity.gov.uk/"
+      ]
+    },
+    {
+      "country": "United Kingdom",
+      "city": "Cardiff",
+      "status": "enacted",
+      "currency": "GBP",
+      "calculation_type": "fixed",
+      "effective_date_2027": "2027-04-01",
+      "child_exemption": {
+        "exempt": false,
+        "under_age_by_category": {
+          "hostel_campsite": 18
+        },
+        "note": "Under-18s are exempt from the 75p lower tier (shared hostel rooms and tent pitches); confirm any household exemptions with the provider for standard £1.30 accommodation."
+      },
+      "max_nights": null,
+      "long_stay_exclusion_days": 31,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false,
+        "note": "Administered by the Welsh Revenue Authority under the Visitor Accommodation (Register and Levy) Etc. (Wales) Act 2025."
+      },
+      "notes": "Cardiff is the first Welsh council introducing the Wales Visitor Levy, effective 1 April 2027: £1.30 per person per night for hotels, B&Bs, and self-catering stays, and £0.75 for shared hostel dorms and tent pitches (under-18s exempt on the 75p tier). Single bookings of 32 consecutive nights or more are wholly exempt.",
+      "last_verified_at": "2026-12-08",
+      "unit": "per_person_per_night",
+      "sources": [
+        "https://www.gov.wales/visitor-levy-wales",
+        "https://www.cardiff.gov.uk/"
+      ],
+      "rate_periods": [
+        {
+          "from": "2026-01-01",
+          "to": "2027-03-31",
+          "rates": {
+            "standard": 0,
+            "hostel_campsite": 0
+          }
+        },
+        {
+          "from": "2027-04-01",
+          "to": "2027-12-31",
+          "rates": {
+            "standard": 1.3,
+            "hostel_campsite": 0.75
+          }
+        }
+      ]
+    },
+    {
+      "country": "United Kingdom",
+      "city": "Oxford",
+      "status": "not_in_force",
+      "currency": "GBP",
+      "calculation_type": "none",
+      "effective_date_2027": null,
+      "child_exemption": {
+        "exempt": false,
+        "note": "No charge is in force."
+      },
+      "max_nights": null,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false
+      },
+      "notes": "Oxford does not charge a statutory hotel tourist tax in 2027. The UK’s Visitor Levy (England) Bill introduced in November 2026 creates an enabling framework only and sets no active Oxford levy.",
+      "last_verified_at": "2026-12-08",
+      "unit": "none",
+      "rates": {},
+      "sources": [
+        "https://commonslibrary.parliament.uk/research-briefings/visitor-levy-england-bill-2026-27/",
+        "https://www.oxford.gov.uk/"
+      ]
+    },
+    {
+      "country": "United Kingdom",
+      "city": "Bath",
+      "status": "not_in_force",
+      "currency": "GBP",
+      "calculation_type": "none",
+      "effective_date_2027": null,
+      "child_exemption": {
+        "exempt": false,
+        "note": "No charge is in force."
+      },
+      "max_nights": null,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false
+      },
+      "notes": "Bath has no enacted statutory overnight tourist tax for 2027. While local leaders have discussed visitor levies under England’s proposed bill, hotel rates currently carry UK VAT with no municipal bed tax.",
+      "last_verified_at": "2026-12-08",
+      "unit": "none",
+      "rates": {},
+      "sources": [
+        "https://commonslibrary.parliament.uk/research-briefings/visitor-levy-england-bill-2026-27/",
+        "https://www.bathnes.gov.uk/"
+      ]
+    },
+    {
+      "country": "United Kingdom",
+      "city": "York",
+      "status": "not_in_force",
+      "currency": "GBP",
+      "calculation_type": "none",
+      "effective_date_2027": null,
+      "child_exemption": {
+        "exempt": false,
+        "note": "No charge is in force."
+      },
+      "max_nights": null,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false
+      },
+      "notes": "York levies £0.00 in statutory tourist tax for 2027. Any future English municipal levy depends on passage of the Visitor Levy (England) Bill and a subsequent local scheme.",
+      "last_verified_at": "2026-12-08",
+      "unit": "none",
+      "rates": {},
+      "sources": [
+        "https://commonslibrary.parliament.uk/research-briefings/visitor-levy-england-bill-2026-27/",
+        "https://www.york.gov.uk/"
+      ]
+    },
+    {
+      "country": "Germany",
+      "city": "Hamburg",
+      "status": "enacted",
+      "currency": "EUR",
+      "calculation_type": "fixed",
+      "effective_date_2027": "2027-01-01",
+      "child_exemption": {
+        "exempt": false,
+        "note": "No general child exemption under HmbKTTG; shared room prices are divided across all guests to pick the net per-person price bracket (guests at €15.00 net or less pay €0.00 in 2027)."
+      },
+      "max_nights": null,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false,
+        "note": "Calculated from the net per-person nightly lodging price excluding VAT and extras such as breakfast."
+      },
+      "notes": "Hamburg’s Kultur- und Tourismustaxe (KTT) is a tiered per-person, per-night fee scaled to the net per-person room price (excluding VAT and breakfast), covering both leisure and business stays under two months. New bookings made from 1 January 2027 pay €0 up to €15 net, €0.80 (€15.01–€35), €1.50 (€35.01–€50), €3.00 (€50.01–€100), €4.50 (€100.01–€150), €6.00 (€150.01–€200), plus €1.50 per €50 above €200; stays booked in 2026 retain the lower 2026 tiers (€0.60–€4.80).",
+      "last_verified_at": "2026-12-08",
+      "unit": "per_person_per_night",
+      "rates": {
+        "net_15_to_35": 0.8,
+        "net_35_to_50": 1.5,
+        "net_50_to_100": 3,
+        "net_100_to_150": 4.5,
+        "net_150_to_200": 6
+      },
+      "sources": [
+        "https://www.hamburg.de/",
+        "https://www.hamburg-tourism.de/"
+      ]
+    },
+    {
+      "country": "Germany",
+      "city": "Cologne",
+      "status": "enacted",
+      "currency": "EUR",
+      "calculation_type": "percentage",
+      "effective_date_2027": "2026-01-01",
+      "child_exemption": {
+        "exempt": false,
+        "note": "Calculated on the gross room charge rather than per guest; business trips are exempt when supported by Cologne’s official declaration form."
+      },
+      "max_nights": null,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false,
+        "accommodation_base": "Gross overnight accommodation payment including VAT."
+      },
+      "notes": "Cologne charges a 5% Kulturförderabgabe on the gross overnight accommodation payment (including VAT) for leisure stays. Professionally required business stays are exempt when the guest submits Cologne’s official form and employer confirmation at check-in.",
+      "last_verified_at": "2026-12-08",
+      "unit": "per_accommodation_payment",
+      "rates": {
+        "percentage": 5
+      },
+      "sources": [
+        "https://www.stadt-koeln.de/"
+      ]
+    },
+    {
+      "country": "Germany",
+      "city": "Stuttgart",
+      "status": "enacted",
+      "currency": "EUR",
+      "calculation_type": "fixed",
+      "effective_date_2027": "2026-07-01",
+      "child_exemption": {
+        "exempt": true,
+        "under_age": 18,
+        "note": "Minors under 18 and approved teacher-accompanied school trips are exempt."
+      },
+      "max_nights": null,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false
+      },
+      "notes": "Stuttgart introduced its municipal Übernachtungsteuer on 1 July 2026 at a flat €3.00 per adult (18+) per night across hotels, hostels, guesthouses, and short-term rentals. Both holiday and business travellers pay; minors under 18 and approved school trips are exempt.",
+      "last_verified_at": "2026-12-08",
+      "unit": "per_person_per_night",
+      "rates": {
+        "accommodation": 3
+      },
+      "sources": [
+        "https://www.stuttgart.de/"
+      ]
+    },
+    {
+      "country": "Germany",
+      "city": "Dresden",
+      "status": "enacted",
+      "currency": "EUR",
+      "calculation_type": "percentage",
+      "effective_date_2027": "2026-01-01",
+      "child_exemption": {
+        "exempt": true,
+        "under_age": 18,
+        "note": "Minors under 18 are exempt under Dresden’s Beherbergungssteuersatzung."
+      },
+      "max_nights": null,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false,
+        "accommodation_base": "Gross overnight accommodation charge including VAT and mandatory cleaning fees."
+      },
+      "notes": "Dresden levies a 6% Beherbergungssteuer on the gross overnight lodging payment (including VAT and mandatory cleaning fees). The former business-travel exemption no longer applies; minors under 18 and qualifying severely disabled visitors remain exempt.",
+      "last_verified_at": "2026-12-08",
+      "unit": "per_accommodation_payment",
+      "rates": {
+        "percentage": 6
+      },
+      "sources": [
+        "https://www.dresden.de/"
+      ]
+    },
+    {
+      "country": "Germany",
+      "city": "Nuremberg",
+      "status": "not_in_force",
+      "currency": null,
+      "calculation_type": "none",
+      "effective_date_2027": null,
+      "child_exemption": {
+        "exempt": null,
+        "note": "Not applicable: Bavaria prohibits local overnight taxes."
+      },
+      "max_nights": null,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false
+      },
+      "notes": "Nuremberg charges €0.00 in local tourist tax. As a Bavarian city, Nuremberg falls under Bavaria’s statewide ban on municipal bed taxes (Art. 3 Abs. 3 Kommunalabgabengesetz), upheld by the Bavarian Constitutional Court in November 2025.",
+      "last_verified_at": "2026-12-08",
+      "unit": "none",
+      "rates": {},
+      "sources": [
+        "https://www.nuernberg.de/",
+        "https://ru.muenchen.de/2026/39/Uebernachtungssteuer-Stadt-plant-Gang-vor-das-Verfassungsgericht-123142"
+      ],
+      "amount": 0
+    },
+    {
+      "country": "Portugal",
+      "city": "Funchal",
+      "status": "enacted",
+      "currency": "EUR",
+      "calculation_type": "fixed",
+      "effective_date_2027": "2024-10-01",
+      "child_exemption": {
+        "exempt": true,
+        "under_age": 13,
+        "note": "Children aged 12 and under are exempt from Funchal’s Taxa Turística Municipal."
+      },
+      "max_nights": 7,
+      "vat_treatment": {
+        "fee_included_in_vat_base": false
+      },
+      "notes": "Funchal’s enacted Taxa Turística Municipal is €2.00 per guest aged 13+ per night, capped at 7 consecutive nights (€14.00 max). The city executive approved raising overnight stays to €4.00 targeting 1 January 2027 (Aviso n.º 24792/2026; cruise arrivals stay €2.00), pending final Municipal Assembly approval and Diário da República publication. TripFeeCheck retains €2.00 until final publication is verified.",
+      "last_verified_at": "2026-12-08",
+      "unit": "per_person_per_night",
+      "rates": {
+        "accommodation": 2
+      },
+      "sources": [
+        "https://www.cm-funchal.pt/"
+      ],
+      "pending_revision": true
+    }
+  ]
+}
